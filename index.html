@@ -1,32 +1,56 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
-  <title>OpenPrototype — исследования</title>
-  <style>
-    :root { color-scheme: dark light; font-family: system-ui, sans-serif; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
-      padding: 1.25rem; background: #0d1117; color: #e6edf3; }
-    main { width: min(100%, 42rem); }
-    h1 { line-height: 1.2; }
-    p { color: #b1bac4; line-height: 1.6; }
-    nav { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
-    a { display: inline-block; padding: .7rem 1rem; border: 1px solid #57606a;
-      border-radius: .5rem; color: #79c0ff; text-decoration: none; }
-    a:hover, a:focus-visible { background: #161b22; text-decoration: underline; }
-    a:focus-visible { outline: 3px solid #79c0ff; outline-offset: 3px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проекты · hopelessnes5</title>
+<meta name="description" content="Каталог открытых проектов hopelessnes5">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <main>
-    <h1>OpenPrototype</h1>
-    <p>Исследование и реконструкция компонентов игры. Здесь собраны ссылки на ход работы и исходный проект.</p>
-    <nav aria-label="Разделы">
-      <a href="OpenPrototype/history.html">История прогресса</a>
-      <a href="https://github.com/hopelessnes5/OpenPrototype">Репозиторий OpenPrototype</a>
-    </nav>
-  </main>
-</body>
-</html>
+<a class="skip" href="#main">К содержанию</a>
+<header><a class="brand" href="./">hopelessnes5</a>
+<nav><a href="./#projects">Проекты</a><a href="https://github.com/hopelessnes5">GitHub ↗</a></nav></header>
+<main id="main">
+<div id="projects" class="heading"><h1>Проекты</h1>
+<output aria-live="polite">Показано 7 из 7</output></div>
+<div class="filters" role="group" aria-label="Категории проектов" hidden><button aria-pressed="true">Все</button><button aria-pressed="false">Реконструкция</button><button aria-pressed="false">Графика</button><button aria-pressed="false">Ресурсы игр</button><button aria-pressed="false">Сети</button></div>
+<div class="grid"><a class="card" href="hyperlinked/" data-group="Реконструкция">
+<div><h2>hyperlinked</h2><span>Реконструкция · C++</span></div>
+<p>Реконструкция подсистем Need for Speed: Carbon для Windows x86.</p></a>
+<a class="card" href="blender-remix/" data-group="Графика">
+<div><h2>blender-remix</h2><span>Графика · Python</span></div>
+<p>Дополнение Blender для работы со сценами RTX Remix и замены игровых объектов.</p></a>
+<a class="card" href="PrototypeUltimateTool/" data-group="Ресурсы игр">
+<div><h2>PrototypeUltimateTool</h2><span>Ресурсы игр · C#</span></div>
+<p>Редактор ресурсов Prototype и Pure3D с просмотром моделей в Direct3D 12.</p></a>
+<a class="card" href="OpenPrototype/" data-group="Реконструкция">
+<div><h2>OpenPrototype</h2><span>Реконструкция · C++</span></div>
+<p>Исследование рендера Prototype (2009) с моделями функций на C++.</p></a>
+<a class="card" href="BundleUltimateTool/" data-group="Ресурсы игр">
+<div><h2>BundleUltimateTool</h2><span>Ресурсы игр · C#</span></div>
+<p>Редактор архивов Need for Speed: Hot Pursuit (2010) и Burnout Paradise.</p></a>
+<a class="card" href="WTVNext/" data-group="Графика">
+<div><h2>WTVNext</h2><span>Графика · DirectX 11</span></div>
+<p>Просмотр текстур в Windows и миниатюр DDS в Проводнике.</p></a>
+<a class="card" href="WiFi-Analyzer-PC/" data-group="Сети">
+<div><h2>WiFi-Analyzer-PC</h2><span>Сети · Python</span></div>
+<p>Локальный анализатор Wi-Fi с графиками загрузки каналов и уровня сигнала.</p></a></div>
+<script>
+const bar = document.querySelector('.filters');
+bar.hidden = false;
+bar.addEventListener('click', event => {
+  const selected = event.target.closest('button');
+  if (!selected) return;
+  for (const button of bar.children) button.setAttribute('aria-pressed', button === selected);
+  const cards = document.querySelectorAll('.card');
+  let count = 0;
+  for (const card of cards) {
+    card.hidden = selected !== bar.firstElementChild && card.dataset.group !== selected.textContent;
+    if (!card.hidden) count++;
+  }
+  document.querySelector('output').textContent = `Показано ${count} из ${cards.length}`;
+});
+</script></main>
+<footer><span>© hopelessnes5</span><a href="#main">Наверх ↑</a></footer>
+</body></html>
