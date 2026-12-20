@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "project": "hyperlinked",
+  "metric": "redirected_to_cpp",
+  "registry": "docs/progress/functions.json",
+  "sampling": "last_first_parent_commit_per_utc_day",
+  "done_states": [
+    "cplusplus"
+  ],
+  "points": [
+    {
+      "date": "2026-12-12",
+      "commit": "afc09edb798779176d22f109a3dd4d1b2ad53c21",
+      "total": 267,
+      "done": 25,
+      "counts": {
+        "cplusplus": 25,
+        "native": 64,
+        "mixed": 1,
+        "unverified": 177
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "commit": "cc505c1ce7f05d833067c7606bdf27ad0b4d3c8e",
+      "total": 273,
+      "done": 32,
+      "counts": {
+        "cplusplus": 32,
+        "native": 64,
+        "mixed": 1,
+        "unverified": 176
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "commit": "b2c1fb4ba21b22e4911e345522e796162b7d6830",
+      "total": 273,
+      "done": 34,
+      "counts": {
+        "cplusplus": 34,
+        "native": 64,
+        "mixed": 1,
+        "unverified": 174
+      }
+    }
+  ],
+  "map_snapshot": {
+    "done": 34,
+    "total": 273
+  }
+}

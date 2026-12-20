@@ -1,0 +1,479 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 503" width="1000" height="503" role="img">
+<title>Реализации C++ в реестре — 12,5%  (34/273)</title>
+<style>text{font-family:Arial,sans-serif;font-weight:600;fill:white;stroke:#0d1117;stroke-width:2;paint-order:stroke}rect{stroke:#0d1117;stroke-width:1.5}</style>
+<rect width="100%" height="100%" fill="#0d1117"/>
+<text x="16" y="32" font-size="21" text-anchor="start">Реализации C++ в реестре</text>
+<rect x="410" y="7" width="222" height="36" rx="5" fill="#1b4529"/>
+<text x="521" y="32" font-size="22" text-anchor="middle">12,5%  (34/273)</text>
+<rect x="665" y="17" width="16" height="16" fill="#2ea043"/>
+<text x="689" y="31" font-size="16" text-anchor="start">C++</text>
+<rect x="758" y="17" width="16" height="16" fill="#6e7681"/>
+<text x="782" y="31" font-size="16" text-anchor="start">Остальные адреса</text>
+<text x="16" y="76" font-size="19" text-anchor="start">Стриминг</text>
+<text x="502" y="76" font-size="19" text-anchor="end">5,9%  (4/68)</text>
+<g><title>streamer — 1,9%  (1/53)</title>
+<rect x="16" y="85" width="29" height="29" fill="#2ea043"><title>0x0079E670  TrackStreamer::ActivateSection — Реализация C++ · src/hyperlib/streamer/streamer.cpp#L62 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="45" y="85" width="29" height="29" fill="#6e7681"><title>0x00799ED0  TrackStreamer::FindSection — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1868 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="74" y="85" width="29" height="29" fill="#6e7681"><title>0x00799F60  TrackStreamer::GetCombinedSectionNumber — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1880 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="103" y="85" width="29" height="29" fill="#6e7681"><title>0x0079A0B0  TrackStreamer::SetStreamingPosition — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1949 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="132" y="85" width="29" height="29" fill="#6e7681"><title>0x0079A170  TrackStreamer::PredictStreamingPosition — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1928 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="161" y="85" width="29" height="29" fill="#6e7681"><title>0x0079A200  TrackStreamer::ClearStreamingPositions — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1847 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="190" y="85" width="30" height="29" fill="#6e7681"><title>0x0079A220  TrackStreamer::RemoveCurrentStreamingSections — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1934 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="220" y="85" width="29" height="29" fill="#6e7681"><title>0x0079A290  TrackStreamer::FreeSectionMemory — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1874 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="249" y="85" width="29" height="29" fill="#6e7681"><title>0x0079A2E0  TrackStreamer::AllocateUserMemory — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1829 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="278" y="85" width="29" height="29" fill="#6e7681"><title>0x0079A330  TrackStreamer::FreeUserMemory — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1877 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="307" y="85" width="29" height="29" fill="#6e7681"><title>0x0079A340  TrackStreamer::IsUserMemory — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1901 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="336" y="85" width="29" height="29" fill="#6e7681"><title>0x0079A3C0  TrackStreamer::DisableZoneSwitching — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1859 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="365" y="85" width="30" height="29" fill="#6e7681"><title>0x0079A3E0  TrackStreamer::EnableZoneSwitching — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1865 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="16" y="114" width="29" height="30" fill="#6e7681"><title>0x0079A3F0  TrackStreamer::CalculateLoadingBacklog — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1838 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="45" y="114" width="29" height="30" fill="#6e7681"><title>0x0079A490  TrackStreamer::AddSectionActivateCallback — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1823 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="74" y="114" width="29" height="30" fill="#6e7681"><title>0x0079A4B0  TrackStreamer::RemoveSectionActivateCallback — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1937 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="103" y="114" width="29" height="30" fill="#6e7681"><title>0x0079A520  TrackStreamer::NotifySectionActivation — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1925 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="132" y="114" width="29" height="30" fill="#6e7681"><title>0x0079E440  TrackStreamer::Loader — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1916 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="161" y="114" width="29" height="30" fill="#6e7681"><title>0x0079E530  TrackStreamer::ClearCurrentZones — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1844 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="190" y="114" width="30" height="30" fill="#6e7681"><title>0x0079E700  TrackStreamer::UnloadSection — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1967 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="220" y="114" width="29" height="30" fill="#6e7681"><title>0x0079E780  TrackStreamer::SectionLoadedCallback — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1940 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="249" y="114" width="29" height="30" fill="#6e7681"><title>0x0079E890  TrackStreamer::UnJettisonSections — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1961 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="278" y="114" width="29" height="30" fill="#6e7681"><title>0x0079E8F0  TrackStreamer::AddCurrentStreamingSections — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1820 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="307" y="114" width="29" height="30" fill="#6e7681"><title>0x0079EA00  TrackStreamer::AllocateSectionMemory — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1826 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="336" y="114" width="29" height="30" fill="#6e7681"><title>0x0079ECE0  TrackStreamer::GetLoadingPriority — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1883 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="365" y="114" width="30" height="30" fill="#6e7681"><title>0x0079EEE0  TrackStreamer::AssignLoadingPriority — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1832 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="16" y="144" width="29" height="29" fill="#6e7681"><title>0x0079EF90  TrackStreamer::FinishedLoading — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1871 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="45" y="144" width="29" height="29" fill="#6e7681"><title>0x0079F030  TrackStreamer::UnloadEverything — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1964 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="74" y="144" width="29" height="29" fill="#6e7681"><title>0x007A2680  TrackStreamer::Unloader — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1970 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="103" y="144" width="29" height="29" fill="#6e7681"><title>0x007A27F0  TrackStreamer::InitRegion — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1895 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="132" y="144" width="29" height="29" fill="#6e7681"><title>0x007A2930  TrackStreamer::CloseRegion — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1850 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="161" y="144" width="29" height="29" fill="#6e7681"><title>0x007A29D0  TrackStreamer::DiscBundleLoadedCallback — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1862 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="190" y="144" width="30" height="29" fill="#6e7681"><title>0x007A2A20  TrackStreamer::UnactivateSection — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1958 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="220" y="144" width="29" height="29" fill="#6e7681"><title>0x007A2A90  TrackStreamer::JettisonSection — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1907 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="249" y="144" width="29" height="29" fill="#6e7681"><title>0x007A2B30  TrackStreamer::JettisonLeastImportantSection — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1904 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="278" y="144" width="29" height="29" fill="#6e7681"><title>0x007A43F0  TrackStreamer::LoadSection — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1913 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="307" y="144" width="29" height="29" fill="#6e7681"><title>0x007A44B0  TrackStreamer::GetPredictedZone — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1886 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="336" y="144" width="29" height="29" fill="#6e7681"><title>0x007A4680  TrackStreamer::DetermineStreamingSections — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1856 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="365" y="144" width="30" height="29" fill="#6e7681"><title>0x007A4850  TrackStreamer::DetermineCurrentZones — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1853 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="16" y="173" width="27" height="30" fill="#6e7681"><title>0x007A5530  TrackStreamer::LoadDiscBundle — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1910 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="43" y="173" width="27" height="30" fill="#6e7681"><title>0x007A5590  TrackStreamer::StartLoadingSections — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1952 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="70" y="173" width="27" height="30" fill="#6e7681"><title>0x007A7060  TrackStreamer::HandleMemoryAllocation — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1892 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="97" y="173" width="27" height="30" fill="#6e7681"><title>0x007A7230  TrackStreamer::HandleLoading — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1889 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="124" y="173" width="27" height="30" fill="#6e7681"><title>0x007A7E10  TrackStreamer::ServiceNonGameState — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1946 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="151" y="173" width="27" height="30" fill="#6e7681"><title>0x007A7E30  TrackStreamer::WaitForCurrentLoadingToComplete — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1973 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="178" y="173" width="27" height="30" fill="#6e7681"><title>0x007A7E80  TrackStreamer::IsLoadingInProgress — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1898 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="205" y="173" width="27" height="30" fill="#6e7681"><title>0x007A7F10  TrackStreamer::SwitchZones — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1955 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="232" y="173" width="27" height="30" fill="#6e7681"><title>0x007A81B0  TrackStreamer::MakeSpaceInPool — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1919 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="259" y="173" width="27" height="30" fill="#6e7681"><title>0x007A82E0  TrackStreamer::CheckLoadingBar — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1841 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="286" y="173" width="27" height="30" fill="#6e7681"><title>0x007A8570  TrackStreamer::MakeSpaceInPool — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1922 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="313" y="173" width="27" height="30" fill="#6e7681"><title>0x007A85E0  TrackStreamer::ServiceGameState — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1943 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="340" y="173" width="27" height="30" fill="#6e7681"><title>0x007A8690  TrackStreamer::RefreshLoading — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1931 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="367" y="173" width="28" height="30" fill="#6e7681"><title>0x007A8730  TrackStreamer::BlockUntilLoadingComplete — Требует проверки · src/hyperlinked/patches/streamer/streamer.cpp#L1835 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M16 85h379v118h-379Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="20" y="102" font-size="14" pointer-events="none" style="stroke-width:3">streamer</text>
+</g>
+<g><title>sections — 23,1%  (3/13)</title>
+<rect x="395" y="85" width="35" height="25" fill="#2ea043"><title>0x0079B970  VisibleSectionBoundary::GetDistanceOutside — Реализация C++ · src/hyperlib/streamer/sections.cpp#L461 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="430" y="85" width="36" height="25" fill="#2ea043"><title>0x007A00F0  VisibleSectionManager::GetDepthName — Реализация C++ · src/hyperlib/streamer/sections.cpp#L78 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="466" y="85" width="36" height="25" fill="#2ea043"><title>0x007A0370  VisibleSectionManager::FindBoundary — Реализация C++ · src/hyperlib/streamer/sections.cpp#L162 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="395" y="110" width="35" height="26" fill="#6e7681"><title>0x0079BFB0  VisibleSectionManager::EnableGroup — Требует проверки · src/hyperlinked/patches/streamer/sections.cpp#L495 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="430" y="110" width="36" height="26" fill="#6e7681"><title>0x0079BFE0  VisibleSectionManager::DisableGroup — Требует проверки · src/hyperlinked/patches/streamer/sections.cpp#L498 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="466" y="110" width="36" height="26" fill="#6e7681"><title>0x007A0270  VisibleSectionManager::AllocateUserInfo — Требует проверки · src/hyperlinked/patches/streamer/sections.cpp#L489 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="395" y="136" width="35" height="25" fill="#6e7681"><title>0x007A02C0  VisibleSectionManager::UnallocateUserInfo — Требует проверки · src/hyperlinked/patches/streamer/sections.cpp#L492 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="430" y="136" width="36" height="25" fill="#6e7681"><title>0x007A0310  VisibleSectionManager::Unloader — Требует проверки · src/hyperlinked/patches/streamer/sections.cpp#L504 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="466" y="136" width="36" height="25" fill="#6e7681"><title>0x007A03E0  VisibleSectionManager::FindClosestBoundary — Требует проверки · src/hyperlinked/patches/streamer/sections.cpp#L486 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="395" y="161" width="26" height="26" fill="#6e7681"><title>0x007A0590  VisibleSectionManager::FindDrivableSection — Требует проверки · src/hyperlinked/patches/streamer/sections.cpp#L483 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="421" y="161" width="27" height="26" fill="#6e7681"><title>0x007A2FC0  VisibleSectionManager::GetSectionsToLoad — Требует проверки · src/hyperlinked/patches/streamer/sections.cpp#L477 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="448" y="161" width="27" height="26" fill="#6e7681"><title>0x007A3290  VisibleSectionManager::GetDrivableSection — Требует проверки · src/hyperlinked/patches/streamer/sections.cpp#L471 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="475" y="161" width="27" height="26" fill="#6e7681"><title>0x007A8880  VisibleSectionManager::Loader — Требует проверки · src/hyperlinked/patches/streamer/sections.cpp#L501 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M395 85h107v102h-107Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="399" y="102" font-size="14" pointer-events="none" style="stroke-width:3">sections</text>
+</g>
+<g><title>track_path — 0,0%  (0/2)</title>
+<rect x="395" y="187" width="53" height="16" fill="#6e7681"><title>0x0079DC60  track_path::manager::find_zone — Вызов EXE · src/hyperlib/streamer/track_path.cpp#L25 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="448" y="187" width="54" height="16" fill="#6e7681"><title>0x007A2390  track_path::manager::enable_barriers — Вызов EXE · src/hyperlib/streamer/track_path.cpp#L15 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M395 187h107v16h-107Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="399" y="200" font-size="11" pointer-events="none" style="stroke-width:3">track path</text>
+</g>
+<text x="518" y="76" font-size="19" text-anchor="start">Память</text>
+<text x="984" y="76" font-size="19" text-anchor="end">16,1%  (9/56)</text>
+<g><title>memory — 2,8%  (1/36)</title>
+<rect x="518" y="85" width="33" height="29" fill="#2ea043"><title>0x00477230  bMalloc — Реализация C++ · src/hyperlib/memory/memory.cpp#L429 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="551" y="85" width="33" height="29" fill="#6e7681"><title>0x00470D80  bGetFreeMemoryPoolNum — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="584" y="85" width="34" height="29" fill="#6e7681"><title>0x00470DB0  bReserveMemoryPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="618" y="85" width="33" height="29" fill="#6e7681"><title>0x00470DC0  bSetMemoryPoolOverrideInfo — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="651" y="85" width="33" height="29" fill="#6e7681"><title>0x00470DE0  bSetMemoryPoolDebugFill — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="684" y="85" width="34" height="29" fill="#6e7681"><title>0x00470E00  bIsInMemoryPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="718" y="85" width="33" height="29" fill="#6e7681"><title>0x00470E60  bSetMemoryPoolTopDirection — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="751" y="85" width="33" height="29" fill="#6e7681"><title>0x00470E80  bSetMemoryPoolDefaultAlignment — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="784" y="85" width="34" height="29" fill="#6e7681"><title>0x00470EA0  bSetMemoryPoolOverflowNumber — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="518" y="114" width="33" height="30" fill="#6e7681"><title>0x00470EF0  bGetMallocSize — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="551" y="114" width="33" height="30" fill="#6e7681"><title>0x00470F90  bGetMemoryPoolDebugName — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="584" y="114" width="34" height="30" fill="#6e7681"><title>0x00470FC0  bMemoryGetAllocationNumber — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="618" y="114" width="33" height="30" fill="#6e7681"><title>0x004750C0  bCountFreeMemory — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="651" y="114" width="33" height="30" fill="#6e7681"><title>0x004750F0  bLargestMalloc — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="684" y="114" width="34" height="30" fill="#6e7681"><title>0x00475160  bGetMemoryPoolNum — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="718" y="114" width="33" height="30" fill="#6e7681"><title>0x00475AC0  bMemoryGetAllocations — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="751" y="114" width="33" height="30" fill="#6e7681"><title>0x00475EA0  bMemoryPrintAllocationsByAddress — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="784" y="114" width="34" height="30" fill="#6e7681"><title>0x00476970  bInitMemoryPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="518" y="144" width="33" height="29" fill="#6e7681"><title>0x004769C0  bCloseMemoryPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="551" y="144" width="33" height="29" fill="#6e7681"><title>0x004769E0  bMemoryInit — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="584" y="144" width="34" height="29" fill="#6e7681"><title>0x00476A30  bMemoryClose — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="618" y="144" width="33" height="29" fill="#6e7681"><title>0x00476A60  bVerifyPoolIntegrity — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="651" y="144" width="33" height="29" fill="#6e7681"><title>0x00476B20  bWareMalloc — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="684" y="144" width="34" height="29" fill="#6e7681"><title>0x00476D70  bFree — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="718" y="144" width="33" height="29" fill="#6e7681"><title>0x00477540  SlotPoolManager::NewSlotPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="751" y="144" width="33" height="29" fill="#6e7681"><title>0x004775B0  SlotPool::ExpandSlotPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="784" y="144" width="34" height="29" fill="#6e7681"><title>0x00477630  SlotPool::GetAllocatedSlot — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="518" y="173" width="33" height="30" fill="#6e7681"><title>0x004777A0  SlotPool::Malloc — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="551" y="173" width="33" height="30" fill="#6e7681"><title>0x00477860  SlotPoolManager::CreateSlotPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="584" y="173" width="34" height="30" fill="#6e7681"><title>0x004778B0  SlotPoolManager::RemoveSlotPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="618" y="173" width="33" height="30" fill="#6e7681"><title>0x00477900  bSetMemoryPoolDebugTracing — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="651" y="173" width="33" height="30" fill="#6e7681"><title>0x00477AA0  bMemoryCreatePersistentPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="684" y="173" width="34" height="30" fill="#6e7681"><title>0x00477B80  bNewSlotPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="718" y="173" width="33" height="30" fill="#6e7681"><title>0x00477BD0  bDeleteSlotPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="751" y="173" width="33" height="30" fill="#6e7681"><title>0x00477BE0  bOMallocSlot — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="784" y="173" width="34" height="30" fill="#6e7681"><title>0x007A42E0  TrackStreamer::InitMemoryPool — Требует проверки · src/hyperlinked/patches/memory/memory.cpp · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M518 85h300v118h-300Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="522" y="102" font-size="14" pointer-events="none" style="stroke-width:3">memory</text>
+</g>
+<g><title>slot_pool — 88,9%  (8/9)</title>
+<rect x="818" y="85" width="37" height="29" fill="#2ea043"><title>0x0046F400  bMallocSlot — Реализация C++ · src/hyperlib/memory/slot_pool.cpp · Адаптер вызывает быстрый путь снятия слота (malloc_fast) без расширения пула и очистки памяти. Поведение в игре не проверено.</title></rect>
+<rect x="855" y="85" width="38" height="29" fill="#2ea043"><title>0x0046F420  bFreeSlot — Реализация C++ · src/hyperlib/memory/slot_pool.cpp · Адаптер освобождает слот и возвращает адрес пула, как исследованный нативный путь. Порядок записей отличается; поведение в игре не проверено.</title></rect>
+<rect x="818" y="114" width="37" height="30" fill="#2ea043"><title>0x0046F440  bIsSlotPoolFull — Реализация C++ · src/hyperlib/memory/slot_pool.hpp · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="855" y="114" width="38" height="30" fill="#2ea043"><title>0x0046F450  bCountFreeSlots — Реализация C++ · src/hyperlib/memory/slot_pool.hpp · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="818" y="144" width="37" height="29" fill="#2ea043"><title>0x0046F460  bCountTotalSlots — Реализация C++ · src/hyperlib/memory/slot_pool.hpp · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="855" y="144" width="38" height="29" fill="#2ea043"><title>0x0046F470  SlotPool::FlushSlotPool — Реализация C++ · src/hyperlib/memory/slot_pool.cpp · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="818" y="173" width="25" height="30" fill="#2ea043"><title>0x0046F4C0  SlotPool::GetSlotNumber — Реализация C++ · src/hyperlib/memory/slot_pool.cpp · Адаптер учитывает нулевой указатель на пул и иначе передаёт поиск в slot_pool::get_slot_number. Нативный ABI и нулевой случай сверены статически; поведение в игре не проверено.</title></rect>
+<rect x="843" y="173" width="25" height="30" fill="#2ea043"><title>0x00477740  SlotPool::Malloc — Реализация C++ · src/hyperlib/memory/slot_pool.cpp · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="868" y="173" width="25" height="30" fill="#6e7681"><title>0x004770C0  slot_pool::trim — Требует проверки · src/hyperlib/memory/slot_pool.cpp · C++ trim сопоставлен с псевдокодом оригинала для корректных блоков; различие после flush описано в документации. Машинный ABI и поведение в игре не проверены.</title></rect>
+<path d="M818 85h75v118h-75Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="822" y="99" font-size="11" pointer-events="none" style="stroke-width:3">slot pool</text>
+</g>
+<g><title>fast_mem — 0,0%  (0/6)</title>
+<rect x="893" y="85" width="30" height="32" fill="#6e7681"><title>0x006052F0  fast_mem::split_or_expand — Требует проверки · src/hyperlib/memory/fast_mem.cpp · Псевдокод REA показывает выделение нового блока расширения, связывание его с прежним и установку used в 0x10. Точное соответствие C++ по всем путям, ABI и поведение в игре не проверены.</title></rect>
+<rect x="923" y="85" width="30" height="32" fill="#6e7681"><title>0x00609D20  fast_mem::core_setup — Требует проверки · src/hyperlib/memory/fast_mem.cpp · Псевдокод инициализирует списки и получает базовый блок; проектный код добавляет проверки размера и nullptr перед записью заголовка. ABI и поведение в игре не проверены.</title></rect>
+<rect x="953" y="85" width="31" height="32" fill="#6e7681"><title>0x00609F50  fast_mem::assign_to_free — Требует проверки · src/hyperlib/memory/fast_mem.cpp · Псевдокод сопоставлен с продвижением курсора и добавлением блока в свободный список; успех возвращает 1. Точный ABI и поведение в игре не проверены.</title></rect>
+<rect x="893" y="117" width="30" height="32" fill="#6e7681"><title>0x0060A020  fast_mem::create_block — Требует проверки · src/hyperlib/memory/fast_mem.cpp · Псевдокод сопоставлен с созданием блока и заполнением перед выравниванием. C++ заранее проверяет ёмкость и повторно выравнивает после расширения; ABI и поведение в игре не проверены.</title></rect>
+<rect x="923" y="117" width="30" height="32" fill="#6e7681"><title>0x0060BA70  fast_mem::malloc — Требует проверки · src/hyperlib/memory/fast_mem.cpp · Псевдокод Ghidra показывает списки классов до 0x400, вызов 0x0060A020 при пустом списке, снятие головы и обнуление. В C++ добавлены проверки нулевого размера и неудачи выделения; ABI и поведение в игре не проверены.</title></rect>
+<rect x="953" y="117" width="31" height="32" fill="#6e7681"><title>0x00698FB0  fast_mem::emergency_initialization — Требует проверки · src/hyperlib/memory/fast_mem.cpp · Псевдодекомпиляция задаёт bytes=0x232000, имя gFastMem, expansion_size=0x2000 и track_max=0x19C. ABI и поведение в игре не проверены.</title></rect>
+<path d="M893 85h91v64h-91Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="897" y="102" font-size="14" pointer-events="none" style="stroke-width:3">fast mem</text>
+</g>
+<g><title>frame_pool — 0,0%  (0/5)</title>
+<rect x="893" y="149" width="45" height="27" fill="#6e7681"><title>0x00402850  frame_pool::malloc_matrix — Вызов EXE · src/hyperlib/memory/frame_pool.cpp#L171 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="938" y="149" width="46" height="27" fill="#6e7681"><title>0x00557F80  frame_pool::current_buffer_size — Вызов EXE · src/hyperlib/memory/frame_pool.cpp#L166 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="893" y="176" width="30" height="27" fill="#6e7681"><title>0x00557F90  frame_pool::allocate_buffers — Вызов EXE · src/hyperlib/memory/frame_pool.cpp#L151 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="923" y="176" width="30" height="27" fill="#6e7681"><title>0x00557FF0  frame_pool::free_buffers — Вызов EXE · src/hyperlib/memory/frame_pool.cpp#L156 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="953" y="176" width="31" height="27" fill="#6e7681"><title>0x00558040  frame_pool::reset_buffers — Вызов EXE · src/hyperlib/memory/frame_pool.cpp#L161 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M893 149h91v54h-91Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="897" y="166" font-size="14" pointer-events="none" style="stroke-width:3">frame pool</text>
+</g>
+<text x="16" y="237" font-size="15" text-anchor="start">Рендер</text>
+<text x="340" y="237" font-size="15" text-anchor="end">7,3%  (4/55)</text>
+<g><title>effect — 14,3%  (3/21)</title>
+<rect x="16" y="246" width="24" height="24" fill="#2ea043"><title>0x0071E660  eEffect::SetTransforms — Реализация C++ · src/hyperlib/renderer/effect.cpp#L202 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="40" y="246" width="25" height="24" fill="#2ea043"><title>0x00723600  eEffect::SetCurrentPass — Реализация C++ · src/hyperlinked/patches/renderer/effect.cpp#L776 · Активируемый detour вызывает C++ set_current_pass. Поведение отличается от EXE при пустой таблице техник, когда имя не задано и нет доступной low-LOD техники. Обработка ошибок D3DX не завершена.</title></rect>
+<rect x="65" y="246" width="25" height="24" fill="#2ea043"><title>0x00730250  eEffect::RecomputeTechniquesByDetail — Реализация C++ · src/hyperlib/renderer/effect.cpp · Активируемый detour вызывает C++ реализацию; ABI и знаковое распределение сопоставлены, сортировка при 2–28 записях изучена. Большие диапазоны и поведение в игре остаются непроверенными.</title></rect>
+<rect x="90" y="246" width="25" height="24" fill="#6e7681"><title>0x00713EE0  eEffect::ResetFilterParams — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L767 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="115" y="246" width="25" height="24" fill="#6e7681"><title>0x00714CC0  eEffect::SetBlendMatrices — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L782 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="16" y="270" width="24" height="25" fill="#6e7681"><title>0x0071DEB0  eEffect::SetTextureAnimation — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L791 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="40" y="270" width="25" height="25" fill="#6e7681"><title>0x0071DFA0  eEffect::SetLightContext — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L785 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="65" y="270" width="25" height="25" fill="#6e7681"><title>0x0071E030  eEffect::HandleMaterialData — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L749 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="90" y="270" width="25" height="25" fill="#6e7681"><title>0x0071E540  eEffect::SetPCABlendData — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L779 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="115" y="270" width="25" height="25" fill="#6e7681"><title>0x0071E9B0  eEffect::DrawFullScreenQuad — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L755 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="16" y="295" width="24" height="25" fill="#6e7681"><title>0x0071ECB0  eEffect::CommitAndDrawIndexed — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L794 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="40" y="295" width="25" height="25" fill="#6e7681"><title>0x007234A0  eEffect::SetTextureMaps — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L788 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="65" y="295" width="25" height="25" fill="#6e7681"><title>0x0072B5F0  eEffect::ConnectParameters — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L764 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="90" y="295" width="25" height="25" fill="#6e7681"><title>0x0072B660  eEffect::LoadEffectFromBuffer — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L770 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="115" y="295" width="25" height="25" fill="#6e7681"><title>0x0072C220  eEffect::~eEffect — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L746 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="16" y="320" width="20" height="25" fill="#6e7681"><title>0x0072F030  eEffect::Initialize — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L761 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="36" y="320" width="21" height="25" fill="#6e7681"><title>0x0073E6A0  ShaderLib::Close — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L802 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="57" y="320" width="21" height="25" fill="#6e7681"><title>0x0073E740  ShaderLib::Reinit — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L805 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="78" y="320" width="20" height="25" fill="#6e7681"><title>0x0073E7E0  ShaderLib::RecomputeTechniquesByDetail — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L808 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="98" y="320" width="21" height="25" fill="#6e7681"><title>0x00749790  eEffect::Start — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L758 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="119" y="320" width="21" height="25" fill="#6e7681"><title>0x00756AA0  ShaderLib::Init — Требует проверки · src/hyperlinked/patches/renderer/effect.cpp#L799 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M16 246h124v99h-124Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="20" y="263" font-size="14" pointer-events="none" style="stroke-width:3">effect</text>
+</g>
+<g><title>renderer — 0,0%  (0/10)</title>
+<rect x="140" y="246" width="29" height="24" fill="#6e7681"><title>0x0070FCF0  eInitFEEnvMapPlat — Вызов EXE · src/hyperlib/renderer/renderer.cpp · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="169" y="246" width="30" height="24" fill="#6e7681"><title>0x00710750  renderer::make_screenshot — Вызов EXE · src/hyperlib/renderer/renderer.cpp · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="140" y="270" width="19" height="25" fill="#6e7681"><title>0x00729A90  Нативный этап настраиваемого сброса рендера — Вызов EXE · src/hyperlib/renderer/renderer.cpp · Вызывается из renderer::reset при HYPER_USE_CUSTOM_RENDERER_RESET.</title></rect>
+<rect x="159" y="270" width="20" height="25" fill="#6e7681"><title>0x0072B370  Нативный сброс рендера — Вызов EXE · src/hyperlib/renderer/renderer.cpp · Вызывается из renderer::reset без HYPER_USE_CUSTOM_RENDERER_RESET.</title></rect>
+<rect x="179" y="270" width="20" height="25" fill="#6e7681"><title>0x00730CB0  renderer::render_fe — Вызов EXE · src/hyperlib/renderer/renderer.cpp · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="140" y="295" width="29" height="25" fill="#6e7681"><title>0x007311B0  RenderPlat::Frame::Render — Требует проверки · src/hyperlinked/patches/renderer/renderer.cpp#L38 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="169" y="295" width="30" height="25" fill="#6e7681"><title>0x007316A0  renderer::handle_cursor — Вызов EXE · src/hyperlib/renderer/renderer.cpp · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="140" y="320" width="19" height="25" fill="#6e7681"><title>0x0074E350  renderer::pre_display — Вызов EXE · src/hyperlib/renderer/renderer.cpp · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="159" y="320" width="20" height="25" fill="#6e7681"><title>0x007A1330  renderer::update_animations — Вызов EXE · src/hyperlib/renderer/renderer.cpp · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="179" y="320" width="20" height="25" fill="#6e7681"><title>0x007D5C60  renderer::setup_car_env_map — Вызов EXE · src/hyperlib/renderer/renderer.cpp · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M140 246h59v99h-59Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="144" y="260" font-size="11" pointer-events="none" style="stroke-width:3">rnd</text>
+</g>
+<g><title>visual_treatment — 0,0%  (0/5)</title>
+<rect x="199" y="246" width="35" height="20" fill="#6e7681"><title>0x00726430  visual_treatment::motion_blur — Вызов EXE · src/hyperlib/renderer/visual_treatment.cpp#L7 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="234" y="246" width="35" height="20" fill="#6e7681"><title>0x007268E0  visual_treatment::uves_over_cliff — Вызов EXE · src/hyperlib/renderer/visual_treatment.cpp#L12 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="199" y="266" width="23" height="21" fill="#6e7681"><title>0x00726A00  visual_treatment::uves_over_cliff_darken — Вызов EXE · src/hyperlib/renderer/visual_treatment.cpp#L17 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="222" y="266" width="23" height="21" fill="#6e7681"><title>0x00726AF0  visual_treatment::final_render — Вызов EXE · src/hyperlib/renderer/visual_treatment.cpp#L22 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="245" y="266" width="24" height="21" fill="#6e7681"><title>0x007D2470  visual_treatment::update — Вызов EXE · src/hyperlib/renderer/visual_treatment.cpp#L27 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M199 246h70v41h-70Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="203" y="260" font-size="11" pointer-events="none" style="stroke-width:3">visual</text>
+</g>
+<g><title>world_renderer — 20,0%  (1/5)</title>
+<rect x="199" y="287" width="25" height="29" fill="#2ea043"><title>0x00727780  CreateRenderingStrip — Реализация C++ · src/hyperlib/renderer/world_renderer.cpp#L238 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="224" y="287" width="25" height="29" fill="#6e7681"><title>0x00727230  RenderWorldInGame — Требует проверки · src/hyperlinked/patches/renderer/world_renderer.cpp#L196 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="199" y="316" width="16" height="29" fill="#6e7681"><title>0x007275A0  DepthShaderPrepass — Требует проверки · src/hyperlinked/patches/renderer/world_renderer.cpp#L208 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="215" y="316" width="17" height="29" fill="#6e7681"><title>0x00727930  CreateRenderingModel — Требует проверки · src/hyperlinked/patches/renderer/world_renderer.cpp#L199 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="232" y="316" width="17" height="29" fill="#6e7681"><title>0x0072C9B0  SortModelsAndDrawWorld — Требует проверки · src/hyperlinked/patches/renderer/world_renderer.cpp#L205 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M199 287h50v58h-50Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="203" y="301" font-size="11" pointer-events="none" style="stroke-width:3">world</text>
+</g>
+<g><title>directx — 0,0%  (0/2)</title>
+<rect x="249" y="287" width="20" height="29" fill="#6e7681"><title>0x00710100  CreateD3DPresentParameters — Требует проверки · src/hyperlinked/patches/renderer/directx.cpp#L74 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="249" y="316" width="20" height="29" fill="#6e7681"><title>0x0071BED0  ResetAllRenderingStates — Требует проверки · src/hyperlinked/patches/renderer/directx.cpp#L77 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M249 287h20v58h-20Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="253" y="301" font-size="11" pointer-events="none" style="stroke-width:3">DX</text>
+</g>
+<g><title>culling — 0,0%  (0/2)</title>
+<rect x="269" y="246" width="24" height="25" fill="#6e7681"><title>0x007103C0  SetupWorldCulling — Требует проверки · src/hyperlinked/patches/renderer/culling.cpp#L81 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="269" y="271" width="24" height="25" fill="#6e7681"><title>0x0079AFA0  GrandSceneryCullInfo::StuffScenery — Требует проверки · src/hyperlinked/patches/renderer/culling.cpp#L84 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M269 246h24v50h-24Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="273" y="260" font-size="11" pointer-events="none" style="stroke-width:3">cu</text>
+</g>
+<g><title>rain_renderer — 0,0%  (0/2)</title>
+<rect x="293" y="246" width="23" height="25" fill="#6e7681"><title>0x00722CB0  rain_renderer::render — Вызов EXE · src/hyperlib/renderer/rain_renderer.cpp#L79 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="316" y="246" width="24" height="25" fill="#6e7681"><title>0x007D8240  rain::update_and_render — Вызов EXE · src/hyperlib/renderer/rain_renderer.cpp#L8 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M293 246h47v25h-47Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="297" y="260" font-size="11" pointer-events="none" style="stroke-width:3">rain</text>
+</g>
+<g><title>fog_renderer — 0,0%  (0/2)</title>
+<rect x="293" y="271" width="23" height="25" fill="#6e7681"><title>0x007C8130  Интерполяция параметров тумана по расстоянию — Вызов EXE · src/hyperlib/renderer/fog_renderer.cpp#L34 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="316" y="271" width="24" height="25" fill="#6e7681"><title>0x0083F110  Запрос индекса альтернативного источника тумана — Вызов EXE · src/hyperlib/renderer/fog_renderer.cpp#L106 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M293 271h47v25h-47Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="297" y="285" font-size="11" pointer-events="none" style="stroke-width:3">fog</text>
+</g>
+<g><title>anim_scene — 0,0%  (0/1)</title>
+<rect x="269" y="296" width="36" height="16" fill="#6e7681"><title>0x00456070  anim_scene::render — Вызов EXE · src/hyperlib/renderer/anim_scene.cpp#L7 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M269 296h36v16h-36Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="273" y="309" font-size="11" pointer-events="none" style="stroke-width:3">anim</text>
+</g>
+<g><title>face_pixelation — 0,0%  (0/1)</title>
+<rect x="269" y="312" width="18" height="33" fill="#6e7681"><title>0x00722FC0  face_pixelation::render — Вызов EXE · src/hyperlib/renderer/face_pixelation.cpp#L22 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M269 312h18v33h-18Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="273" y="326" font-size="11" pointer-events="none" style="stroke-width:3">FP</text>
+</g>
+<g><title>targets — 0,0%  (0/1)</title>
+<rect x="287" y="312" width="18" height="33" fill="#6e7681"><title>0x007498F0  eRenderView::Update — Требует проверки · src/hyperlinked/patches/renderer/targets.cpp#L44 · Адаптер написан, его инициализация отсутствует в активной цепочке patches::init().</title></rect>
+<path d="M287 312h18v33h-18Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="291" y="326" font-size="11" pointer-events="none" style="stroke-width:3">RT</text>
+</g>
+<g><title>particle_renderer — 0,0%  (0/1)</title>
+<rect x="305" y="296" width="35" height="16" fill="#6e7681"><title>0x0075AA10  particle_renderer::render — Вызов EXE · src/hyperlib/renderer/particle_renderer.cpp#L8 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M305 296h35v16h-35Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="309" y="309" font-size="11" pointer-events="none" style="stroke-width:3">FX</text>
+</g>
+<g><title>skid_renderer — 0,0%  (0/1)</title>
+<rect x="305" y="312" width="18" height="33" fill="#6e7681"><title>0x0079D6A0  skid_renderer::render — Вызов EXE · src/hyperlib/renderer/skid_renderer.cpp#L10 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M305 312h18v33h-18Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="309" y="326" font-size="11" pointer-events="none" style="stroke-width:3">SK</text>
+</g>
+<g><title>model_renderer — 0,0%  (0/1)</title>
+<rect x="323" y="312" width="17" height="33" fill="#6e7681"><title>0x007D1C40  model_renderer::render — Вызов EXE · src/hyperlib/renderer/model_renderer.cpp#L8 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M323 312h17v33h-17Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="327" y="326" font-size="11" pointer-events="none" style="stroke-width:3">MD</text>
+</g>
+<text x="356" y="237" font-size="15" text-anchor="start">Камера и свет</text>
+<text x="669" y="237" font-size="15" text-anchor="end">23,3%  (10/43)</text>
+<g><title>Заметки — 0,0%  (0/10)</title>
+<rect x="356" y="246" width="36" height="24" fill="#6e7681"><title>0x0073FA00  Преобразование младших тетрад цвета в float — Требует проверки · .agents/skills/hyperlinked-reconstruction/references/evidence.md#L7 · Поведение этой точки зафиксировано статически; соответствующий путь проекта ещё не сверён.</title></rect>
+<rect x="392" y="246" width="37" height="24" fill="#6e7681"><title>0x007461E0  Добавление пакета в динамический список — Требует проверки · .agents/skills/hyperlinked-reconstruction/references/evidence.md#L26 · Поведение этой точки зафиксировано статически; соответствующий путь проекта ещё не сверён.</title></rect>
+<rect x="356" y="270" width="24" height="25" fill="#6e7681"><title>0x00746210  Отвязка узла динамического списка — Требует проверки · .agents/skills/hyperlinked-reconstruction/references/evidence.md#L23 · Поведение этой точки зафиксировано статически; соответствующий путь проекта ещё не сверён.</title></rect>
+<rect x="380" y="270" width="24" height="25" fill="#6e7681"><title>0x0074A380  Настройка камеры фары — Требует проверки · docs/RENDER_CAMERA_LIGHTS.md#L121 · Поведение описано статически; степень покрытия оригинальной точки проектным путём требует отдельной сверки.</title></rect>
+<rect x="404" y="270" width="25" height="25" fill="#6e7681"><title>0x007AE6F0  Чтение значения выбора камеры фары — Требует проверки · .agents/skills/hyperlinked-reconstruction/references/evidence.md#L7 · Поведение этой точки зафиксировано статически; соответствующий путь проекта ещё не сверён.</title></rect>
+<rect x="356" y="295" width="36" height="25" fill="#6e7681"><title>0x007AE710  Чтение флагов выбора камеры фары — Требует проверки · .agents/skills/hyperlinked-reconstruction/references/evidence.md#L7 · Поведение этой точки зафиксировано статически; соответствующий путь проекта ещё не сверён.</title></rect>
+<rect x="392" y="295" width="37" height="25" fill="#6e7681"><title>0x007AE740  Чтение байтов цвета объекта — Требует проверки · .agents/skills/hyperlinked-reconstruction/references/evidence.md#L7 · Поведение этой точки зафиксировано статически; соответствующий путь проекта ещё не сверён.</title></rect>
+<rect x="356" y="320" width="24" height="25" fill="#6e7681"><title>0x007BEE10  Подготовка пакета Car Lights — Требует проверки · docs/RENDER_CAMERA_LIGHTS.md#L99 · В проекте есть отдельный помощник для собственных пакетов. Нативный путь владеет другими записями.</title></rect>
+<rect x="380" y="320" width="24" height="25" fill="#6e7681"><title>0x007D5280  Очистка объекта с пакетом Car Lights — Требует проверки · docs/RENDER_CAMERA_LIGHTS.md#L74 · Исследован порядок отвязки оригинальных объектов. Помощник проекта рассчитан на записи вызывающей стороны.</title></rect>
+<rect x="404" y="320" width="25" height="25" fill="#6e7681"><title>0x007E55E0  Инициализация объекта с пакетом Car Lights — Требует проверки · docs/RENDER_CAMERA_LIGHTS.md#L74 · Зафиксированы инициализация списка и вызов наполнения пакета. Полная реконструкция объекта не установлена.</title></rect>
+<path d="M356 246h73v99h-73Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="360" y="260" font-size="11" pointer-events="none" style="stroke-width:3">Заметки</text>
+</g>
+<g><title>flare_renderer — 0,0%  (0/9)</title>
+<rect x="429" y="246" width="32" height="24" fill="#6e7681"><title>0x0073A170  eInitLightFlarePool — Требует проверки · src/hyperlinked/patches/renderer/flare_renderer.cpp#L340 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="461" y="246" width="33" height="24" fill="#6e7681"><title>0x0073A1F0  eResetLightFlarePool — Требует проверки · src/hyperlinked/patches/renderer/flare_renderer.cpp#L343 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="429" y="270" width="32" height="25" fill="#6e7681"><title>0x00749C10  FlarePool::FlarePool — Требует проверки · src/hyperlinked/patches/renderer/flare_renderer.cpp#L346 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="461" y="270" width="33" height="25" fill="#6e7681"><title>0x00749C80  FlarePool::~FlarePool — Требует проверки · src/hyperlinked/patches/renderer/flare_renderer.cpp#L349 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="429" y="295" width="32" height="25" fill="#6e7681"><title>0x00749CB0  FlarePool::Lock — Требует проверки · src/hyperlinked/patches/renderer/flare_renderer.cpp#L352 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="461" y="295" width="33" height="25" fill="#6e7681"><title>0x00749E50  FlarePool::Unlock — Требует проверки · src/hyperlinked/patches/renderer/flare_renderer.cpp#L355 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="429" y="320" width="21" height="25" fill="#6e7681"><title>0x00749E80  FlarePool::Render — Требует проверки · src/hyperlinked/patches/renderer/flare_renderer.cpp#L358 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="450" y="320" width="22" height="25" fill="#6e7681"><title>0x0074D330  eRenderLightFlare — Требует проверки · src/hyperlinked/patches/renderer/flare_renderer.cpp#L334 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="472" y="320" width="22" height="25" fill="#6e7681"><title>0x007507D0  eRenderLightFlarePool — Требует проверки · src/hyperlinked/patches/renderer/flare_renderer.cpp#L337 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M429 246h65v99h-65Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="433" y="260" font-size="11" pointer-events="none" style="stroke-width:3">flare</text>
+</g>
+<g><title>light_renderer — 87,5%  (7/8)</title>
+<rect x="494" y="246" width="23" height="30" fill="#2ea043"><title>0x007397B0  elSetupEnvMap — Реализация C++ · src/hyperlib/renderer/light_renderer.cpp#L86 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="517" y="246" width="24" height="30" fill="#2ea043"><title>0x00739920  elResetLightContext — Реализация C++ · src/hyperlib/renderer/light_renderer.cpp#L8 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="541" y="246" width="24" height="30" fill="#2ea043"><title>0x00746230  elQueryLightDatabase — Реализация C++ · src/hyperlib/renderer/light_renderer.cpp#L282 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="565" y="246" width="24" height="30" fill="#2ea043"><title>0x00746520  elRotateLightContext — Реализация C++ · src/hyperlib/renderer/light_renderer.cpp#L37 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="494" y="276" width="23" height="31" fill="#2ea043"><title>0x00746A00  elSetupLights — Реализация C++ · src/hyperlib/renderer/light_renderer.cpp#L125 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="517" y="276" width="24" height="31" fill="#2ea043"><title>0x007472D0  elSetupLightContext — Реализация C++ · src/hyperlib/renderer/light_renderer.cpp#L13 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="541" y="276" width="24" height="31" fill="#2ea043"><title>0x00747340  elCloneLightContext — Реализация C++ · src/hyperlib/renderer/light_renderer.cpp#L28 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="565" y="276" width="24" height="31" fill="#6e7681"><title>0x007381A0  Внутренний запрос источников света — Требует проверки · src/hyperlib/renderer/light_renderer.cpp#L282 · Исследована внутренняя процедура запроса. Статус полной привязки её поведения к проектному пути не установлен.</title></rect>
+<path d="M494 246h95v61h-95Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="498" y="263" font-size="14" pointer-events="none" style="stroke-width:3">light</text>
+</g>
+<g><title>view — 40,0%  (2/5)</title>
+<rect x="494" y="307" width="19" height="38" fill="#2ea043"><title>0x00559DE0  eView::SetupWorldLightContext — Реализация C++ · src/hyperlib/renderer/view.cpp#L410 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="513" y="307" width="19" height="38" fill="#2ea043"><title>0x0071B780  eViewPlatInfo::CalculateViewMatrices — Реализация C++ · src/hyperlib/renderer/view.cpp#L238 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="532" y="307" width="19" height="38" fill="#6e7681"><title>0x00715F50  Проверка направленной shadow sphere относительно frustum — Вызов EXE · src/hyperlib/renderer/view.cpp#L215 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="551" y="307" width="19" height="38" fill="#6e7681"><title>0x00716060  Проверка shadow bbox относительно frustum — Вызов EXE · src/hyperlib/renderer/view.cpp#L190 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="570" y="307" width="19" height="38" fill="#6e7681"><title>0x00729320  eViewPlatInterface::Render — Требует проверки · src/hyperlinked/patches/renderer/view.cpp#L135 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M494 307h95v38h-95Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="498" y="324" font-size="14" pointer-events="none" style="stroke-width:3">view</text>
+</g>
+<g><title>time_of_day — 0,0%  (0/4)</title>
+<rect x="589" y="246" width="20" height="36" fill="#6e7681"><title>0x00678410  Резервные данные атрибута освещения — Вызов EXE · src/hyperlib/renderer/time_of_day.cpp#L41 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="609" y="246" width="20" height="36" fill="#6e7681"><title>0x007F0C00  Выборка профилей освещения времени суток — Требует проверки · src/hyperlib/renderer/time_of_day.cpp#L45 · Локальный помощник sample_lighting используется из проектного time_of_day::update. Адрес и поведение сопоставлены статически. Подмена нативного входа не установлена.</title></rect>
+<rect x="629" y="246" width="20" height="36" fill="#6e7681"><title>0x007F0EB0  Смешивание освещения времени суток — Требует проверки · src/hyperlib/renderer/time_of_day.cpp#L83 · Локальный помощник apply_lighting используется из проектного time_of_day::update. Адрес и поведение сопоставлены статически. Подмена нативного входа не установлена.</title></rect>
+<rect x="649" y="246" width="20" height="36" fill="#6e7681"><title>0x007F12A0  Обновление выборки освещения времени суток — Требует проверки · src/hyperlib/renderer/time_of_day.cpp#L216 · Сверены вызовы выборки и смешивания; границы соответствия всей функции ещё требуют проверки.</title></rect>
+<path d="M589 246h80v36h-80Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="593" y="260" font-size="11" pointer-events="none" style="stroke-width:3">time of day</text>
+</g>
+<g><title>vehicle_render_conn — 0,0%  (0/4)</title>
+<rect x="589" y="282" width="23" height="31" fill="#6e7681"><title>0x007BF810  Обновление мировых автомобильных огней — Частичная реализация · src/hyperlib/renderer/vehicle_render_conn.cpp#L56 · Место вызова 0x007CCADF подменяется при совпадении исходной инструкции. Для числа профилей выше ёмкости проектных записей используется оригинал.</title></rect>
+<rect x="612" y="282" width="23" height="31" fill="#6e7681"><title>0x007CCA20  vehicle_render_conn::render_world — Вызов EXE · src/hyperlib/renderer/vehicle_render_conn.cpp#L48 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="589" y="313" width="23" height="32" fill="#6e7681"><title>0x007CCAD0  vehicle_render_conn::render_flares — Вызов EXE · src/hyperlib/renderer/vehicle_render_conn.cpp#L53 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="612" y="313" width="23" height="32" fill="#6e7681"><title>0x007E0F00  vehicle_render_conn::render_fe — Вызов EXE · src/hyperlib/renderer/vehicle_render_conn.cpp#L43 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M589 282h46v63h-46Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="593" y="296" font-size="11" pointer-events="none" style="stroke-width:3">cars</text>
+</g>
+<g><title>camera — 100,0%  (1/1)</title>
+<rect x="635" y="282" width="34" height="21" fill="#2ea043"><title>0x004822F0  Camera::SetCameraMatrix — Реализация C++ · src/hyperlib/renderer/camera.cpp#L88 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<path d="M635 282h34v21h-34Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="639" y="296" font-size="11" pointer-events="none" style="stroke-width:3">cam</text>
+</g>
+<g><title>renderer — 0,0%  (0/1)</title>
+<rect x="635" y="303" width="34" height="21" fill="#6e7681"><title>0x0074A4E0  Выбор кандидатов для камер фар — Требует проверки · src/hyperlib/renderer/renderer.cpp · В документации описан нативный алгоритм. Соответствие изменений renderer::update_headlight_views поведению оригинала требует отдельной сверки.</title></rect>
+<path d="M635 303h34v21h-34Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="639" y="317" font-size="11" pointer-events="none" style="stroke-width:3">rnd</text>
+</g>
+<g><title>streak_renderer — 0,0%  (0/1)</title>
+<rect x="635" y="324" width="34" height="21" fill="#6e7681"><title>0x0074E540  streak_renderer::render — Вызов EXE · src/hyperlib/renderer/streak_renderer.cpp#L8 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M635 324h34v21h-34Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="639" y="338" font-size="11" pointer-events="none" style="stroke-width:3">str</text>
+</g>
+<text x="685" y="237" font-size="15" text-anchor="start">Ресурсы</text>
+<text x="984" y="237" font-size="15" text-anchor="end">14,3%  (4/28)</text>
+<g><title>scenery — 18,2%  (2/11)</title>
+<rect x="685" y="246" width="39" height="33" fill="#2ea043"><title>0x0079F150  SceneryOverrideInfo::AssignOverrides — Реализация C++ · src/hyperlib/assets/scenery.cpp#L24 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="724" y="246" width="39" height="33" fill="#2ea043"><title>0x0079F250  SceneryOverrideInfo::SetExcludeFlags — Реализация C++ · src/hyperlib/assets/scenery.cpp#L12 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="763" y="246" width="39" height="33" fill="#6e7681"><title>0x0079F540  LoaderSceneryGroup — Требует проверки · src/hyperlinked/patches/assets/scenery.cpp#L412 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="685" y="279" width="29" height="33" fill="#6e7681"><title>0x0079F5A0  UnloaderSceneryGroup — Требует проверки · src/hyperlinked/patches/assets/scenery.cpp#L415 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="714" y="279" width="29" height="33" fill="#6e7681"><title>0x0079F610  FindSceneryGroup — Требует проверки · src/hyperlinked/patches/assets/scenery.cpp#L409 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="743" y="279" width="29" height="33" fill="#6e7681"><title>0x007A2D50  SceneryGroup::EnableRendering — Требует проверки · src/hyperlinked/patches/assets/scenery.cpp#L397 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="772" y="279" width="30" height="33" fill="#6e7681"><title>0x007A2DD0  SceneryGroup::DisableRendering — Требует проверки · src/hyperlinked/patches/assets/scenery.cpp#L400 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="685" y="312" width="29" height="33" fill="#6e7681"><title>0x007A2E30  EnableSceneryGroup — Требует проверки · src/hyperlinked/patches/assets/scenery.cpp#L403 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="714" y="312" width="29" height="33" fill="#6e7681"><title>0x007A2E90  DisableSceneryGroup — Требует проверки · src/hyperlinked/patches/assets/scenery.cpp#L406 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="743" y="312" width="29" height="33" fill="#6e7681"><title>0x007A6050  UnloaderScenery — Требует проверки · src/hyperlinked/patches/assets/scenery.cpp#L421 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="772" y="312" width="30" height="33" fill="#6e7681"><title>0x007A73F0  LoaderScenery — Требует проверки · src/hyperlinked/patches/assets/scenery.cpp#L418 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M685 246h117v99h-117Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="689" y="263" font-size="14" pointer-events="none" style="stroke-width:3">scenery</text>
+</g>
+<g><title>world_anims — 33,3%  (2/6)</title>
+<rect x="802" y="246" width="32" height="33" fill="#2ea043"><title>0x0045C7F0  WorldAnimLoader — Реализация C++ · src/hyperlib/assets/world_anims.cpp#L60 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="834" y="246" width="32" height="33" fill="#2ea043"><title>0x0045DD00  WorldAnimUnloader — Реализация C++ · src/hyperlib/assets/world_anims.cpp#L181 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="802" y="279" width="32" height="33" fill="#6e7681"><title>0x00451040  world_anim::instance::add_anim_node — Вызов EXE · src/hyperlib/assets/world_anims.cpp#L15 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="834" y="279" width="32" height="33" fill="#6e7681"><title>0x00459BF0  world_anim::instance::init — Вызов EXE · src/hyperlib/assets/world_anims.cpp#L20 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="802" y="312" width="32" height="33" fill="#6e7681"><title>0x0045C740  world_anim::tree_pool::alloc_tree — Вызов EXE · src/hyperlib/assets/world_anims.cpp#L25 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="834" y="312" width="32" height="33" fill="#6e7681"><title>0x0045DC80  world_anim::tree_pool::dealloc_tree — Вызов EXE · src/hyperlib/assets/world_anims.cpp#L30 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M802 246h64v99h-64Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="806" y="260" font-size="11" pointer-events="none" style="stroke-width:3">anims</text>
+</g>
+<g><title>loader — 0,0%  (0/6)</title>
+<rect x="866" y="246" width="32" height="33" fill="#6e7681"><title>0x00699320  CallChunkLoader — Вызов EXE · src/hyperlib/assets/loader.cpp#L28 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="898" y="246" width="32" height="33" fill="#6e7681"><title>0x006997A0  loader::set_delayed_resource_callback — Вызов EXE · src/hyperlib/assets/loader.cpp#L15 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="866" y="279" width="32" height="33" fill="#6e7681"><title>0x006A83A0  loader::unload_chunks — Вызов EXE · src/hyperlib/assets/loader.cpp#L36 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="898" y="279" width="32" height="33" fill="#6e7681"><title>0x006AD870  EndianSwapChunksIfNeeded — Требует проверки · src/hyperlinked/patches/assets/loader.cpp#L86 · Адаптер написан, его инициализация отсутствует в активной цепочке patches::init().</title></rect>
+<rect x="866" y="312" width="32" height="33" fill="#6e7681"><title>0x006ADBC0  LoadTempPermChunks — Требует проверки · src/hyperlinked/patches/assets/loader.cpp#L89 · Адаптер написан, его инициализация отсутствует в активной цепочке patches::init().</title></rect>
+<rect x="898" y="312" width="32" height="33" fill="#6e7681"><title>0x006B68D0  loader::service_resource_loading — Вызов EXE · src/hyperlib/assets/loader.cpp#L10 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M866 246h64v99h-64Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="870" y="260" font-size="11" pointer-events="none" style="stroke-width:3">loader</text>
+</g>
+<g><title>textures — 0,0%  (0/4)</title>
+<rect x="930" y="246" width="27" height="39" fill="#6e7681"><title>0x0055A100  texture::get_texture_page_range — Вызов EXE · src/hyperlib/assets/textures.cpp#L139 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="957" y="246" width="27" height="39" fill="#6e7681"><title>0x0055CFD0  texture::get_texture_info — Вызов EXE · src/hyperlib/assets/textures.cpp#L134 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="930" y="285" width="27" height="40" fill="#6e7681"><title>0x0055DF50  texture::set_e_texture_key — Вызов EXE · src/hyperlib/assets/textures.cpp#L144 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="957" y="285" width="27" height="40" fill="#6e7681"><title>0x0073B9E0  RenderState::Init — Требует проверки · src/hyperlinked/patches/assets/textures.cpp#L44 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<path d="M930 246h54v79h-54Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="934" y="260" font-size="11" pointer-events="none" style="stroke-width:3">texture</text>
+</g>
+<g><title>props — 0,0%  (0/1)</title>
+<rect x="930" y="325" width="54" height="20" fill="#6e7681"><title>0x0080D090  props::sync_overrides — Вызов EXE · src/hyperlib/assets/props.cpp#L7 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M930 325h54v20h-54Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="934" y="339" font-size="11" pointer-events="none" style="stroke-width:3">props</text>
+</g>
+<text x="16" y="379" font-size="15" text-anchor="start">Ядро</text>
+<text x="334" y="379" font-size="15" text-anchor="end">0,0%  (0/9)</text>
+<g><title>utils — 0,0%  (0/5)</title>
+<rect x="16" y="388" width="35" height="42" fill="#6e7681"><title>0x0046CE30  utils::init_ticker — Вызов EXE · src/hyperlib/utils/utils.cpp#L12 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="51" y="388" width="35" height="42" fill="#6e7681"><title>0x0046CEC0  utils::get_ticker — Вызов EXE · src/hyperlib/utils/utils.cpp#L17 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="86" y="388" width="36" height="42" fill="#6e7681"><title>0x0046CEF0  utils::get_ticker_difference — Вызов EXE · src/hyperlib/utils/utils.cpp#L27 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="122" y="388" width="35" height="42" fill="#6e7681"><title>0x0046D0E0  utils::thread_yield — Вызов EXE · src/hyperlib/utils/utils.cpp#L54 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="157" y="388" width="36" height="42" fill="#6e7681"><title>0x00473170  utils::get_ticker_difference — Вызов EXE · src/hyperlib/utils/utils.cpp#L22 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M16 388h177v42h-177Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="20" y="405" font-size="14" pointer-events="none" style="stroke-width:3">utils</text>
+</g>
+<g><title>math — 0,0%  (0/3)</title>
+<rect x="193" y="388" width="35" height="42" fill="#6e7681"><title>0x0046F760  Нормализация вектора для look-at — Требует проверки · src/hyperlib/math.cpp#L904 · Операция восстановлена как локальная лямбда внутри проектного look-at. Подмена самостоятельной точки NFSC.exe не установлена.</title></rect>
+<rect x="228" y="388" width="35" height="42" fill="#6e7681"><title>0x0046FA90  Векторное произведение для look-at — Требует проверки · src/hyperlib/math.cpp#L918 · Операция восстановлена как локальная лямбда внутри проектного look-at. Подмена самостоятельной точки NFSC.exe не установлена.</title></rect>
+<rect x="263" y="388" width="36" height="42" fill="#6e7681"><title>0x0071B430  Построение матрицы look-at — Требует проверки · src/hyperlib/math.cpp#L900 · Проектный расчёт используется как минимум в подключённой подготовке солнечного контекста. Для оригинального входа и остальных вызовов подмена не установлена. Совпадение с округлением x87 не проверено.</title></rect>
+<path d="M193 388h106v42h-106Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="197" y="405" font-size="14" pointer-events="none" style="stroke-width:3">math</text>
+</g>
+<g><title>file — 0,0%  (0/1)</title>
+<rect x="299" y="388" width="35" height="42" fill="#6e7681"><title>0x006B48B0  file::add_queued_file — Вызов EXE · src/hyperlib/utils/file.cpp#L12 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M299 388h35v42h-35Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="303" y="402" font-size="11" pointer-events="none" style="stroke-width:3">file</text>
+</g>
+<text x="350" y="379" font-size="15" text-anchor="start">Мир</text>
+<text x="669" y="379" font-size="15" text-anchor="end">33,3%  (3/9)</text>
+<g><title>world — 60,0%  (3/5)</title>
+<rect x="350" y="388" width="35" height="42" fill="#2ea043"><title>0x006A8A80  InitTopologyAndSceneryGroups — Реализация C++ · src/hyperlib/world/world.cpp#L53 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="385" y="388" width="35" height="42" fill="#2ea043"><title>0x006A8AD0  RedoTopologyAndSceneryGroups — Реализация C++ · src/hyperlib/world/world.cpp#L64 · По исходникам зарегистрирован переход с этого адреса на проектную реализацию C++. Эквивалентность оригиналу и поведение в игре требуют отдельной проверки.</title></rect>
+<rect x="420" y="388" width="36" height="42" fill="#2ea043"><title>0x007990A0  SetupTopologyAndScenery — Реализация C++ · src/hyperlib/world/world.cpp#L53 · Адаптер этого входа вызывает то же тело C++, что адаптер 0x006A8A80.</title></rect>
+<rect x="456" y="388" width="35" height="42" fill="#6e7681"><title>0x007AF8F0  world::notify_sky_loader — Вызов EXE · src/hyperlib/world/world.cpp#L23 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="491" y="388" width="36" height="42" fill="#6e7681"><title>0x007BBE70  world::init — Вызов EXE · src/hyperlib/world/world.cpp#L10 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M350 388h177v42h-177Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="354" y="405" font-size="14" pointer-events="none" style="stroke-width:3">world</text>
+</g>
+<g><title>collision — 0,0%  (0/4)</title>
+<rect x="527" y="388" width="35" height="42" fill="#6e7681"><title>0x006A1590  Освобождение памяти (free) — Вызов EXE · src/hyperlib/world/collision.cpp#L143 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="562" y="388" width="36" height="42" fill="#6e7681"><title>0x0080E460  WCollisionAssets::WCollisionAssets — Требует проверки · src/hyperlinked/patches/world/collision.cpp#L77 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="598" y="388" width="35" height="42" fill="#6e7681"><title>0x0080E5D0  WCollisionAssets::~WCollisionAssets — Требует проверки · src/hyperlinked/patches/world/collision.cpp#L80 · В исходниках есть переход на адаптер; тело и путь выполнения ещё не сверены для этой карты.</title></rect>
+<rect x="633" y="388" width="36" height="42" fill="#6e7681"><title>0x00816DF0  collision::manager::get_world_height_at_point_rigorous — Вызов EXE · src/hyperlib/world/collision.cpp#L10 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M527 388h142v42h-142Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="531" y="405" font-size="14" pointer-events="none" style="stroke-width:3">collision</text>
+</g>
+<text x="685" y="379" font-size="15" text-anchor="start">Игровые системы и UI</text>
+<text x="984" y="379" font-size="15" text-anchor="end">0,0%  (0/5)</text>
+<g><title>g_race — 0,0%  (0/2)</title>
+<rect x="685" y="388" width="60" height="42" fill="#6e7681"><title>0x0047AA00  g_race::status::is_drift — Вызов EXE · src/hyperlib/gameplay/g_race.cpp#L8 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<rect x="745" y="388" width="60" height="42" fill="#6e7681"><title>0x0061AAF0  g_race::status::is_checkpoint — Вызов EXE · src/hyperlib/gameplay/g_race.cpp#L13 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M685 388h120v42h-120Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="689" y="405" font-size="14" pointer-events="none" style="stroke-width:3">g race</text>
+</g>
+<g><title>gps — 0,0%  (0/1)</title>
+<rect x="805" y="388" width="60" height="42" fill="#6e7681"><title>0x0042ADF0  gps::render — Вызов EXE · src/hyperlib/gameplay/gps.cpp#L7 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M805 388h60v42h-60Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="809" y="402" font-size="11" pointer-events="none" style="stroke-width:3">gps</text>
+</g>
+<g><title>feng_hud — 0,0%  (0/1)</title>
+<rect x="865" y="388" width="60" height="42" fill="#6e7681"><title>0x005E3D60  feng_hud::should_rvm_be_visible — Вызов EXE · src/hyperlib/ui/feng_hud.cpp#L7 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M865 388h60v42h-60Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="869" y="402" font-size="11" pointer-events="none" style="stroke-width:3">feng hud</text>
+</g>
+<g><title>photo — 0,0%  (0/1)</title>
+<rect x="925" y="388" width="59" height="42" fill="#6e7681"><title>0x00743380  photo::mode::take_photo — Вызов EXE · src/hyperlib/gameplay/photo.cpp#L12 · Исходник вызывает функцию по этому адресу в NFSC.exe.</title></rect>
+<path d="M925 388h59v42h-59Z" fill="none" stroke="#0d1117" stroke-width="3"/>
+<text x="929" y="402" font-size="11" pointer-events="none" style="stroke-width:3">photo</text>
+</g>
+<text x="16" y="461" font-size="15" text-anchor="start">Реализация C++ — 34   ·   Вызов EXE — 64   ·   Частичная реализация — 1   ·   Требует проверки — 174</text>
+<text x="16" y="487" font-size="15" text-anchor="start">Одна ячейка — один адрес реестра. Карта не оценивает работоспособность в игре.</text>
+</svg>

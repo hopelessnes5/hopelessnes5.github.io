@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "project": "bfv",
+  "metric": "client_implemented",
+  "registry": "metadata/registry.json",
+  "sampling": "last_first_parent_commit_per_utc_day",
+  "done_states": [
+    "implemented",
+    "behavior_verified"
+  ],
+  "points": [
+    {
+      "date": "2026-10-27",
+      "commit": "450774ca989a549ece3d550bb0148a7b745a1cc6",
+      "total": 48,
+      "done": 10,
+      "counts": {
+        "discovered": 2,
+        "analyzed": 36,
+        "implemented": 0,
+        "behavior_verified": 10
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "commit": "62edeaa638cbb669598a9a82d02c5e685a428d00",
+      "total": 48,
+      "done": 10,
+      "counts": {
+        "discovered": 2,
+        "analyzed": 36,
+        "implemented": 0,
+        "behavior_verified": 10
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "commit": "51230a13f7ca284ee8ab9b0ba58faa4a8e36d76e",
+      "total": 48,
+      "done": 10,
+      "counts": {
+        "discovered": 2,
+        "analyzed": 36,
+        "implemented": 0,
+        "behavior_verified": 10
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "commit": "b3cde05ded965fd27e41292769bcb1e8dde77d2e",
+      "total": 48,
+      "done": 10,
+      "counts": {
+        "discovered": 2,
+        "analyzed": 36,
+        "implemented": 0,
+        "behavior_verified": 10
+      }
+    }
+  ],
+  "map_snapshot": {
+    "done": 10,
+    "total": 48
+  }
+}

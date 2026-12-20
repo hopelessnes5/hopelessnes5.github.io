@@ -8,6 +8,20 @@
 
 Из корня сайта выполните `python build.py` (Python 3.10 или новее, без зависимостей). Генератор записывает index.html и страницы проектов. Если проект убрали из списка, проверьте оставшийся каталог вручную. Генератор не удаляет файлы.
 
+## Карты и история реконструкции
+
+[Общий каталог](progress/index.html) содержит рабочие карты и историю коммитов Hyperlinked, OpenPrototype и Battlefield Vietnam. Доля определяется отдельно для каждого проекта. Пять архивных точек OpenPrototype по прежней методике отображаются отдельно.
+
+Для обновления из корня сайта импортируйте нужную пару `history.json` и `map.svg` из доверенного экспорта. Укажите свои пути к рабочим копиям.
+
+```powershell
+rtk python -B tools/progress_portal.py --project hyperlinked --import-dir ../hyperlinked/docs/progress/preview/hyperlinked
+rtk python -B tools/progress_portal.py --project openprototype --import-dir ../OpenPrototype/docs/progress-export/openprototype
+rtk python -B tools/progress_portal.py --project bfv --import-dir 'O:/BfVietnam reversed/docs/progress-export/bfv'
+```
+
+Для прямого чтения локального Git и рабочего реестра замените `--import-dir` на `--repo` с путём к корню проекта. Команда обновляет каталог `progress/` без запуска сборщика сайта. Сохраните маркер `progress/progress-portal-v1.txt`. Страница `OpenPrototype/history.html` обновляется независимо.
+
 ## История OpenPrototype
 
 Постоянный адрес страницы — [/OpenPrototype/history.html](https://hopelessnes5.github.io/OpenPrototype/history.html).

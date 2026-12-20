@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>История прогресса — Battlefield Vietnam</title><style>
+body{font:16px Arial,sans-serif;max-width:1000px;margin:2rem auto;padding:0 1rem;background:#0d1117;color:#e6edf3;line-height:1.5}
+svg{width:100%;height:auto} svg text{fill:#e6edf3;font:12px Arial,sans-serif}
+.scroll{overflow-x:auto} table{border-collapse:collapse;min-width:720px;width:100%} td,th{border:1px solid #30363d;padding:.5rem;text-align:left}
+a{color:#79c0ff} nav{display:flex;flex-wrap:wrap;gap:1.5rem} td{white-space:nowrap} th{color:#a5d6ff}
+</style></head><body><nav><a href="../index.html">← Все проекты</a><a href="map.svg">Карта функций</a><a href="history.json">JSON</a></nav><h1>История прогресса — Battlefield Vietnam</h1>
+<p>Зелёная линия — реализованные записи клиента (<code>implemented + behavior_verified</code>). Серая пунктирная линия показывает размер реестра.</p>
+<svg viewBox="0 0 800 300" role="img" aria-label="Количество записей по дням UTC">
+<path d="M70 50V250H720" stroke="#8b949e" fill="none"/><text x="62" y="54" text-anchor="end">48</text><text x="62" y="254" text-anchor="end">0</text>
+<polyline points="70.0,50.0 94.1,50.0 708.0,50.0 720.0,50.0" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="70.0,208.3 94.1,208.3 708.0,208.3 720.0,208.3" fill="none" stroke="#2ea043" stroke-width="3"/><circle cx="70.0" cy="50.0" r="3" fill="#8b949e"><title>2026-10-27: 10/48</title></circle><circle cx="70.0" cy="208.3" r="4" fill="#2ea043"><title>2026-10-27: 10/48</title></circle><circle cx="94.1" cy="50.0" r="3" fill="#8b949e"><title>2026-10-29: 10/48</title></circle><circle cx="94.1" cy="208.3" r="4" fill="#2ea043"><title>2026-10-29: 10/48</title></circle><circle cx="708.0" cy="50.0" r="3" fill="#8b949e"><title>2026-12-19: 10/48</title></circle><circle cx="708.0" cy="208.3" r="4" fill="#2ea043"><title>2026-12-19: 10/48</title></circle><circle cx="720.0" cy="50.0" r="3" fill="#8b949e"><title>2026-12-20: 10/48</title></circle><circle cx="720.0" cy="208.3" r="4" fill="#2ea043"><title>2026-12-20: 10/48</title></circle><text x="70" y="280">2026-10-27</text><text x="720" y="280" text-anchor="end">2026-12-20</text></svg>
+<p>Для каждого дня UTC выбран последний коммит по цепочке первых родителей. Используется реестр этого коммита. Дни без реестра пропущены. Изменение считается от предыдущей точки. Доля относится только к записям реестра. Незакоммиченные изменения видны только на карте рабочего дерева.</p>
+<div class="scroll"><table><thead><tr><th>Дата UTC</th><th>Коммит</th><th>Готово / всего</th><th>Доля</th><th>Изменение</th><th>Статусы</th></tr></thead><tbody><tr><td>2026-12-20</td><td><code>b3cde05ded</code></td><td>10/48</td><td>20,8%</td><td>+0</td><td>discovered: 2 · analyzed: 36 · implemented: 0 · behavior_verified: 10</td></tr>
+<tr><td>2026-12-19</td><td><code>51230a13f7</code></td><td>10/48</td><td>20,8%</td><td>+0</td><td>discovered: 2 · analyzed: 36 · implemented: 0 · behavior_verified: 10</td></tr>
+<tr><td>2026-10-29</td><td><code>62edeaa638</code></td><td>10/48</td><td>20,8%</td><td>+0</td><td>discovered: 2 · analyzed: 36 · implemented: 0 · behavior_verified: 10</td></tr>
+<tr><td>2026-10-27</td><td><code>450774ca98</code></td><td>10/48</td><td>20,8%</td><td>—</td><td>discovered: 2 · analyzed: 36 · implemented: 0 · behavior_verified: 10</td></tr></tbody></table></div>
+</body></html>

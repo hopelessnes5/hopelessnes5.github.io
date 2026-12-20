@@ -70,6 +70,7 @@ def catalogue():
     page("index.html", "Проекты", "Каталог открытых проектов hopelessnes5", f"""
 <div id="projects" class="heading"><h1>Проекты</h1>
 <output aria-live="polite">Показано {len(projects)} из {len(projects)}</output></div>
+<p><a href="progress/">Карты и история реконструкции →</a></p>
 <div class="filters" role="group" aria-label="Категории проектов" hidden><button aria-pressed="true">Все</button>{filters}</div>
 <div class="grid">{cards}</div>
 <script>
