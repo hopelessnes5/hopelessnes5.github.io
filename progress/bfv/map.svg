@@ -6,133 +6,149 @@
 <rect x="410" y="7" width="222" height="36" rx="5" fill="#1b4529"/>
 <text x="521" y="32" font-size="22" text-anchor="middle">20,8%  (10/48)</text>
 <text x="665" y="31" font-size="15" text-anchor="start">Реализовано, включая проверенные</text>
-<text x="16" y="76" font-size="19" text-anchor="start">exception_lifetime</text>
-<text x="525" y="76" font-size="19" text-anchor="end">12,5%  (3/24)</text>
+<text x="16" y="76" font-size="19" text-anchor="start">exception lifetime</text>
+<text x="535" y="76" font-size="19" text-anchor="end">12,5%  (3/24)</text>
 <g><title>exception_lifetime — 11,1%  (1/9)</title>
-<rect x="16" y="85" width="21" height="42" fill="#2ea043"><title>fn.crt.exception_message_data  base exception message accessor — Проверена · src/exception_lifetime.cpp</title></rect>
-<rect x="37" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.exception_copy  base exception copy — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="58" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.exception_default  base exception default — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="79" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.exception_destruct  base exception destruction — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="100" y="85" width="22" height="42" fill="#e3b341"><title>fn.crt.exception_from_message  base exception from message-reference — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="122" y="85" width="21" height="42" fill="#e3b341"><title>fn.runtime.length_error_copy  length-error copy constructor — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="143" y="85" width="21" height="42" fill="#e3b341"><title>fn.runtime.length_error_destruct  shared logic/length-error destruction path — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="164" y="85" width="21" height="42" fill="#e3b341"><title>fn.runtime.logic_error_construct  logic-error construction from VC7 string — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="185" y="85" width="22" height="42" fill="#e3b341"><title>fn.runtime.logic_error_copy  logic-error copy constructor — Изучена · src/exception_lifetime.cpp</title></rect>
-<path d="M16 85h191v42h-191Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="20" y="102" font-size="14" pointer-events="none" style="stroke-width:3">exception lifetime</text>
+<rect x="16" y="85" width="28" height="28" fill="#2ea043"><title>exception_lifetime · fn.crt.exception_message_data  base exception message accessor — Проверена · src/exception_lifetime.cpp</title></rect>
+<rect x="44" y="85" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.crt.exception_copy  base exception copy — Изучена · src/exception_lifetime.cpp</title></rect>
+<rect x="72" y="85" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.crt.exception_default  base exception default — Изучена · src/exception_lifetime.cpp</title></rect>
+<rect x="100" y="85" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.crt.exception_destruct  base exception destruction — Изучена · src/exception_lifetime.cpp</title></rect>
+<rect x="128" y="85" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.crt.exception_from_message  base exception from message-reference — Изучена · src/exception_lifetime.cpp</title></rect>
+<rect x="16" y="113" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.runtime.length_error_copy  length-error copy constructor — Изучена · src/exception_lifetime.cpp</title></rect>
+<rect x="44" y="113" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.runtime.length_error_destruct  shared logic/length-error destruction path — Изучена · src/exception_lifetime.cpp</title></rect>
+<rect x="72" y="113" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.runtime.logic_error_construct  logic-error construction from VC7 string — Изучена · src/exception_lifetime.cpp</title></rect>
+<rect x="100" y="113" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.runtime.logic_error_copy  logic-error copy constructor — Изучена · src/exception_lifetime.cpp</title></rect>
+<path d="M16 85v28M16 85h28M44 85h28M72 85h28M100 85h28M156 85v28M128 85h28M128 113h28M16 113v28M16 141h28M44 141h28M72 141h28M128 113v28M100 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="19" y="97" font-size="10" pointer-events="none" style="stroke-width:3">exception</text>
+<text x="19" y="108" font-size="10" pointer-events="none" style="stroke-width:3">lifetime</text>
 </g>
 <g><title>не реализовано — 0,0%  (0/4)</title>
-<rect x="207" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.catch_resume  Selected catch continuation transfer — Изучена · не реализовано</title></rect>
-<rect x="228" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.cleanup_action_dispatch  Cleanup action register/frame adapter — Изучена · не реализовано</title></rect>
-<rect x="249" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.cxx_frame_handler  C++ frame-handler register adapter — Изучена · не реализовано</title></rect>
-<rect x="270" y="85" width="22" height="42" fill="#e3b341"><title>fn.crt.exception_search  Original exception handler search — Изучена · не реализовано</title></rect>
-<path d="M207 85h85v42h-85Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="211" y="99" font-size="11" pointer-events="none" style="stroke-width:3">не реализов</text>
+<rect x="156" y="85" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.crt.catch_resume  Selected catch continuation transfer — Изучена · не реализовано</title></rect>
+<rect x="184" y="85" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.crt.cleanup_action_dispatch  Cleanup action register/frame adapter — Изучена · не реализовано</title></rect>
+<rect x="128" y="113" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.crt.cxx_frame_handler  C++ frame-handler register adapter — Изучена · не реализовано</title></rect>
+<rect x="156" y="113" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.crt.exception_search  Original exception handler search — Изучена · не реализовано</title></rect>
+<path d="M156 85v28M156 85h28M212 85v28M184 85h28M184 113h28M128 113v28M128 113h28M128 141h28M184 113v28M156 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="159" y="97" font-size="10" pointer-events="none" style="stroke-width:3">не</text>
+<text x="159" y="108" font-size="10" pointer-events="none" style="stroke-width:3">реализо</text>
 </g>
 <g><title>local_unwind — 0,0%  (0/3)</title>
-<rect x="292" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.local_unwind  C++ local state unwind — Изучена · src/local_unwind.cpp</title></rect>
-<rect x="313" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.local_unwind_filter  C++ local unwind exception filter — Изучена · src/local_unwind.cpp</title></rect>
-<rect x="334" y="85" width="22" height="42" fill="#e3b341"><title>fn.crt.local_unwind_leave  C++ local unwind depth cleanup — Изучена · src/local_unwind.cpp</title></rect>
-<path d="M292 85h64v42h-64Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="296" y="99" font-size="11" pointer-events="none" style="stroke-width:3">local un</text>
+<rect x="212" y="85" width="28" height="28" fill="#e3b341"><title>local_unwind · fn.crt.local_unwind  C++ local state unwind — Изучена · src/local_unwind.cpp</title></rect>
+<rect x="184" y="113" width="28" height="28" fill="#e3b341"><title>local_unwind · fn.crt.local_unwind_filter  C++ local unwind exception filter — Изучена · src/local_unwind.cpp</title></rect>
+<rect x="212" y="113" width="28" height="28" fill="#e3b341"><title>local_unwind · fn.crt.local_unwind_leave  C++ local unwind depth cleanup — Изучена · src/local_unwind.cpp</title></rect>
+<path d="M212 85v28M240 85v28M212 85h28M184 113v28M184 113h28M184 141h28M240 113v28M212 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="187" y="125" font-size="10" pointer-events="none" style="stroke-width:3">local</text>
+<text x="187" y="136" font-size="10" pointer-events="none" style="stroke-width:3">unwind</text>
 </g>
 <g><title>exception_search — 0,0%  (0/2)</title>
-<rect x="356" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.exception_try_range  Exception try-map range selection — Изучена · src/exception_search.cpp</title></rect>
-<rect x="377" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.exception_type_match  Exception handler/catchable type match — Изучена · src/exception_search.cpp</title></rect>
-<path d="M356 85h42v42h-42Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="360" y="99" font-size="11" pointer-events="none" style="stroke-width:3">excep</text>
+<rect x="240" y="85" width="28" height="28" fill="#e3b341"><title>exception_search · fn.crt.exception_try_range  Exception try-map range selection — Изучена · src/exception_search.cpp</title></rect>
+<rect x="240" y="113" width="28" height="28" fill="#e3b341"><title>exception_search · fn.crt.exception_type_match  Exception handler/catchable type match — Изучена · src/exception_search.cpp</title></rect>
+<path d="M240 85v28M268 85v28M240 85h28M240 113v28M268 113v28M240 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="243" y="97" font-size="10" pointer-events="none" style="stroke-width:3">exc</text>
+<text x="243" y="108" font-size="10" pointer-events="none" style="stroke-width:3">sea</text>
 </g>
 <g><title>catch_binding — 50,0%  (1/2)</title>
-<rect x="398" y="85" width="21" height="42" fill="#2ea043"><title>fn.crt.catch_pointer_adjust  Catchable PMD pointer adjustment — Проверена · src/catch_binding.cpp</title></rect>
-<rect x="419" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.catch_object_bind  Catch object binding and copy — Изучена · src/catch_binding.cpp</title></rect>
-<path d="M398 85h42v42h-42Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="402" y="99" font-size="11" pointer-events="none" style="stroke-width:3">catch</text>
+<rect x="268" y="85" width="28" height="28" fill="#2ea043"><title>catch_binding · fn.crt.catch_pointer_adjust  Catchable PMD pointer adjustment — Проверена · src/catch_binding.cpp</title></rect>
+<rect x="268" y="113" width="28" height="28" fill="#e3b341"><title>catch_binding · fn.crt.catch_object_bind  Catch object binding and copy — Изучена · src/catch_binding.cpp</title></rect>
+<path d="M268 85v28M296 85v28M268 85h28M268 113v28M296 113v28M268 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="271" y="97" font-size="10" pointer-events="none" style="stroke-width:3">cat</text>
+<text x="271" y="108" font-size="10" pointer-events="none" style="stroke-width:3">bin</text>
 </g>
 <g><title>catch_dispatch — 0,0%  (0/2)</title>
-<rect x="440" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.catch_dispatch  Original selected catch dispatch — Изучена · src/catch_dispatch.cpp</title></rect>
-<rect x="461" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.global_unwind  Global unwind and SEH-chain repair — Изучена · src/catch_dispatch.cpp</title></rect>
-<path d="M440 85h42v42h-42Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="444" y="99" font-size="11" pointer-events="none" style="stroke-width:3">catch</text>
+<rect x="296" y="85" width="28" height="28" fill="#e3b341"><title>catch_dispatch · fn.crt.catch_dispatch  Original selected catch dispatch — Изучена · src/catch_dispatch.cpp</title></rect>
+<rect x="296" y="113" width="28" height="28" fill="#e3b341"><title>catch_dispatch · fn.crt.global_unwind  Global unwind and SEH-chain repair — Изучена · src/catch_dispatch.cpp</title></rect>
+<path d="M296 85v28M324 85v28M296 85h28M296 113v28M324 113v28M296 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="299" y="97" font-size="10" pointer-events="none" style="stroke-width:3">cat</text>
+<text x="299" y="108" font-size="10" pointer-events="none" style="stroke-width:3">dis</text>
 </g>
 <g><title>win32_throw_transport — 100,0%  (1/1)</title>
-<rect x="482" y="85" width="22" height="42" fill="#2ea043"><title>fn.crt.cxx_throw_transport  C++ exception packet transport — Проверена · src/platform/win32_throw_transport.cpp</title></rect>
-<path d="M482 85h22v42h-22Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="486" y="99" font-size="11" pointer-events="none" style="stroke-width:3">wi</text>
+<rect x="324" y="85" width="28" height="28" fill="#2ea043"><title>win32_throw_transport · fn.crt.cxx_throw_transport  C++ exception packet transport — Проверена · src/platform/win32_throw_transport.cpp</title></rect>
+<path d="M324 85v28M352 85v28M324 85h28M324 113h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="327" y="97" font-size="10" pointer-events="none" style="stroke-width:3">win</text>
+<text x="327" y="108" font-size="10" pointer-events="none" style="stroke-width:3">thr</text>
 </g>
 <g><title>frame_handler — 0,0%  (0/1)</title>
-<rect x="504" y="85" width="21" height="42" fill="#e3b341"><title>fn.crt.cxx_frame_dispatch  C++ frame-handler internal dispatch — Изучена · src/frame_handler.cpp</title></rect>
-<path d="M504 85h21v42h-21Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="508" y="99" font-size="11" pointer-events="none" style="stroke-width:3">fr</text>
+<rect x="324" y="113" width="28" height="28" fill="#e3b341"><title>frame_handler · fn.crt.cxx_frame_dispatch  C++ frame-handler internal dispatch — Изучена · src/frame_handler.cpp</title></rect>
+<path d="M324 113v28M352 113v28M324 113h28M324 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="327" y="125" font-size="10" pointer-events="none" style="stroke-width:3">fra</text>
+<text x="327" y="136" font-size="10" pointer-events="none" style="stroke-width:3">han</text>
 </g>
-<text x="541" y="76" font-size="19" text-anchor="start">memory_runtime</text>
+<text x="551" y="76" font-size="19" text-anchor="start">memory runtime</text>
 <text x="984" y="76" font-size="19" text-anchor="end">7,7%  (1/13)</text>
 <g><title>не реализовано — 0,0%  (0/4)</title>
-<rect x="541" y="85" width="34" height="42" fill="#6e7681"><title>fn.crt.allocate  retained CRT allocation entry (unimplemented) — Обнаружена · не реализовано</title></rect>
-<rect x="575" y="85" width="34" height="42" fill="#6e7681"><title>fn.crt.release  retained CRT release entry (unimplemented) — Обнаружена · не реализовано</title></rect>
-<rect x="609" y="85" width="34" height="42" fill="#e3b341"><title>fn.runtime.allocate_adapter  ECX-to-CRT allocation adapter — Изучена · не реализовано</title></rect>
-<rect x="643" y="85" width="35" height="42" fill="#e3b341"><title>fn.runtime.release_adapter  ECX-to-CRT release adapter — Изучена · не реализовано</title></rect>
-<path d="M541 85h137v42h-137Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="545" y="102" font-size="14" pointer-events="none" style="stroke-width:3">не реализовано</text>
+<rect x="551" y="85" width="28" height="28" fill="#6e7681"><title>не реализовано · fn.crt.allocate  retained CRT allocation entry (unimplemented) — Обнаружена · не реализовано</title></rect>
+<rect x="579" y="85" width="28" height="28" fill="#6e7681"><title>не реализовано · fn.crt.release  retained CRT release entry (unimplemented) — Обнаружена · не реализовано</title></rect>
+<rect x="551" y="113" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.runtime.allocate_adapter  ECX-to-CRT allocation adapter — Изучена · не реализовано</title></rect>
+<rect x="579" y="113" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.runtime.release_adapter  ECX-to-CRT release adapter — Изучена · не реализовано</title></rect>
+<path d="M551 85v28M551 85h28M607 85v28M579 85h28M551 113v28M551 141h28M607 113v28M579 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="554" y="97" font-size="10" pointer-events="none" style="stroke-width:3">не</text>
+<text x="554" y="108" font-size="10" pointer-events="none" style="stroke-width:3">реализо</text>
 </g>
 <g><title>memory_router — 33,3%  (1/3)</title>
-<rect x="678" y="85" width="34" height="42" fill="#2ea043"><title>fn.memory.pool_release  pool chain release_if_owned — Проверена · src/memory_router.cpp</title></rect>
-<rect x="712" y="85" width="34" height="42" fill="#e3b341"><title>fn.memory.allocate  memory allocation router — Изучена · src/memory_router.cpp</title></rect>
-<rect x="746" y="85" width="34" height="42" fill="#e3b341"><title>fn.memory.release  memory release router — Изучена · src/memory_router.cpp</title></rect>
-<path d="M678 85h102v42h-102Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="682" y="102" font-size="14" pointer-events="none" style="stroke-width:3">memory rout</text>
+<rect x="607" y="85" width="28" height="28" fill="#2ea043"><title>memory_router · fn.memory.pool_release  pool chain release_if_owned — Проверена · src/memory_router.cpp</title></rect>
+<rect x="635" y="85" width="28" height="28" fill="#e3b341"><title>memory_router · fn.memory.allocate  memory allocation router — Изучена · src/memory_router.cpp</title></rect>
+<rect x="607" y="113" width="28" height="28" fill="#e3b341"><title>memory_router · fn.memory.release  memory release router — Изучена · src/memory_router.cpp</title></rect>
+<path d="M607 85v28M607 85h28M663 85v28M635 85h28M635 113h28M607 113v28M635 113v28M607 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="610" y="97" font-size="10" pointer-events="none" style="stroke-width:3">memory</text>
+<text x="610" y="108" font-size="10" pointer-events="none" style="stroke-width:3">router</text>
 </g>
 <g><title>pool_allocation — 0,0%  (0/2)</title>
-<rect x="780" y="85" width="34" height="42" fill="#e3b341"><title>fn.pool.allocate  fixed block pool allocation — Изучена · src/pool_allocation.cpp</title></rect>
-<rect x="814" y="85" width="34" height="42" fill="#e3b341"><title>fn.pool.construct  pool node constructor — Изучена · src/pool_allocation.cpp</title></rect>
-<path d="M780 85h68v42h-68Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="784" y="99" font-size="11" pointer-events="none" style="stroke-width:3">pool allo</text>
+<rect x="663" y="85" width="28" height="28" fill="#e3b341"><title>pool_allocation · fn.pool.allocate  fixed block pool allocation — Изучена · src/pool_allocation.cpp</title></rect>
+<rect x="635" y="113" width="28" height="28" fill="#e3b341"><title>pool_allocation · fn.pool.construct  pool node constructor — Изучена · src/pool_allocation.cpp</title></rect>
+<path d="M663 85v28M691 85v28M663 85h28M663 113h28M635 113v28M663 113v28M635 113h28M635 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="666" y="97" font-size="10" pointer-events="none" style="stroke-width:3">poo</text>
+<text x="666" y="108" font-size="10" pointer-events="none" style="stroke-width:3">all</text>
 </g>
 <g><title>pool_configuration — 0,0%  (0/2)</title>
-<rect x="848" y="85" width="34" height="42" fill="#e3b341"><title>fn.pool.configure  pool stride/extent configuration — Изучена · src/pool_configuration.cpp</title></rect>
-<rect x="882" y="85" width="34" height="42" fill="#e3b341"><title>fn.pool.registry_append  pool registry vector append — Изучена · src/pool_configuration.cpp</title></rect>
-<path d="M848 85h68v42h-68Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="852" y="99" font-size="11" pointer-events="none" style="stroke-width:3">pool conf</text>
+<rect x="691" y="85" width="28" height="28" fill="#e3b341"><title>pool_configuration · fn.pool.configure  pool stride/extent configuration — Изучена · src/pool_configuration.cpp</title></rect>
+<rect x="663" y="113" width="28" height="28" fill="#e3b341"><title>pool_configuration · fn.pool.registry_append  pool registry vector append — Изучена · src/pool_configuration.cpp</title></rect>
+<path d="M691 85v28M719 85v28M691 85h28M691 113h28M663 113v28M691 113v28M663 113h28M663 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="694" y="97" font-size="10" pointer-events="none" style="stroke-width:3">poo</text>
+<text x="694" y="108" font-size="10" pointer-events="none" style="stroke-width:3">con</text>
 </g>
 <g><title>fixed_length_error — 0,0%  (0/1)</title>
-<rect x="916" y="85" width="34" height="42" fill="#e3b341"><title>fn.runtime.vector_length_error  vector fixed length-error construction and throw — Изучена · src/fixed_length_error.cpp</title></rect>
-<path d="M916 85h34v42h-34Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="920" y="99" font-size="11" pointer-events="none" style="stroke-width:3">fixe</text>
+<rect x="691" y="113" width="28" height="28" fill="#e3b341"><title>fixed_length_error · fn.runtime.vector_length_error  vector fixed length-error construction and throw — Изучена · src/fixed_length_error.cpp</title></rect>
+<path d="M691 113v28M719 113v28M691 113h28M691 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="694" y="125" font-size="10" pointer-events="none" style="stroke-width:3">fix</text>
+<text x="694" y="136" font-size="10" pointer-events="none" style="stroke-width:3">len</text>
 </g>
 <g><title>word_vector_insert — 0,0%  (0/1)</title>
-<rect x="950" y="85" width="34" height="42" fill="#e3b341"><title>fn.pool.registry_insert  pool registry insertion, no-FWAIT variant — Изучена · src/word_vector_insert.cpp</title></rect>
-<path d="M950 85h34v42h-34Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="954" y="99" font-size="11" pointer-events="none" style="stroke-width:3">word</text>
+<rect x="719" y="85" width="28" height="28" fill="#e3b341"><title>word_vector_insert · fn.pool.registry_insert  pool registry insertion, no-FWAIT variant — Изучена · src/word_vector_insert.cpp</title></rect>
+<path d="M719 85v28M747 85v28M719 85h28M719 113h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="722" y="97" font-size="10" pointer-events="none" style="stroke-width:3">wor</text>
+<text x="722" y="108" font-size="10" pointer-events="none" style="stroke-width:3">vec</text>
 </g>
-<text x="16" y="161" font-size="15" text-anchor="start">word_containers</text>
-<text x="510" y="161" font-size="15" text-anchor="end">83,3%  (5/6)</text>
+<text x="16" y="175" font-size="15" text-anchor="start">word containers</text>
+<text x="511" y="175" font-size="15" text-anchor="end">83,3%  (5/6)</text>
 <g><title>word_ranges — 100,0%  (5/5)</title>
-<rect x="16" y="170" width="82" height="42" fill="#2ea043"><title>fn.word.copy  bfv_copy_words — Проверена · src/word_ranges.cpp</title></rect>
-<rect x="98" y="170" width="82" height="42" fill="#2ea043"><title>fn.word.fill  bfv_fill_words — Проверена · src/word_ranges.cpp</title></rect>
-<rect x="180" y="170" width="83" height="42" fill="#2ea043"><title>fn.word.fill_range  bfv_fill_word_range — Проверена · src/word_ranges.cpp</title></rect>
-<rect x="263" y="170" width="82" height="42" fill="#2ea043"><title>fn.word.find  bfv_find_word_node — Проверена · src/word_ranges.cpp</title></rect>
-<rect x="345" y="170" width="83" height="42" fill="#2ea043"><title>fn.word.shift  bfv_shift_words — Проверена · src/word_ranges.cpp</title></rect>
-<path d="M16 170h412v42h-412Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="20" y="187" font-size="14" pointer-events="none" style="stroke-width:3">word ranges</text>
+<rect x="16" y="184" width="28" height="28" fill="#2ea043"><title>word_ranges · fn.word.copy  bfv_copy_words — Проверена · src/word_ranges.cpp</title></rect>
+<rect x="44" y="184" width="28" height="28" fill="#2ea043"><title>word_ranges · fn.word.fill  bfv_fill_words — Проверена · src/word_ranges.cpp</title></rect>
+<rect x="72" y="184" width="28" height="28" fill="#2ea043"><title>word_ranges · fn.word.fill_range  bfv_fill_word_range — Проверена · src/word_ranges.cpp</title></rect>
+<rect x="100" y="184" width="28" height="28" fill="#2ea043"><title>word_ranges · fn.word.find  bfv_find_word_node — Проверена · src/word_ranges.cpp</title></rect>
+<rect x="128" y="184" width="28" height="28" fill="#2ea043"><title>word_ranges · fn.word.shift  bfv_shift_words — Проверена · src/word_ranges.cpp</title></rect>
+<path d="M16 184v28M16 184h28M16 212h28M44 184h28M44 212h28M72 184h28M72 212h28M100 184h28M100 212h28M156 184v28M128 184h28M128 212h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="19" y="201" font-size="14" pointer-events="none" style="stroke-width:3">word ranges</text>
 </g>
 <g><title>word_vector_insert — 0,0%  (0/1)</title>
-<rect x="428" y="170" width="82" height="42" fill="#e3b341"><title>fn.word.insert  word vector insertion (research only) — Изучена · src/word_vector_insert.cpp</title></rect>
-<path d="M428 170h82v42h-82Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="432" y="184" font-size="11" pointer-events="none" style="stroke-width:3">word vector</text>
+<rect x="156" y="184" width="28" height="28" fill="#e3b341"><title>word_vector_insert · fn.word.insert  word vector insertion (research only) — Изучена · src/word_vector_insert.cpp</title></rect>
+<path d="M156 184v28M184 184v28M156 184h28M156 212h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="159" y="196" font-size="10" pointer-events="none" style="stroke-width:3">wor</text>
+<text x="159" y="207" font-size="10" pointer-events="none" style="stroke-width:3">vec</text>
 </g>
-<text x="526" y="161" font-size="15" text-anchor="start">vc7_strings</text>
-<text x="984" y="161" font-size="15" text-anchor="end">20,0%  (1/5)</text>
+<text x="527" y="175" font-size="15" text-anchor="start">vc7 strings</text>
+<text x="984" y="175" font-size="15" text-anchor="end">20,0%  (1/5)</text>
 <g><title>vc7_string — 25,0%  (1/4)</title>
-<rect x="526" y="170" width="91" height="42" fill="#2ea043"><title>fn.vc7.message_data  logic/length-error message accessor — Проверена · src/vc7_string.cpp</title></rect>
-<rect x="617" y="170" width="92" height="42" fill="#e3b341"><title>fn.vc7.assign  VC7 narrow string assign bytes — Изучена · src/vc7_string.cpp</title></rect>
-<rect x="709" y="170" width="91" height="42" fill="#e3b341"><title>fn.vc7.copy_slice  VC7 narrow string copy/slice — Изучена · src/vc7_string.cpp</title></rect>
-<rect x="800" y="170" width="92" height="42" fill="#e3b341"><title>fn.vc7.erase  VC7 narrow string erase — Изучена · src/vc7_string.cpp</title></rect>
-<path d="M526 170h366v42h-366Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="530" y="187" font-size="14" pointer-events="none" style="stroke-width:3">vc7 string</text>
+<rect x="527" y="184" width="28" height="28" fill="#2ea043"><title>vc7_string · fn.vc7.message_data  logic/length-error message accessor — Проверена · src/vc7_string.cpp</title></rect>
+<rect x="555" y="184" width="28" height="28" fill="#e3b341"><title>vc7_string · fn.vc7.assign  VC7 narrow string assign bytes — Изучена · src/vc7_string.cpp</title></rect>
+<rect x="583" y="184" width="28" height="28" fill="#e3b341"><title>vc7_string · fn.vc7.copy_slice  VC7 narrow string copy/slice — Изучена · src/vc7_string.cpp</title></rect>
+<rect x="611" y="184" width="28" height="28" fill="#e3b341"><title>vc7_string · fn.vc7.erase  VC7 narrow string erase — Изучена · src/vc7_string.cpp</title></rect>
+<path d="M527 184v28M527 184h28M527 212h28M555 184h28M555 212h28M583 184h28M583 212h28M639 184v28M611 184h28M611 212h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="530" y="201" font-size="14" pointer-events="none" style="stroke-width:3">vc7 string</text>
 </g>
 <g><title>vc7_growth — 0,0%  (0/1)</title>
-<rect x="892" y="170" width="92" height="42" fill="#e3b341"><title>fn.vc7.grow  VC7 narrow string grow with allocation retry — Изучена · src/vc7_growth.cpp</title></rect>
-<path d="M892 170h92v42h-92Z" fill="none" stroke="#0d1117" stroke-width="3"/>
-<text x="896" y="187" font-size="14" pointer-events="none" style="stroke-width:3">vc7 growth</text>
+<rect x="639" y="184" width="28" height="28" fill="#e3b341"><title>vc7_growth · fn.vc7.grow  VC7 narrow string grow with allocation retry — Изучена · src/vc7_growth.cpp</title></rect>
+<path d="M639 184v28M667 184v28M639 184h28M639 212h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
+<text x="642" y="196" font-size="10" pointer-events="none" style="stroke-width:3">vc7</text>
+<text x="642" y="207" font-size="10" pointer-events="none" style="stroke-width:3">gro</text>
 </g>
 <rect x="16" y="229" width="16" height="16" fill="#6e7681"/>
 <text x="40" y="243" font-size="15" text-anchor="start">Обнаружена — 2</text>
