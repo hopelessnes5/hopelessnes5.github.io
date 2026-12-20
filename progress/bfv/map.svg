@@ -1,162 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 285" width="1000" height="285" role="img">
-<title>BF Vietnam · клиент — 20,8%  (10/48)</title>
-<style>text{font-family:Arial,sans-serif;font-weight:600;fill:white;stroke:#0d1117;stroke-width:2;paint-order:stroke}rect{stroke:#0d1117;stroke-width:1.5}</style>
-<rect width="100%" height="100%" fill="#0d1117"/>
-<text x="16" y="32" font-size="21" text-anchor="start">BF Vietnam · клиент</text>
-<rect x="410" y="7" width="222" height="36" rx="5" fill="#1b4529"/>
-<text x="521" y="32" font-size="22" text-anchor="middle">20,8%  (10/48)</text>
-<text x="665" y="31" font-size="15" text-anchor="start">Реализовано, включая проверенные</text>
-<text x="16" y="76" font-size="19" text-anchor="start">exception lifetime</text>
-<text x="535" y="76" font-size="19" text-anchor="end">12,5%  (3/24)</text>
-<g><title>exception_lifetime — 11,1%  (1/9)</title>
-<rect x="16" y="85" width="28" height="28" fill="#2ea043"><title>exception_lifetime · fn.crt.exception_message_data  base exception message accessor — Проверена · src/exception_lifetime.cpp</title></rect>
-<rect x="44" y="85" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.crt.exception_copy  base exception copy — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="72" y="85" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.crt.exception_default  base exception default — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="100" y="85" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.crt.exception_destruct  base exception destruction — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="128" y="85" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.crt.exception_from_message  base exception from message-reference — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="16" y="113" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.runtime.length_error_copy  length-error copy constructor — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="44" y="113" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.runtime.length_error_destruct  shared logic/length-error destruction path — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="72" y="113" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.runtime.logic_error_construct  logic-error construction from VC7 string — Изучена · src/exception_lifetime.cpp</title></rect>
-<rect x="100" y="113" width="28" height="28" fill="#e3b341"><title>exception_lifetime · fn.runtime.logic_error_copy  logic-error copy constructor — Изучена · src/exception_lifetime.cpp</title></rect>
-<path d="M16 85v28M16 85h28M44 85h28M72 85h28M100 85h28M156 85v28M128 85h28M128 113h28M16 113v28M16 141h28M44 141h28M72 141h28M128 113v28M100 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="19" y="97" font-size="10" pointer-events="none" style="stroke-width:3">exception</text>
-<text x="19" y="108" font-size="10" pointer-events="none" style="stroke-width:3">lifetime</text>
-</g>
-<g><title>не реализовано — 0,0%  (0/4)</title>
-<rect x="156" y="85" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.crt.catch_resume  Selected catch continuation transfer — Изучена · не реализовано</title></rect>
-<rect x="184" y="85" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.crt.cleanup_action_dispatch  Cleanup action register/frame adapter — Изучена · не реализовано</title></rect>
-<rect x="128" y="113" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.crt.cxx_frame_handler  C++ frame-handler register adapter — Изучена · не реализовано</title></rect>
-<rect x="156" y="113" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.crt.exception_search  Original exception handler search — Изучена · не реализовано</title></rect>
-<path d="M156 85v28M156 85h28M212 85v28M184 85h28M184 113h28M128 113v28M128 113h28M128 141h28M184 113v28M156 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="159" y="97" font-size="10" pointer-events="none" style="stroke-width:3">не</text>
-<text x="159" y="108" font-size="10" pointer-events="none" style="stroke-width:3">реализо</text>
-</g>
-<g><title>local_unwind — 0,0%  (0/3)</title>
-<rect x="212" y="85" width="28" height="28" fill="#e3b341"><title>local_unwind · fn.crt.local_unwind  C++ local state unwind — Изучена · src/local_unwind.cpp</title></rect>
-<rect x="184" y="113" width="28" height="28" fill="#e3b341"><title>local_unwind · fn.crt.local_unwind_filter  C++ local unwind exception filter — Изучена · src/local_unwind.cpp</title></rect>
-<rect x="212" y="113" width="28" height="28" fill="#e3b341"><title>local_unwind · fn.crt.local_unwind_leave  C++ local unwind depth cleanup — Изучена · src/local_unwind.cpp</title></rect>
-<path d="M212 85v28M240 85v28M212 85h28M184 113v28M184 113h28M184 141h28M240 113v28M212 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="187" y="125" font-size="10" pointer-events="none" style="stroke-width:3">local</text>
-<text x="187" y="136" font-size="10" pointer-events="none" style="stroke-width:3">unwind</text>
-</g>
-<g><title>exception_search — 0,0%  (0/2)</title>
-<rect x="240" y="85" width="28" height="28" fill="#e3b341"><title>exception_search · fn.crt.exception_try_range  Exception try-map range selection — Изучена · src/exception_search.cpp</title></rect>
-<rect x="240" y="113" width="28" height="28" fill="#e3b341"><title>exception_search · fn.crt.exception_type_match  Exception handler/catchable type match — Изучена · src/exception_search.cpp</title></rect>
-<path d="M240 85v28M268 85v28M240 85h28M240 113v28M268 113v28M240 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="243" y="97" font-size="10" pointer-events="none" style="stroke-width:3">exc</text>
-<text x="243" y="108" font-size="10" pointer-events="none" style="stroke-width:3">sea</text>
-</g>
-<g><title>catch_binding — 50,0%  (1/2)</title>
-<rect x="268" y="85" width="28" height="28" fill="#2ea043"><title>catch_binding · fn.crt.catch_pointer_adjust  Catchable PMD pointer adjustment — Проверена · src/catch_binding.cpp</title></rect>
-<rect x="268" y="113" width="28" height="28" fill="#e3b341"><title>catch_binding · fn.crt.catch_object_bind  Catch object binding and copy — Изучена · src/catch_binding.cpp</title></rect>
-<path d="M268 85v28M296 85v28M268 85h28M268 113v28M296 113v28M268 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="271" y="97" font-size="10" pointer-events="none" style="stroke-width:3">cat</text>
-<text x="271" y="108" font-size="10" pointer-events="none" style="stroke-width:3">bin</text>
-</g>
-<g><title>catch_dispatch — 0,0%  (0/2)</title>
-<rect x="296" y="85" width="28" height="28" fill="#e3b341"><title>catch_dispatch · fn.crt.catch_dispatch  Original selected catch dispatch — Изучена · src/catch_dispatch.cpp</title></rect>
-<rect x="296" y="113" width="28" height="28" fill="#e3b341"><title>catch_dispatch · fn.crt.global_unwind  Global unwind and SEH-chain repair — Изучена · src/catch_dispatch.cpp</title></rect>
-<path d="M296 85v28M324 85v28M296 85h28M296 113v28M324 113v28M296 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="299" y="97" font-size="10" pointer-events="none" style="stroke-width:3">cat</text>
-<text x="299" y="108" font-size="10" pointer-events="none" style="stroke-width:3">dis</text>
-</g>
-<g><title>win32_throw_transport — 100,0%  (1/1)</title>
-<rect x="324" y="85" width="28" height="28" fill="#2ea043"><title>win32_throw_transport · fn.crt.cxx_throw_transport  C++ exception packet transport — Проверена · src/platform/win32_throw_transport.cpp</title></rect>
-<path d="M324 85v28M352 85v28M324 85h28M324 113h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="327" y="97" font-size="10" pointer-events="none" style="stroke-width:3">win</text>
-<text x="327" y="108" font-size="10" pointer-events="none" style="stroke-width:3">thr</text>
-</g>
-<g><title>frame_handler — 0,0%  (0/1)</title>
-<rect x="324" y="113" width="28" height="28" fill="#e3b341"><title>frame_handler · fn.crt.cxx_frame_dispatch  C++ frame-handler internal dispatch — Изучена · src/frame_handler.cpp</title></rect>
-<path d="M324 113v28M352 113v28M324 113h28M324 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="327" y="125" font-size="10" pointer-events="none" style="stroke-width:3">fra</text>
-<text x="327" y="136" font-size="10" pointer-events="none" style="stroke-width:3">han</text>
-</g>
-<text x="551" y="76" font-size="19" text-anchor="start">memory runtime</text>
-<text x="984" y="76" font-size="19" text-anchor="end">7,7%  (1/13)</text>
-<g><title>не реализовано — 0,0%  (0/4)</title>
-<rect x="551" y="85" width="28" height="28" fill="#6e7681"><title>не реализовано · fn.crt.allocate  retained CRT allocation entry (unimplemented) — Обнаружена · не реализовано</title></rect>
-<rect x="579" y="85" width="28" height="28" fill="#6e7681"><title>не реализовано · fn.crt.release  retained CRT release entry (unimplemented) — Обнаружена · не реализовано</title></rect>
-<rect x="551" y="113" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.runtime.allocate_adapter  ECX-to-CRT allocation adapter — Изучена · не реализовано</title></rect>
-<rect x="579" y="113" width="28" height="28" fill="#e3b341"><title>не реализовано · fn.runtime.release_adapter  ECX-to-CRT release adapter — Изучена · не реализовано</title></rect>
-<path d="M551 85v28M551 85h28M607 85v28M579 85h28M551 113v28M551 141h28M607 113v28M579 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="554" y="97" font-size="10" pointer-events="none" style="stroke-width:3">не</text>
-<text x="554" y="108" font-size="10" pointer-events="none" style="stroke-width:3">реализо</text>
-</g>
-<g><title>memory_router — 33,3%  (1/3)</title>
-<rect x="607" y="85" width="28" height="28" fill="#2ea043"><title>memory_router · fn.memory.pool_release  pool chain release_if_owned — Проверена · src/memory_router.cpp</title></rect>
-<rect x="635" y="85" width="28" height="28" fill="#e3b341"><title>memory_router · fn.memory.allocate  memory allocation router — Изучена · src/memory_router.cpp</title></rect>
-<rect x="607" y="113" width="28" height="28" fill="#e3b341"><title>memory_router · fn.memory.release  memory release router — Изучена · src/memory_router.cpp</title></rect>
-<path d="M607 85v28M607 85h28M663 85v28M635 85h28M635 113h28M607 113v28M635 113v28M607 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="610" y="97" font-size="10" pointer-events="none" style="stroke-width:3">memory</text>
-<text x="610" y="108" font-size="10" pointer-events="none" style="stroke-width:3">router</text>
-</g>
-<g><title>pool_allocation — 0,0%  (0/2)</title>
-<rect x="663" y="85" width="28" height="28" fill="#e3b341"><title>pool_allocation · fn.pool.allocate  fixed block pool allocation — Изучена · src/pool_allocation.cpp</title></rect>
-<rect x="635" y="113" width="28" height="28" fill="#e3b341"><title>pool_allocation · fn.pool.construct  pool node constructor — Изучена · src/pool_allocation.cpp</title></rect>
-<path d="M663 85v28M691 85v28M663 85h28M663 113h28M635 113v28M663 113v28M635 113h28M635 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="666" y="97" font-size="10" pointer-events="none" style="stroke-width:3">poo</text>
-<text x="666" y="108" font-size="10" pointer-events="none" style="stroke-width:3">all</text>
-</g>
-<g><title>pool_configuration — 0,0%  (0/2)</title>
-<rect x="691" y="85" width="28" height="28" fill="#e3b341"><title>pool_configuration · fn.pool.configure  pool stride/extent configuration — Изучена · src/pool_configuration.cpp</title></rect>
-<rect x="663" y="113" width="28" height="28" fill="#e3b341"><title>pool_configuration · fn.pool.registry_append  pool registry vector append — Изучена · src/pool_configuration.cpp</title></rect>
-<path d="M691 85v28M719 85v28M691 85h28M691 113h28M663 113v28M691 113v28M663 113h28M663 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="694" y="97" font-size="10" pointer-events="none" style="stroke-width:3">poo</text>
-<text x="694" y="108" font-size="10" pointer-events="none" style="stroke-width:3">con</text>
-</g>
-<g><title>fixed_length_error — 0,0%  (0/1)</title>
-<rect x="691" y="113" width="28" height="28" fill="#e3b341"><title>fixed_length_error · fn.runtime.vector_length_error  vector fixed length-error construction and throw — Изучена · src/fixed_length_error.cpp</title></rect>
-<path d="M691 113v28M719 113v28M691 113h28M691 141h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="694" y="125" font-size="10" pointer-events="none" style="stroke-width:3">fix</text>
-<text x="694" y="136" font-size="10" pointer-events="none" style="stroke-width:3">len</text>
-</g>
-<g><title>word_vector_insert — 0,0%  (0/1)</title>
-<rect x="719" y="85" width="28" height="28" fill="#e3b341"><title>word_vector_insert · fn.pool.registry_insert  pool registry insertion, no-FWAIT variant — Изучена · src/word_vector_insert.cpp</title></rect>
-<path d="M719 85v28M747 85v28M719 85h28M719 113h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="722" y="97" font-size="10" pointer-events="none" style="stroke-width:3">wor</text>
-<text x="722" y="108" font-size="10" pointer-events="none" style="stroke-width:3">vec</text>
-</g>
-<text x="16" y="175" font-size="15" text-anchor="start">word containers</text>
-<text x="511" y="175" font-size="15" text-anchor="end">83,3%  (5/6)</text>
-<g><title>word_ranges — 100,0%  (5/5)</title>
-<rect x="16" y="184" width="28" height="28" fill="#2ea043"><title>word_ranges · fn.word.copy  bfv_copy_words — Проверена · src/word_ranges.cpp</title></rect>
-<rect x="44" y="184" width="28" height="28" fill="#2ea043"><title>word_ranges · fn.word.fill  bfv_fill_words — Проверена · src/word_ranges.cpp</title></rect>
-<rect x="72" y="184" width="28" height="28" fill="#2ea043"><title>word_ranges · fn.word.fill_range  bfv_fill_word_range — Проверена · src/word_ranges.cpp</title></rect>
-<rect x="100" y="184" width="28" height="28" fill="#2ea043"><title>word_ranges · fn.word.find  bfv_find_word_node — Проверена · src/word_ranges.cpp</title></rect>
-<rect x="128" y="184" width="28" height="28" fill="#2ea043"><title>word_ranges · fn.word.shift  bfv_shift_words — Проверена · src/word_ranges.cpp</title></rect>
-<path d="M16 184v28M16 184h28M16 212h28M44 184h28M44 212h28M72 184h28M72 212h28M100 184h28M100 212h28M156 184v28M128 184h28M128 212h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="19" y="201" font-size="14" pointer-events="none" style="stroke-width:3">word ranges</text>
-</g>
-<g><title>word_vector_insert — 0,0%  (0/1)</title>
-<rect x="156" y="184" width="28" height="28" fill="#e3b341"><title>word_vector_insert · fn.word.insert  word vector insertion (research only) — Изучена · src/word_vector_insert.cpp</title></rect>
-<path d="M156 184v28M184 184v28M156 184h28M156 212h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="159" y="196" font-size="10" pointer-events="none" style="stroke-width:3">wor</text>
-<text x="159" y="207" font-size="10" pointer-events="none" style="stroke-width:3">vec</text>
-</g>
-<text x="527" y="175" font-size="15" text-anchor="start">vc7 strings</text>
-<text x="984" y="175" font-size="15" text-anchor="end">20,0%  (1/5)</text>
-<g><title>vc7_string — 25,0%  (1/4)</title>
-<rect x="527" y="184" width="28" height="28" fill="#2ea043"><title>vc7_string · fn.vc7.message_data  logic/length-error message accessor — Проверена · src/vc7_string.cpp</title></rect>
-<rect x="555" y="184" width="28" height="28" fill="#e3b341"><title>vc7_string · fn.vc7.assign  VC7 narrow string assign bytes — Изучена · src/vc7_string.cpp</title></rect>
-<rect x="583" y="184" width="28" height="28" fill="#e3b341"><title>vc7_string · fn.vc7.copy_slice  VC7 narrow string copy/slice — Изучена · src/vc7_string.cpp</title></rect>
-<rect x="611" y="184" width="28" height="28" fill="#e3b341"><title>vc7_string · fn.vc7.erase  VC7 narrow string erase — Изучена · src/vc7_string.cpp</title></rect>
-<path d="M527 184v28M527 184h28M527 212h28M555 184h28M555 212h28M583 184h28M583 212h28M639 184v28M611 184h28M611 212h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="530" y="201" font-size="14" pointer-events="none" style="stroke-width:3">vc7 string</text>
-</g>
-<g><title>vc7_growth — 0,0%  (0/1)</title>
-<rect x="639" y="184" width="28" height="28" fill="#e3b341"><title>vc7_growth · fn.vc7.grow  VC7 narrow string grow with allocation retry — Изучена · src/vc7_growth.cpp</title></rect>
-<path d="M639 184v28M667 184v28M639 184h28M639 212h28" fill="none" stroke="#0d1117" stroke-width="3" pointer-events="none"/>
-<text x="642" y="196" font-size="10" pointer-events="none" style="stroke-width:3">vc7</text>
-<text x="642" y="207" font-size="10" pointer-events="none" style="stroke-width:3">gro</text>
-</g>
-<rect x="16" y="229" width="16" height="16" fill="#6e7681"/>
-<text x="40" y="243" font-size="15" text-anchor="start">Обнаружена — 2</text>
-<rect x="258" y="229" width="16" height="16" fill="#e3b341"/>
-<text x="282" y="243" font-size="15" text-anchor="start">Изучена — 36</text>
-<rect x="500" y="229" width="16" height="16" fill="#58a6ff"/>
-<text x="524" y="243" font-size="15" text-anchor="start">Реализована — 0</text>
-<rect x="742" y="229" width="16" height="16" fill="#2ea043"/>
-<text x="766" y="243" font-size="15" text-anchor="start">Проверена — 10</text>
-<text x="16" y="269" font-size="15" text-anchor="start">Одна ячейка — одна запись клиента. Реализованные включают проверенные записи.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="994" viewBox="0 0 1000 994" role="img"><title>Battlefield Vietnam · Функции клиента · 20.83% (10/48)</title><style>text{font-family:Arial,sans-serif}.label{font-weight:bold;fill:white;stroke:#0d1117;stroke-width:3;paint-order:stroke;stroke-linejoin:round}</style><rect width="1000" height="994" fill="#0d1117"/>
+<text x="12" y="27" font-size="21" fill="#f0f6fc">Функции клиента · 20.83% (10/48)</text>
+<rect x="715" y="14" width="13" height="13" fill="#2ea043"/>
+<text x="735" y="26" font-size="15" fill="#f0f6fc">Учтено</text>
+<rect x="845" y="14" width="13" height="13" fill="#6e7681"/>
+<text x="865" y="26" font-size="15" fill="#f0f6fc">Осталось</text>
+<g transform="translate(12 44)"><title>exception_lifetime · 12.50% (3/24)</title><rect x="0.00" y="0.00" width="80.32" height="83.15" fill="#2ea043"/><rect x="81.17" y="0.00" width="80.32" height="83.15" fill="#2ea043"/><rect x="162.33" y="0.00" width="80.32" height="83.15" fill="#2ea043"/><rect x="243.50" y="0.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="324.67" y="0.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="405.83" y="0.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="0.00" y="84.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="81.17" y="84.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="162.33" y="84.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="243.50" y="84.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="324.67" y="84.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="405.83" y="84.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="0.00" y="168.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="81.17" y="168.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="162.33" y="168.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="243.50" y="168.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="324.67" y="168.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="405.83" y="168.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="0.00" y="252.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="81.17" y="252.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="162.33" y="252.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="243.50" y="252.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="324.67" y="252.00" width="80.32" height="83.15" fill="#6e7681"/><rect x="405.83" y="252.00" width="80.32" height="83.15" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">exception_lifetime</text></g>
+<g transform="translate(501 44)"><title>memory_runtime · 7.69% (1/13)</title><rect x="0.00" y="0.00" width="86.82" height="76.69" fill="#2ea043"/><rect x="87.67" y="0.00" width="86.82" height="76.69" fill="#6e7681"/><rect x="175.33" y="0.00" width="86.82" height="76.69" fill="#6e7681"/><rect x="0.00" y="77.54" width="86.82" height="76.69" fill="#6e7681"/><rect x="87.67" y="77.54" width="86.82" height="76.69" fill="#6e7681"/><rect x="175.33" y="77.54" width="86.82" height="76.69" fill="#6e7681"/><rect x="0.00" y="155.08" width="64.90" height="102.53" fill="#6e7681"/><rect x="65.75" y="155.08" width="64.90" height="102.53" fill="#6e7681"/><rect x="131.50" y="155.08" width="64.90" height="102.53" fill="#6e7681"/><rect x="197.25" y="155.08" width="64.90" height="102.53" fill="#6e7681"/><rect x="0.00" y="258.46" width="86.82" height="76.69" fill="#6e7681"/><rect x="87.67" y="258.46" width="86.82" height="76.69" fill="#6e7681"/><rect x="175.33" y="258.46" width="86.82" height="76.69" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">memory_runtime</text></g>
+<g transform="translate(766 44)"><title>word_containers · 83.33% (5/6)</title><rect x="0.00" y="0.00" width="73.15" height="90.15" fill="#2ea043"/><rect x="74.00" y="0.00" width="73.15" height="90.15" fill="#2ea043"/><rect x="148.00" y="0.00" width="73.15" height="90.15" fill="#2ea043"/><rect x="0.00" y="91.00" width="73.15" height="90.15" fill="#2ea043"/><rect x="74.00" y="91.00" width="73.15" height="90.15" fill="#2ea043"/><rect x="148.00" y="91.00" width="73.15" height="90.15" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">word_containers</text></g>
+<g transform="translate(766 228)"><title>vc7_strings · 20.00% (1/5)</title><rect x="0.00" y="0.00" width="110.15" height="59.95" fill="#2ea043"/><rect x="111.00" y="0.00" width="110.15" height="59.95" fill="#6e7681"/><rect x="0.00" y="60.80" width="73.15" height="90.35" fill="#6e7681"/><rect x="74.00" y="60.80" width="73.15" height="90.35" fill="#6e7681"/><rect x="148.00" y="60.80" width="73.15" height="90.35" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">vc7_strings</text></g>
+<text x="12" y="413" font-size="17" fill="#f0f6fc">Функции сервера · 13.51% (5/37)</text>
+<g transform="translate(12 423)"><title>exception_lifetime · 12.00% (3/25)</title><rect x="0.00" y="0.00" width="53.32" height="43.07" fill="#2ea043"/><rect x="54.17" y="0.00" width="53.32" height="43.07" fill="#2ea043"/><rect x="108.33" y="0.00" width="53.32" height="43.07" fill="#2ea043"/><rect x="162.50" y="0.00" width="53.32" height="43.07" fill="#6e7681"/><rect x="216.67" y="0.00" width="53.32" height="43.07" fill="#6e7681"/><rect x="270.83" y="0.00" width="53.32" height="43.07" fill="#6e7681"/><rect x="0.00" y="43.92" width="53.32" height="43.07" fill="#6e7681"/><rect x="54.17" y="43.92" width="53.32" height="43.07" fill="#6e7681"/><rect x="108.33" y="43.92" width="53.32" height="43.07" fill="#6e7681"/><rect x="162.50" y="43.92" width="53.32" height="43.07" fill="#6e7681"/><rect x="216.67" y="43.92" width="53.32" height="43.07" fill="#6e7681"/><rect x="270.83" y="43.92" width="53.32" height="43.07" fill="#6e7681"/><rect x="0.00" y="87.84" width="45.58" height="50.39" fill="#6e7681"/><rect x="46.43" y="87.84" width="45.58" height="50.39" fill="#6e7681"/><rect x="92.86" y="87.84" width="45.58" height="50.39" fill="#6e7681"/><rect x="139.29" y="87.84" width="45.58" height="50.39" fill="#6e7681"/><rect x="185.71" y="87.84" width="45.58" height="50.39" fill="#6e7681"/><rect x="232.14" y="87.84" width="45.58" height="50.39" fill="#6e7681"/><rect x="278.57" y="87.84" width="45.58" height="50.39" fill="#6e7681"/><rect x="0.00" y="139.08" width="53.32" height="43.07" fill="#6e7681"/><rect x="54.17" y="139.08" width="53.32" height="43.07" fill="#6e7681"/><rect x="108.33" y="139.08" width="53.32" height="43.07" fill="#6e7681"/><rect x="162.50" y="139.08" width="53.32" height="43.07" fill="#6e7681"/><rect x="216.67" y="139.08" width="53.32" height="43.07" fill="#6e7681"/><rect x="270.83" y="139.08" width="53.32" height="43.07" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">exception_lifetime</text></g>
+<g transform="translate(339 423)"><title>memory_runtime · 16.67% (1/6)</title><rect x="0.00" y="0.00" width="50.82" height="44.15" fill="#2ea043"/><rect x="51.67" y="0.00" width="50.82" height="44.15" fill="#6e7681"/><rect x="103.33" y="0.00" width="50.82" height="44.15" fill="#6e7681"/><rect x="0.00" y="45.00" width="50.82" height="44.15" fill="#6e7681"/><rect x="51.67" y="45.00" width="50.82" height="44.15" fill="#6e7681"/><rect x="103.33" y="45.00" width="50.82" height="44.15" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">memory_runtime</text></g>
+<g transform="translate(339 515)"><title>vc7_strings · 20.00% (1/5)</title><rect x="0.00" y="0.00" width="63.65" height="35.55" fill="#2ea043"/><rect x="64.50" y="0.00" width="63.65" height="35.55" fill="#6e7681"/><rect x="0.00" y="36.40" width="42.15" height="53.75" fill="#6e7681"/><rect x="43.00" y="36.40" width="42.15" height="53.75" fill="#6e7681"/><rect x="86.00" y="36.40" width="42.15" height="53.75" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">vc7_strings</text></g>
+<g transform="translate(470 515)"><title>word_containers · 0.00% (0/1)</title><rect x="0.00" y="0.00" width="23.15" height="90.15" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">w…</text></g>
+<text x="506" y="413" font-size="17" fill="#f0f6fc">Типы клиента · 0.00% (0/19)</text>
+<g transform="translate(506 423)"><title>exception_lifetime · 0.00% (0/10)</title><rect x="0.00" y="0.00" width="83.48" height="54.05" fill="#6e7681"/><rect x="84.33" y="0.00" width="83.48" height="54.05" fill="#6e7681"/><rect x="168.67" y="0.00" width="83.48" height="54.05" fill="#6e7681"/><rect x="0.00" y="54.90" width="62.40" height="72.35" fill="#6e7681"/><rect x="63.25" y="54.90" width="62.40" height="72.35" fill="#6e7681"/><rect x="126.50" y="54.90" width="62.40" height="72.35" fill="#6e7681"/><rect x="189.75" y="54.90" width="62.40" height="72.35" fill="#6e7681"/><rect x="0.00" y="128.10" width="83.48" height="54.05" fill="#6e7681"/><rect x="84.33" y="128.10" width="83.48" height="54.05" fill="#6e7681"/><rect x="168.67" y="128.10" width="83.48" height="54.05" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">exception_lifetime</text></g>
+<g transform="translate(761 423)"><title>memory_runtime · 0.00% (0/5)</title><rect x="0.00" y="0.00" width="61.65" height="72.35" fill="#6e7681"/><rect x="62.50" y="0.00" width="61.65" height="72.35" fill="#6e7681"/><rect x="0.00" y="73.20" width="124.15" height="35.75" fill="#6e7681"/><rect x="0.00" y="109.80" width="61.65" height="72.35" fill="#6e7681"/><rect x="62.50" y="109.80" width="61.65" height="72.35" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">memory_runt…</text></g>
+<g transform="translate(888 423)"><title>vc7_strings · 0.00% (0/2)</title><rect x="0.00" y="0.00" width="49.15" height="89.15" fill="#6e7681"/><rect x="50.00" y="0.00" width="49.15" height="89.15" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">vc7_strin…</text></g>
+<g transform="translate(888 515)"><title>word_containers · 0.00% (0/2)</title><rect x="0.00" y="0.00" width="49.15" height="90.15" fill="#6e7681"/><rect x="50.00" y="0.00" width="49.15" height="90.15" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">word_cont…</text></g>
+<text x="12" y="638" font-size="17" fill="#f0f6fc">Типы сервера · 0.00% (0/13)</text>
+<g transform="translate(12 648)"><title>exception_lifetime · 0.00% (0/10)</title><rect x="0.00" y="0.00" width="149.15" height="90.65" fill="#6e7681"/><rect x="150.00" y="0.00" width="149.15" height="90.65" fill="#6e7681"/><rect x="300.00" y="0.00" width="149.15" height="90.65" fill="#6e7681"/><rect x="450.00" y="0.00" width="149.15" height="90.65" fill="#6e7681"/><rect x="600.00" y="0.00" width="149.15" height="90.65" fill="#6e7681"/><rect x="0.00" y="91.50" width="149.15" height="90.65" fill="#6e7681"/><rect x="150.00" y="91.50" width="149.15" height="90.65" fill="#6e7681"/><rect x="300.00" y="91.50" width="149.15" height="90.65" fill="#6e7681"/><rect x="450.00" y="91.50" width="149.15" height="90.65" fill="#6e7681"/><rect x="600.00" y="91.50" width="149.15" height="90.65" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">exception_lifetime</text></g>
+<g transform="translate(764 648)"><title>vc7_strings · 0.00% (0/2)</title><rect x="0.00" y="0.00" width="148.15" height="90.65" fill="#6e7681"/><rect x="0.00" y="91.50" width="148.15" height="90.65" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">vc7_strings</text></g>
+<g transform="translate(915 648)"><title>memory_runtime · 0.00% (0/1)</title><rect x="0.00" y="0.00" width="72.15" height="182.15" fill="#6e7681"/><text x="4" y="15" font-size="14" class="label">memory…</text></g>
+<text x="12" y="862" font-size="18" fill="#f0f6fc">Осталось по группам</text>
+<text x="506" y="862" font-size="18" fill="#f0f6fc">Покрытие</text>
+<text x="12" y="891" font-size="14" fill="#f0f6fc">exception_lifetime</text>
+<rect x="214" y="878" width="190" height="14" fill="#6e7681"/><rect x="214" y="878" width="105.00" height="14" fill="#d29922"/>
+<text x="412" y="891" font-size="14" fill="#f0f6fc">21</text>
+<text x="12" y="915" font-size="14" fill="#f0f6fc">memory_runtime</text>
+<rect x="214" y="902" width="190" height="14" fill="#6e7681"/><rect x="214" y="902" width="60.00" height="14" fill="#d29922"/>
+<text x="412" y="915" font-size="14" fill="#f0f6fc">12</text>
+<text x="12" y="939" font-size="14" fill="#f0f6fc">vc7_strings</text>
+<rect x="214" y="926" width="190" height="14" fill="#6e7681"/><rect x="214" y="926" width="20.00" height="14" fill="#d29922"/>
+<text x="412" y="939" font-size="14" fill="#f0f6fc">4</text>
+<text x="12" y="963" font-size="14" fill="#f0f6fc">word_containers</text>
+<rect x="214" y="950" width="190" height="14" fill="#6e7681"/><rect x="214" y="950" width="5.00" height="14" fill="#d29922"/>
+<text x="412" y="963" font-size="14" fill="#f0f6fc">1</text>
+<text x="506" y="891" font-size="14" fill="#f0f6fc">Функции клиента</text>
+<rect x="708" y="878" width="190" height="14" fill="#6e7681"/><rect x="708" y="878" width="39.58" height="14" fill="#2ea043"/>
+<text x="906" y="891" font-size="14" fill="#f0f6fc">10/48</text>
+<text x="506" y="915" font-size="14" fill="#f0f6fc">Функции сервера</text>
+<rect x="708" y="902" width="190" height="14" fill="#6e7681"/><rect x="708" y="902" width="25.68" height="14" fill="#2ea043"/>
+<text x="906" y="915" font-size="14" fill="#f0f6fc">5/37</text>
+<text x="506" y="939" font-size="14" fill="#f0f6fc">Типы клиента</text>
+<rect x="708" y="926" width="190" height="14" fill="#6e7681"/><rect x="708" y="926" width="0.00" height="14" fill="#2ea043"/>
+<text x="906" y="939" font-size="14" fill="#f0f6fc">0/19</text>
+<text x="506" y="963" font-size="14" fill="#f0f6fc">Типы сервера</text>
+<rect x="708" y="950" width="190" height="14" fill="#6e7681"/><rect x="708" y="950" width="0.00" height="14" fill="#2ea043"/>
+<text x="906" y="963" font-size="14" fill="#f0f6fc">0/13</text>
 </svg>

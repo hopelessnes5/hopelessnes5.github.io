@@ -1,65 +1,259 @@
 {
-  "schema_version": 1,
+  "schema": 1,
   "project": "bfv",
-  "metric": "client_implemented",
-  "registry": "metadata/registry.json",
-  "sampling": "last_first_parent_commit_per_utc_day",
-  "done_states": [
-    "implemented",
-    "behavior_verified"
+  "name": "Battlefield Vietnam",
+  "repo": "BfVietnam-reversed",
+  "metrics": [
+    {
+      "id": "client",
+      "name": "Функции клиента",
+      "rule": "Функции со статусом implemented или behavior_verified среди всех функций metadata/registry.json. Частичные реализации пропускаются. На карте показаны статусы реестра, результаты проверок хранятся отдельно."
+    },
+    {
+      "id": "server",
+      "name": "Функции сервера",
+      "rule": "Функции со статусом implemented или behavior_verified в отдельном реестре metadata/server-registry.json. Серверные функции не входят в долю клиента."
+    },
+    {
+      "id": "types",
+      "name": "Типы клиента",
+      "rule": "Типы со статусом layout_verified среди всех типов в реестре клиента."
+    },
+    {
+      "id": "server_types",
+      "name": "Типы сервера",
+      "rule": "Типы со статусом layout_verified среди всех типов в реестре сервера."
+    }
   ],
-  "points": [
+  "current": {
+    "client": [
+      10,
+      48
+    ],
+    "server": [
+      5,
+      37
+    ],
+    "types": [
+      0,
+      19
+    ],
+    "server_types": [
+      0,
+      13
+    ]
+  },
+  "groups": {
+    "client": {
+      "exception_lifetime": [
+        3,
+        24
+      ],
+      "memory_runtime": [
+        1,
+        13
+      ],
+      "vc7_strings": [
+        1,
+        5
+      ],
+      "word_containers": [
+        5,
+        6
+      ]
+    },
+    "server": {
+      "exception_lifetime": [
+        3,
+        25
+      ],
+      "memory_runtime": [
+        1,
+        6
+      ],
+      "vc7_strings": [
+        1,
+        5
+      ],
+      "word_containers": [
+        0,
+        1
+      ]
+    },
+    "types": {
+      "exception_lifetime": [
+        0,
+        10
+      ],
+      "memory_runtime": [
+        0,
+        5
+      ],
+      "vc7_strings": [
+        0,
+        2
+      ],
+      "word_containers": [
+        0,
+        2
+      ]
+    },
+    "server_types": {
+      "exception_lifetime": [
+        0,
+        10
+      ],
+      "memory_runtime": [
+        0,
+        1
+      ],
+      "vc7_strings": [
+        0,
+        2
+      ]
+    }
+  },
+  "pending": {
+    "word_containers": [
+      "fn.word.insert"
+    ],
+    "memory_runtime": [
+      "fn.memory.allocate",
+      "fn.memory.release",
+      "fn.runtime.vector_length_error",
+      "fn.runtime.allocate_adapter",
+      "fn.runtime.release_adapter",
+      "fn.crt.allocate",
+      "fn.crt.release",
+      "fn.pool.allocate",
+      "fn.pool.construct",
+      "fn.pool.configure",
+      "fn.pool.registry_append",
+      "fn.pool.registry_insert"
+    ],
+    "vc7_strings": [
+      "fn.vc7.erase",
+      "fn.vc7.copy_slice",
+      "fn.vc7.assign",
+      "fn.vc7.grow"
+    ],
+    "exception_lifetime": [
+      "fn.runtime.length_error_copy",
+      "fn.runtime.length_error_destruct",
+      "fn.crt.exception_default",
+      "fn.crt.exception_from_message",
+      "fn.crt.exception_copy",
+      "fn.crt.exception_destruct",
+      "fn.runtime.logic_error_construct",
+      "fn.runtime.logic_error_copy",
+      "fn.crt.cxx_frame_handler",
+      "fn.crt.cxx_frame_dispatch",
+      "fn.crt.local_unwind",
+      "fn.crt.local_unwind_leave",
+      "fn.crt.local_unwind_filter",
+      "fn.crt.cleanup_action_dispatch",
+      "fn.crt.exception_type_match",
+      "fn.crt.exception_try_range",
+      "fn.crt.exception_search",
+      "fn.crt.catch_object_bind",
+      "fn.crt.catch_dispatch",
+      "fn.crt.global_unwind",
+      "fn.crt.catch_resume"
+    ]
+  },
+  "days": [
+    {
+      "date": "2026-10-26",
+      "commit": "418371ccf55832c52ab7bfe183d5c55b4c0e54b4",
+      "values": {}
+    },
     {
       "date": "2026-10-27",
       "commit": "450774ca989a549ece3d550bb0148a7b745a1cc6",
-      "total": 48,
-      "done": 10,
-      "counts": {
-        "discovered": 2,
-        "analyzed": 36,
-        "implemented": 0,
-        "behavior_verified": 10
+      "values": {
+        "client": [
+          10,
+          48
+        ],
+        "server": [
+          5,
+          36
+        ],
+        "types": [
+          0,
+          19
+        ],
+        "server_types": [
+          0,
+          13
+        ]
       }
     },
     {
       "date": "2026-10-29",
       "commit": "62edeaa638cbb669598a9a82d02c5e685a428d00",
-      "total": 48,
-      "done": 10,
-      "counts": {
-        "discovered": 2,
-        "analyzed": 36,
-        "implemented": 0,
-        "behavior_verified": 10
+      "values": {
+        "client": [
+          10,
+          48
+        ],
+        "server": [
+          5,
+          37
+        ],
+        "types": [
+          0,
+          19
+        ],
+        "server_types": [
+          0,
+          13
+        ]
       }
     },
     {
       "date": "2026-12-19",
       "commit": "51230a13f7ca284ee8ab9b0ba58faa4a8e36d76e",
-      "total": 48,
-      "done": 10,
-      "counts": {
-        "discovered": 2,
-        "analyzed": 36,
-        "implemented": 0,
-        "behavior_verified": 10
+      "values": {
+        "client": [
+          10,
+          48
+        ],
+        "server": [
+          5,
+          37
+        ],
+        "types": [
+          0,
+          19
+        ],
+        "server_types": [
+          0,
+          13
+        ]
       }
     },
     {
       "date": "2026-12-20",
-      "commit": "a052c8ad8a4f909817b2b26e34d2479d98a4c7c5",
-      "total": 48,
-      "done": 10,
-      "counts": {
-        "discovered": 2,
-        "analyzed": 36,
-        "implemented": 0,
-        "behavior_verified": 10
+      "commit": "8bc110d71c3f79e2127c158dc1f6dc4d451d2b5d",
+      "values": {
+        "client": [
+          10,
+          48
+        ],
+        "server": [
+          5,
+          37
+        ],
+        "types": [
+          0,
+          19
+        ],
+        "server_types": [
+          0,
+          13
+        ]
       }
     }
-  ],
-  "map_snapshot": {
-    "done": 10,
-    "total": 48
-  }
+  ]
 }

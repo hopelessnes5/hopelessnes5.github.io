@@ -1,52 +1,1162 @@
 {
-  "schema_version": 1,
+  "schema": 1,
   "project": "hyperlinked",
-  "metric": "redirected_to_cpp",
-  "registry": "docs/progress/functions.json",
-  "sampling": "last_first_parent_commit_per_utc_day",
-  "done_states": [
-    "cplusplus"
+  "name": "Hyperlinked",
+  "repo": "hyperlinked",
+  "metrics": [
+    {
+      "id": "hooks",
+      "name": "Адреса с переходом",
+      "rule": "Считаем уникальные адреса из hook::jump и прямых call_function / call_method с литералом в src. Зелёный означает, что jump записан в методе группы, вызванном из patches::init. При совпадении адрес относится к файлу патча. Сканер пропускает комментарии, не вычисляет константы и условия препроцессора. Подключение в исходниках не гарантирует замену всей функции при запуске."
+    },
+    {
+      "id": "modules",
+      "name": "Группы патчей",
+      "rule": "Методы *_patches::init в src/hyperlinked/patches, вызванные из src/hyperlinked/patches.cpp, среди всех найденных определений таких методов."
+    }
   ],
-  "points": [
+  "current": {
+    "hooks": [
+      183,
+      250
+    ],
+    "modules": [
+      18,
+      20
+    ]
+  },
+  "groups": {
+    "hooks": {
+      "loader": [
+        0,
+        6
+      ],
+      "props": [
+        0,
+        1
+      ],
+      "textures": [
+        1,
+        4
+      ],
+      "world anims": [
+        0,
+        4
+      ],
+      "g race": [
+        0,
+        2
+      ],
+      "gps": [
+        0,
+        1
+      ],
+      "photo": [
+        0,
+        1
+      ],
+      "frame pool": [
+        0,
+        5
+      ],
+      "anim scene": [
+        0,
+        1
+      ],
+      "face pixelation": [
+        0,
+        1
+      ],
+      "fog renderer": [
+        0,
+        2
+      ],
+      "model renderer": [
+        0,
+        1
+      ],
+      "particle renderer": [
+        0,
+        1
+      ],
+      "rain renderer": [
+        0,
+        2
+      ],
+      "renderer": [
+        1,
+        10
+      ],
+      "skid renderer": [
+        0,
+        1
+      ],
+      "streak renderer": [
+        0,
+        1
+      ],
+      "time of day": [
+        0,
+        1
+      ],
+      "vehicle render conn": [
+        0,
+        3
+      ],
+      "view": [
+        3,
+        5
+      ],
+      "visual treatment": [
+        0,
+        5
+      ],
+      "track path": [
+        0,
+        2
+      ],
+      "feng hud": [
+        0,
+        1
+      ],
+      "file": [
+        0,
+        1
+      ],
+      "utils": [
+        0,
+        5
+      ],
+      "collision": [
+        2,
+        4
+      ],
+      "world": [
+        3,
+        5
+      ],
+      "scenery": [
+        11,
+        11
+      ],
+      "world anim": [
+        2,
+        2
+      ],
+      "memory": [
+        47,
+        47
+      ],
+      "camera": [
+        1,
+        1
+      ],
+      "culling": [
+        2,
+        2
+      ],
+      "directx": [
+        2,
+        2
+      ],
+      "effect": [
+        21,
+        21
+      ],
+      "flare renderer": [
+        9,
+        9
+      ],
+      "light renderer": [
+        7,
+        7
+      ],
+      "targets": [
+        0,
+        1
+      ],
+      "world renderer": [
+        5,
+        5
+      ],
+      "sections": [
+        13,
+        13
+      ],
+      "streamer": [
+        53,
+        53
+      ]
+    },
+    "modules": {
+      "assets": [
+        3,
+        4
+      ],
+      "patches": [
+        1,
+        1
+      ],
+      "memory": [
+        1,
+        1
+      ],
+      "renderer": [
+        9,
+        10
+      ],
+      "streamer": [
+        2,
+        2
+      ],
+      "world": [
+        2,
+        2
+      ]
+    }
+  },
+  "pending": {
+    "frame pool": [
+      "0x00402850",
+      "0x00557F80",
+      "0x00557F90",
+      "0x00557FF0",
+      "0x00558040"
+    ],
+    "gps": [
+      "0x0042ADF0"
+    ],
+    "world anims": [
+      "0x00451040",
+      "0x00459BF0",
+      "0x0045C740",
+      "0x0045DC80"
+    ],
+    "anim scene": [
+      "0x00456070"
+    ],
+    "utils": [
+      "0x0046CE30",
+      "0x0046CEC0",
+      "0x0046CEF0",
+      "0x0046D0E0",
+      "0x00473170"
+    ],
+    "g race": [
+      "0x0047AA00",
+      "0x0061AAF0"
+    ],
+    "textures": [
+      "0x0055A100",
+      "0x0055CFD0",
+      "0x0055DF50"
+    ],
+    "feng hud": [
+      "0x005E3D60"
+    ],
+    "time of day": [
+      "0x00678410"
+    ],
+    "loader": [
+      "0x00699320",
+      "0x006997A0",
+      "0x006A83A0",
+      "0x006AD870",
+      "0x006ADBC0",
+      "0x006B68D0"
+    ],
+    "collision": [
+      "0x006A1590",
+      "0x00816DF0"
+    ],
+    "file": [
+      "0x006B48B0"
+    ],
+    "renderer": [
+      "0x0070FCF0",
+      "0x00710750",
+      "0x00729A90",
+      "0x0072B370",
+      "0x00730CB0",
+      "0x007316A0",
+      "0x0074E350",
+      "0x007A1330",
+      "0x007D5C60"
+    ],
+    "view": [
+      "0x00715F50",
+      "0x00716060"
+    ],
+    "rain renderer": [
+      "0x00722CB0",
+      "0x007D8240"
+    ],
+    "face pixelation": [
+      "0x00722FC0"
+    ],
+    "visual treatment": [
+      "0x00726430",
+      "0x007268E0",
+      "0x00726A00",
+      "0x00726AF0",
+      "0x007D2470"
+    ],
+    "photo": [
+      "0x00743380"
+    ],
+    "targets": [
+      "0x007498F0"
+    ],
+    "streak renderer": [
+      "0x0074E540"
+    ],
+    "particle renderer": [
+      "0x0075AA10"
+    ],
+    "skid renderer": [
+      "0x0079D6A0"
+    ],
+    "track path": [
+      "0x0079DC60",
+      "0x007A2390"
+    ],
+    "world": [
+      "0x007AF8F0",
+      "0x007BBE70"
+    ],
+    "fog renderer": [
+      "0x007C8130",
+      "0x0083F110"
+    ],
+    "vehicle render conn": [
+      "0x007CCA20",
+      "0x007CCAD0",
+      "0x007E0F00"
+    ],
+    "model renderer": [
+      "0x007D1C40"
+    ],
+    "props": [
+      "0x0080D090"
+    ]
+  },
+  "days": [
+    {
+      "date": "2023-07-03",
+      "commit": "cf6476dd751adf90fb1a6b85cb7cc76da23aa790",
+      "values": {}
+    },
+    {
+      "date": "2023-07-04",
+      "commit": "a81104e7c7cb428ed23387551f29c9fa3930ca7d",
+      "values": {}
+    },
+    {
+      "date": "2023-07-07",
+      "commit": "41d90a0e58f92febdbafb31c1ab22810191b85cb",
+      "values": {}
+    },
+    {
+      "date": "2023-07-08",
+      "commit": "991aa3c1d7ee6a18cc0a7291c8199e0e844de84c",
+      "values": {}
+    },
+    {
+      "date": "2023-07-09",
+      "commit": "704910ab0883a518009a4f0bc032864d1ff085e4",
+      "values": {}
+    },
+    {
+      "date": "2023-07-12",
+      "commit": "3c355797ac6a9c7aa34bf81893b7b4761081264d",
+      "values": {
+        "hooks": [
+          0,
+          10
+        ]
+      }
+    },
+    {
+      "date": "2023-07-13",
+      "commit": "6732a2bf324806f581c2df3411b0b8f40037c14b",
+      "values": {
+        "hooks": [
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "date": "2023-08-02",
+      "commit": "4d31c2a9ccb6a131d23f44201a8c97b662016db2",
+      "values": {
+        "hooks": [
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "date": "2023-08-05",
+      "commit": "71fa28b999f5f0ef61022652d029d7420ae00553",
+      "values": {
+        "hooks": [
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "date": "2023-08-06",
+      "commit": "7fd203c16ad35649c373602e5f894d78e3e3dfaf",
+      "values": {
+        "hooks": [
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "date": "2023-08-11",
+      "commit": "09ef1be614e2f4af285197b9245ea95b33ecd862",
+      "values": {
+        "hooks": [
+          28,
+          40
+        ],
+        "modules": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "date": "2023-08-12",
+      "commit": "364e3b072dc14a80319ca984153d9ef3315c7e5a",
+      "values": {
+        "hooks": [
+          33,
+          45
+        ],
+        "modules": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "date": "2023-08-13",
+      "commit": "c14bd6739b6fe4818d63ac6a26a42230e85124c0",
+      "values": {
+        "hooks": [
+          36,
+          48
+        ],
+        "modules": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "date": "2023-08-14",
+      "commit": "027d726cf2d45621c78ad8946e695a331cd5d4d0",
+      "values": {
+        "hooks": [
+          38,
+          50
+        ],
+        "modules": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "date": "2023-08-15",
+      "commit": "a7f0d3b2504a63ee6bb4384e8d8949750e2ec398",
+      "values": {
+        "hooks": [
+          46,
+          58
+        ],
+        "modules": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "date": "2023-08-16",
+      "commit": "0ecff1ad160b4a8cdd1a7e6c447405b621acb8e4",
+      "values": {
+        "hooks": [
+          61,
+          82
+        ],
+        "modules": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "date": "2023-08-17",
+      "commit": "1496dd5660251a3e1ccc5586947d02ec796fd1df",
+      "values": {
+        "hooks": [
+          61,
+          88
+        ],
+        "modules": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "date": "2023-08-18",
+      "commit": "555e9944272da7d8f9a00ac0950868c1b45681e0",
+      "values": {
+        "hooks": [
+          85,
+          112
+        ],
+        "modules": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "date": "2023-08-19",
+      "commit": "d5309b175cb468d69db7436a794b04fb3f8d681f",
+      "values": {
+        "hooks": [
+          85,
+          114
+        ],
+        "modules": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "date": "2023-08-22",
+      "commit": "4214c39ae4cbfa44b45935b9f5a5daadf6af40f6",
+      "values": {
+        "hooks": [
+          109,
+          138
+        ],
+        "modules": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "date": "2023-08-23",
+      "commit": "a2539acd3d77f851b6613d7e9e065f476d21bf56",
+      "values": {
+        "hooks": [
+          113,
+          140
+        ],
+        "modules": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "date": "2023-08-24",
+      "commit": "66b3039a54b3aa7701c59a42cb48c6653c8f8094",
+      "values": {
+        "hooks": [
+          121,
+          148
+        ],
+        "modules": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "date": "2023-08-25",
+      "commit": "66e820802db199075f79544104179ce2f03aa2a7",
+      "values": {
+        "hooks": [
+          121,
+          148
+        ],
+        "modules": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "date": "2023-08-27",
+      "commit": "ebdee4b4830312eb73b020876fdc6870ee5dc393",
+      "values": {
+        "hooks": [
+          121,
+          148
+        ],
+        "modules": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "date": "2023-08-29",
+      "commit": "cc3595b66c5f04ab5aaa4d20880191eda39b5c4c",
+      "values": {
+        "hooks": [
+          132,
+          159
+        ],
+        "modules": [
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "date": "2023-08-31",
+      "commit": "e46d142359611902bc246a28ba0fb755dac82aa4",
+      "values": {
+        "hooks": [
+          136,
+          167
+        ],
+        "modules": [
+          9,
+          9
+        ]
+      }
+    },
+    {
+      "date": "2023-09-01",
+      "commit": "91cb4afc76310d4ea668533fbf4caaca7f8e4fa9",
+      "values": {
+        "hooks": [
+          138,
+          173
+        ],
+        "modules": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "date": "2023-09-05",
+      "commit": "701c95619ad4164d094a97eaa5857207ffc87d25",
+      "values": {
+        "hooks": [
+          138,
+          173
+        ],
+        "modules": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "date": "2023-09-12",
+      "commit": "d80b6c66cae12be344f1f2b247e073e884bd2bfc",
+      "values": {
+        "hooks": [
+          145,
+          180
+        ],
+        "modules": [
+          11,
+          11
+        ]
+      }
+    },
+    {
+      "date": "2023-09-14",
+      "commit": "8b8c46929d28d97bfa0a5e23341d061e2c3703bb",
+      "values": {
+        "hooks": [
+          146,
+          181
+        ],
+        "modules": [
+          11,
+          11
+        ]
+      }
+    },
+    {
+      "date": "2023-09-22",
+      "commit": "bf1a34c2584cc77e8dd423e4d9c058603e00ad58",
+      "values": {
+        "hooks": [
+          156,
+          193
+        ],
+        "modules": [
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "date": "2023-09-24",
+      "commit": "0e9aac0ae20a713c66bb67cf512e3099d302dc37",
+      "values": {
+        "hooks": [
+          157,
+          194
+        ],
+        "modules": [
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "date": "2023-09-25",
+      "commit": "3c09841941bc1ad9a224c701257ee14ed27d9d95",
+      "values": {
+        "hooks": [
+          162,
+          199
+        ],
+        "modules": [
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "date": "2023-10-26",
+      "commit": "5dde210b6b4b7e7c49c85e3948bb6302fbdd5c64",
+      "values": {
+        "hooks": [
+          164,
+          200
+        ],
+        "modules": [
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "date": "2023-11-05",
+      "commit": "6af47473abfc5dc092b1c685d94410b8c3b388c9",
+      "values": {
+        "hooks": [
+          164,
+          200
+        ],
+        "modules": [
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "date": "2023-11-07",
+      "commit": "0261c2e646e33abf132b072ba018e2478693d1d6",
+      "values": {
+        "hooks": [
+          164,
+          200
+        ],
+        "modules": [
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "date": "2023-11-10",
+      "commit": "3be21a945d3c8ac6d865c91075a5f6ec6eaae4c2",
+      "values": {
+        "hooks": [
+          165,
+          201
+        ],
+        "modules": [
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "date": "2023-11-11",
+      "commit": "f5cca4523f73d8100fbfcb3d8eeb1a4fb2b0caef",
+      "values": {
+        "hooks": [
+          168,
+          205
+        ],
+        "modules": [
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "date": "2023-11-12",
+      "commit": "efa80b254f965b374ec3f8a57d78a21127298229",
+      "values": {
+        "hooks": [
+          168,
+          204
+        ],
+        "modules": [
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "date": "2023-11-15",
+      "commit": "9e91d4117308fd853716c5f65bd08a2b4479e037",
+      "values": {
+        "hooks": [
+          172,
+          208
+        ],
+        "modules": [
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "date": "2023-11-16",
+      "commit": "1fff7d959b6a18ea013b187a1a728e40cd4fd0c3",
+      "values": {
+        "hooks": [
+          175,
+          211
+        ],
+        "modules": [
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "date": "2023-11-17",
+      "commit": "771ce629611aa745fc97995891cc4f30dbe162ea",
+      "values": {
+        "hooks": [
+          179,
+          215
+        ],
+        "modules": [
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "date": "2023-11-18",
+      "commit": "46e5a03e45fe1349908790db35cd715a9a6497de",
+      "values": {
+        "hooks": [
+          182,
+          217
+        ],
+        "modules": [
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "date": "2023-11-22",
+      "commit": "7979a899d0937177d9dfa6608edc30e4f9398923",
+      "values": {
+        "hooks": [
+          179,
+          217
+        ],
+        "modules": [
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "date": "2023-11-30",
+      "commit": "7738e04b47f1555504c3faa224d1467369a420f0",
+      "values": {
+        "hooks": [
+          178,
+          234
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2023-12-01",
+      "commit": "6daf7d30e598d05920335bc6da90d7d3af1ec823",
+      "values": {
+        "hooks": [
+          178,
+          234
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2023-12-02",
+      "commit": "81c9a6577df92cddb547eed5af6df554de71b0e7",
+      "values": {
+        "hooks": [
+          179,
+          246
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2023-12-03",
+      "commit": "ce5e2284f44ff873a80d5f151c3eecc567b4182b",
+      "values": {
+        "hooks": [
+          179,
+          245
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2023-12-04",
+      "commit": "83303098f9ef771f8b4747683810f1777b770c46",
+      "values": {
+        "hooks": [
+          180,
+          246
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2023-12-05",
+      "commit": "e10efb27b8123b0bfbda1a4781cdc756eb7eb157",
+      "values": {
+        "hooks": [
+          181,
+          247
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2023-12-06",
+      "commit": "2865922d40e3e8329c447376dd17f7fee7d8a965",
+      "values": {
+        "hooks": [
+          182,
+          248
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2023-12-21",
+      "commit": "96278930937eb363851c7f95c66fa88805df000f",
+      "values": {
+        "hooks": [
+          183,
+          257
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2023-12-23",
+      "commit": "1f20da8ad099979ce44e6cf81861a23ca94598ea",
+      "values": {
+        "hooks": [
+          183,
+          267
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2025-07-08",
+      "commit": "45db227234e5be86cda5acf5b9ff1fbab3f72074",
+      "values": {
+        "hooks": [
+          183,
+          267
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2025-07-10",
+      "commit": "94de023ee96bdadabf579a0bb1e6e7a57c4c6ee5",
+      "values": {
+        "hooks": [
+          183,
+          265
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2025-07-11",
+      "commit": "f1f3fbfdfe6340a1636da02a396c4185046a54c5",
+      "values": {
+        "hooks": [
+          183,
+          262
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "commit": "b45a8dfe2d391fdda6e20c509c5ebbc1f77eb9e2",
+      "values": {
+        "hooks": [
+          183,
+          251
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "commit": "65bdea1f9f19aa21a42a93d4cbd4056b49d3fcdf",
+      "values": {
+        "hooks": [
+          183,
+          250
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "commit": "ad5afc3a95451484878279a04af91a37ed81909f",
+      "values": {
+        "hooks": [
+          183,
+          252
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "commit": "e218e057b82235f037fccd75b923c1bd3e76f4fb",
+      "values": {
+        "hooks": [
+          183,
+          252
+        ],
+        "modules": [
+          18,
+          20
+        ]
+      }
+    },
     {
       "date": "2026-12-12",
       "commit": "afc09edb798779176d22f109a3dd4d1b2ad53c21",
-      "total": 267,
-      "done": 25,
-      "counts": {
-        "cplusplus": 25,
-        "native": 64,
-        "mixed": 1,
-        "unverified": 177
+      "values": {
+        "hooks": [
+          183,
+          250
+        ],
+        "modules": [
+          18,
+          20
+        ]
       }
     },
     {
       "date": "2026-12-13",
       "commit": "cc505c1ce7f05d833067c7606bdf27ad0b4d3c8e",
-      "total": 273,
-      "done": 32,
-      "counts": {
-        "cplusplus": 32,
-        "native": 64,
-        "mixed": 1,
-        "unverified": 176
+      "values": {
+        "hooks": [
+          183,
+          250
+        ],
+        "modules": [
+          18,
+          20
+        ]
       }
     },
     {
       "date": "2026-12-20",
-      "commit": "baaf5f34df300849189c89b0eabb0828f50a244f",
-      "total": 273,
-      "done": 34,
-      "counts": {
-        "cplusplus": 34,
-        "native": 64,
-        "mixed": 1,
-        "unverified": 174
+      "commit": "4f7b7f7c18ff6a674b1dc6a8c52a7c963f3ef964",
+      "values": {
+        "hooks": [
+          183,
+          250
+        ],
+        "modules": [
+          18,
+          20
+        ]
       }
     }
-  ],
-  "map_snapshot": {
-    "done": 34,
-    "total": 273
-  }
+  ]
 }

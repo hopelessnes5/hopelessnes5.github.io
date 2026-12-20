@@ -8,34 +8,16 @@
 
 Из корня сайта выполните `python build.py` (Python 3.10 или новее, без зависимостей). Генератор записывает index.html и страницы проектов. Если проект убрали из списка, проверьте оставшийся каталог вручную. Генератор не удаляет файлы.
 
-## Карты и история реконструкции
+## Прогресс реконструкции
 
-[Общий каталог](progress/index.html) содержит рабочие карты и историю коммитов Hyperlinked, OpenPrototype и Battlefield Vietnam. Доля определяется отдельно для каждого проекта. Пять архивных точек OpenPrototype по прежней методике отображаются отдельно.
+[Карты и история](progress/index.html) объединяют OpenPrototype, Hyperlinked и Battlefield Vietnam. Каждый проект хранит свои правила в `tools/coverage/measure.py`. Общие файлы `dashboard.py` и `history.py` одинаковы во всех трёх проектах. Изменения общего генератора переносите вместе. При импорте сайт сверяет версии этих двух файлов.
 
-Для обновления из корня сайта импортируйте нужную пару `history.json` и `map.svg` из доверенного экспорта. Укажите свои пути к рабочим копиям.
+В корне каждого проекта обновите данные командой `rtk python -B tools/coverage/dashboard.py`. В BFV запускайте её через `rtk proxy powershell -NoProfile -File ./run-work.ps1 python -B tools/coverage/dashboard.py`. Нужны Python 3.10+ и полная история Git. Ключ `--check` позволяет обнаружить устаревшие файлы. Карта отражает рабочую копию, таблица и графики — коммиты по дням UTC. Коммиты только с файлами из `docs/coverage/` пропускаются.
+
+Из корня сайта импортируйте все три каталога `docs/coverage` из доверенных рабочих копий. Сайт копирует готовые SVG, JSON и HTML без запуска кода этих проектов.
 
 ```powershell
-rtk python -B tools/progress_portal.py --project hyperlinked --import-dir ../hyperlinked/docs/progress/preview/hyperlinked
-rtk python -B tools/progress_portal.py --project openprototype --import-dir ../OpenPrototype/docs/progress-export/openprototype
-rtk python -B tools/progress_portal.py --project bfv --import-dir 'O:/BfVietnam reversed/docs/progress-export/bfv'
+rtk python -B build.py --sync ../OpenPrototype ../hyperlinked "O:/BfVietnam reversed"
 ```
 
-Для прямого чтения локального Git и рабочего реестра замените `--import-dir` на `--repo` с путём к корню проекта. Команда обновляет каталог `progress/` без запуска сборщика сайта. Сохраните маркер `progress/progress-portal-v1.txt`. Страница `OpenPrototype/history.html` обновляется независимо.
-
-## История OpenPrototype
-
-Постоянный адрес страницы — [/OpenPrototype/history.html](https://hopelessnes5.github.io/OpenPrototype/history.html).
-
-Для пересчёта данных и обновления страницы из корня соседнего репозитория OpenPrototype выполните
-
-```sh
-python tools/progress_history.py --publish-dir ../hopelessnes5.github.io/OpenPrototype --site-builder ../hopelessnes5.github.io/build.py
-```
-
-Параметр `--site-builder` указывает генератор сайта. Без него `--publish-dir` скопирует в сайт исходный HTML без оформления и навигации.
-
-Если данные уже рассчитаны, из корня сайта выполните `python build.py --history-html ../OpenPrototype/docs/history.html`. При другом расположении OpenPrototype укажите путь к его docs/history.html.
-
-Команда обновляет только OpenPrototype/history.html. Она читает таблицы реестра и архива из исходной публикации OpenPrototype. Пунктир показывает архивные значения, сплошная линия — данные по реестру, прирост считается внутри каждого ряда. Файлы history.json и progress.svg остаются в OpenPrototype.
-
-После генерации проверьте изменения и включите обновлённые HTML-страницы в коммит вместе с исходниками.
+Команда без `--sync` пересобирает каталог из локальных файлов сайта. Для просмотра откройте `progress/index.html`. Постоянные адреса страниц — `progress/openprototype/history.html`, `progress/hyperlinked/history.html` и `progress/bfv/history.html`. Старая закладка `OpenPrototype/history.html` ведёт к новой странице.
