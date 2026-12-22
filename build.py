@@ -96,7 +96,7 @@ def load_coverage(paths):
     for root in paths:
         folder = root / "docs/coverage"
         shared = [(root / "tools/coverage" / name).read_text(encoding="utf-8")
-                  for name in ("dashboard.py", "history.py")]
+                  for name in ("dashboard.py", "history.py", "reconstruction.py")]
         if tools is not None and tools != shared:
             raise ValueError(f"Different coverage generators in {root}")
         tools = shared
@@ -136,7 +136,7 @@ def progress():
 <a href="{slug}/map.svg"><img src="{slug}/map.svg" alt="{name} · {h(primary['name'])}" loading="lazy"></a></section>""")
     page("progress/index.html", "Прогресс реконструкции", "Карты и история трёх проектов", f"""
 <h1>Прогресс реконструкции</h1>
-<p>На карте каждая ячейка соответствует одной записи. Зелёным выделены записи, которые отвечают критерию проекта. Доли у проектов рассчитаны по разным критериям.</p>
+<p>Во всех трёх проектах одна ячейка соответствует одной функции в конкретном образе. Зелёный цвет означает реализацию C++, жёлтый — частичную реализацию, синий — изученное поведение, серый — известный адрес. Процент показывает долю зелёных ячеек в реестре проекта.</p>
 <nav><a href="#openprototype">OpenPrototype</a><a href="#hyperlinked">Hyperlinked</a><a href="#bfv">Battlefield Vietnam</a></nav>
 {''.join(sections)}""")
     # Keep the original public bookmark usable, including on file://.

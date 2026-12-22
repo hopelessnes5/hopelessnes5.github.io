@@ -10,7 +10,7 @@
 
 ## Прогресс реконструкции
 
-[Карты и история](progress/index.html) объединяют OpenPrototype, Hyperlinked и Battlefield Vietnam. Каждый проект хранит свои правила в `tools/coverage/measure.py`. Общие файлы `dashboard.py` и `history.py` одинаковы во всех трёх проектах. Изменения общего генератора переносите вместе. При импорте сайт сверяет версии этих двух файлов.
+[Карты и история](progress/index.html) объединяют OpenPrototype, Hyperlinked и Battlefield Vietnam. Проекты перечисляют входные реестры в `tools/coverage/measure.py`. Подсчёт функций ведёт общий `reconstruction.py`. Файлы `dashboard.py`, `history.py` и `reconstruction.py` одинаковы во всех трёх проектах. Изменения общего генератора переносите вместе. При импорте сайт сверяет версии этих трёх файлов.
 
 В корне каждого проекта обновите данные командой `rtk python -B tools/coverage/dashboard.py`. В BFV запускайте её через `rtk proxy powershell -NoProfile -File ./run-work.ps1 python -B tools/coverage/dashboard.py`. Нужны Python 3.10+ и полная история Git. Ключ `--check` позволяет обнаружить устаревшие файлы. Карта отражает рабочую копию, таблица и графики — коммиты по дням UTC. Коммиты только с файлами из `docs/coverage/` пропускаются.
 

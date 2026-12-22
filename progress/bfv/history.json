@@ -5,255 +5,1827 @@
   "repo": "BfVietnam-reversed",
   "metrics": [
     {
-      "id": "client",
-      "name": "Функции клиента",
-      "rule": "Функции со статусом implemented или behavior_verified среди всех функций metadata/registry.json. Частичные реализации пропускаются. На карте показаны статусы реестра, результаты проверок хранятся отдельно."
+      "id": "done",
+      "name": "Восстановлено",
+      "rule": "Доля функций с самостоятельной реализацией C++ по реестру. Одна запись на образ и адрес. Подключение патча и упоминание адреса не дают зачёта."
     },
     {
-      "id": "server",
-      "name": "Функции сервера",
-      "rule": "Функции со статусом implemented или behavior_verified в отдельном реестре metadata/server-registry.json. Серверные функции не входят в долю клиента."
+      "id": "partial",
+      "name": "Частично",
+      "rule": "Восстановлена часть логики, остаются известные пробелы или расхождения."
     },
     {
-      "id": "types",
-      "name": "Типы клиента",
-      "rule": "Типы со статусом layout_verified среди всех типов в реестре клиента."
+      "id": "studied",
+      "name": "Изучено",
+      "rule": "Есть разбор контракта или поведения без самостоятельной реализации."
     },
     {
-      "id": "server_types",
-      "name": "Типы сервера",
-      "rule": "Типы со статусом layout_verified среди всех типов в реестре сервера."
+      "id": "unknown",
+      "name": "Только адрес",
+      "rule": "Точка входа известна, степень восстановления не установлена."
     }
   ],
   "current": {
-    "client": [
-      10,
-      48
+    "done": [
+      15,
+      85
     ],
-    "server": [
-      5,
-      37
-    ],
-    "types": [
+    "partial": [
       0,
-      19
+      85
     ],
-    "server_types": [
-      0,
-      13
+    "studied": [
+      68,
+      85
+    ],
+    "unknown": [
+      2,
+      85
     ]
   },
   "groups": {
-    "client": {
-      "exception_lifetime": [
-        3,
-        24
+    "done": {
+      "Клиент · word containers": [
+        5,
+        6
       ],
-      "memory_runtime": [
+      "Клиент · memory runtime": [
         1,
         13
       ],
-      "vc7_strings": [
+      "Клиент · vc7 strings": [
         1,
         5
       ],
-      "word_containers": [
-        5,
+      "Клиент · exception lifetime": [
+        3,
+        24
+      ],
+      "Сервер · memory runtime": [
+        1,
         6
-      ]
-    },
-    "server": {
-      "exception_lifetime": [
+      ],
+      "Сервер · vc7 strings": [
+        1,
+        5
+      ],
+      "Сервер · exception lifetime": [
         3,
         25
       ],
-      "memory_runtime": [
+      "Сервер · word containers": [
+        0,
+        1
+      ]
+    },
+    "partial": {
+      "Клиент · word containers": [
+        0,
+        6
+      ],
+      "Клиент · memory runtime": [
+        0,
+        13
+      ],
+      "Клиент · vc7 strings": [
+        0,
+        5
+      ],
+      "Клиент · exception lifetime": [
+        0,
+        24
+      ],
+      "Сервер · memory runtime": [
+        0,
+        6
+      ],
+      "Сервер · vc7 strings": [
+        0,
+        5
+      ],
+      "Сервер · exception lifetime": [
+        0,
+        25
+      ],
+      "Сервер · word containers": [
+        0,
+        1
+      ]
+    },
+    "studied": {
+      "Клиент · word containers": [
         1,
         6
       ],
-      "vc7_strings": [
+      "Клиент · memory runtime": [
+        10,
+        13
+      ],
+      "Клиент · vc7 strings": [
+        4,
+        5
+      ],
+      "Клиент · exception lifetime": [
+        21,
+        24
+      ],
+      "Сервер · memory runtime": [
+        5,
+        6
+      ],
+      "Сервер · vc7 strings": [
+        4,
+        5
+      ],
+      "Сервер · exception lifetime": [
+        22,
+        25
+      ],
+      "Сервер · word containers": [
         1,
-        5
-      ],
-      "word_containers": [
-        0,
         1
       ]
     },
-    "types": {
-      "exception_lifetime": [
+    "unknown": {
+      "Клиент · word containers": [
         0,
-        10
+        6
       ],
-      "memory_runtime": [
+      "Клиент · memory runtime": [
+        2,
+        13
+      ],
+      "Клиент · vc7 strings": [
         0,
         5
       ],
-      "vc7_strings": [
+      "Клиент · exception lifetime": [
         0,
-        2
+        24
       ],
-      "word_containers": [
+      "Сервер · memory runtime": [
         0,
-        2
-      ]
-    },
-    "server_types": {
-      "exception_lifetime": [
-        0,
-        10
+        6
       ],
-      "memory_runtime": [
+      "Сервер · vc7 strings": [
+        0,
+        5
+      ],
+      "Сервер · exception lifetime": [
+        0,
+        25
+      ],
+      "Сервер · word containers": [
         0,
         1
-      ],
-      "vc7_strings": [
-        0,
-        2
       ]
     }
   },
   "pending": {
-    "word_containers": [
-      "fn.word.insert"
+    "Клиент · word containers": [
+      "RVA 0x00028200 · word vector insertion (research only) · Изучено"
     ],
-    "memory_runtime": [
-      "fn.memory.allocate",
-      "fn.memory.release",
-      "fn.runtime.vector_length_error",
-      "fn.runtime.allocate_adapter",
-      "fn.runtime.release_adapter",
-      "fn.crt.allocate",
-      "fn.crt.release",
-      "fn.pool.allocate",
-      "fn.pool.construct",
-      "fn.pool.configure",
-      "fn.pool.registry_append",
-      "fn.pool.registry_insert"
+    "Клиент · memory runtime": [
+      "RVA 0x00003610 · memory allocation router · Изучено",
+      "RVA 0x00003680 · memory release router · Изучено",
+      "RVA 0x006894E0 · vector fixed length-error construction and throw · Изучено",
+      "RVA 0x000036E0 · ECX-to-CRT allocation adapter · Изучено",
+      "RVA 0x000036F0 · ECX-to-CRT release adapter · Изучено",
+      "RVA 0x003C265B · retained CRT allocation entry (unimplemented) · Только адрес",
+      "RVA 0x003C266D · retained CRT release entry (unimplemented) · Только адрес",
+      "RVA 0x00013070 · fixed block pool allocation · Изучено",
+      "RVA 0x00013010 · pool node constructor · Изучено",
+      "RVA 0x00013690 · pool stride/extent configuration · Изучено",
+      "RVA 0x00013640 · pool registry vector append · Изучено",
+      "RVA 0x00013410 · pool registry insertion, no-FWAIT variant · Изучено"
     ],
-    "vc7_strings": [
-      "fn.vc7.erase",
-      "fn.vc7.copy_slice",
-      "fn.vc7.assign",
-      "fn.vc7.grow"
+    "Клиент · vc7 strings": [
+      "RVA 0x00001280 · VC7 narrow string erase · Изучено",
+      "RVA 0x000019F0 · VC7 narrow string copy/slice · Изучено",
+      "RVA 0x00001AE0 · VC7 narrow string assign bytes · Изучено",
+      "RVA 0x00001300 · VC7 narrow string grow with allocation retry · Изучено"
     ],
-    "exception_lifetime": [
-      "fn.runtime.length_error_copy",
-      "fn.runtime.length_error_destruct",
-      "fn.crt.exception_default",
-      "fn.crt.exception_from_message",
-      "fn.crt.exception_copy",
-      "fn.crt.exception_destruct",
-      "fn.runtime.logic_error_construct",
-      "fn.runtime.logic_error_copy",
-      "fn.crt.cxx_frame_handler",
-      "fn.crt.cxx_frame_dispatch",
-      "fn.crt.local_unwind",
-      "fn.crt.local_unwind_leave",
-      "fn.crt.local_unwind_filter",
-      "fn.crt.cleanup_action_dispatch",
-      "fn.crt.exception_type_match",
-      "fn.crt.exception_try_range",
-      "fn.crt.exception_search",
-      "fn.crt.catch_object_bind",
-      "fn.crt.catch_dispatch",
-      "fn.crt.global_unwind",
-      "fn.crt.catch_resume"
+    "Клиент · exception lifetime": [
+      "RVA 0x00003E10 · length-error copy constructor · Изучено",
+      "RVA 0x00003BD0 · shared logic/length-error destruction path · Изучено",
+      "RVA 0x003C2027 · base exception default · Изучено",
+      "RVA 0x003C2038 · base exception from message-reference · Изучено",
+      "RVA 0x003C2075 · base exception copy · Изучено",
+      "RVA 0x003C20BF · base exception destruction · Изучено",
+      "RVA 0x00003D10 · logic-error construction from VC7 string · Изучено",
+      "RVA 0x00003DD0 · logic-error copy constructor · Изучено",
+      "RVA 0x003C1B6E · C++ frame-handler register adapter · Изучено",
+      "RVA 0x003C7FF6 · C++ frame-handler internal dispatch · Изучено",
+      "RVA 0x003C7848 · C++ local state unwind · Изучено",
+      "RVA 0x003C78FB · C++ local unwind depth cleanup · Изучено",
+      "RVA 0x003C782A · C++ local unwind exception filter · Изучено",
+      "RVA 0x003C8D40 · Cleanup action register/frame adapter · Изучено",
+      "RVA 0x003C77DB · Exception handler/catchable type match · Изучено",
+      "RVA 0x003C1D58 · Exception try-map range selection · Изучено",
+      "RVA 0x003C7DF2 · Original exception handler search · Изучено",
+      "RVA 0x003C7B51 · Catch object binding and copy · Изучено",
+      "RVA 0x003C7CCD · Original selected catch dispatch · Изучено",
+      "RVA 0x003C1B1C · Global unwind and SEH-chain repair · Изучено",
+      "RVA 0x003C1AE5 · Selected catch continuation transfer · Изучено"
+    ],
+    "Сервер · memory runtime": [
+      "RVA 0x00013680 · fixed block pool allocation · Изучено",
+      "RVA 0x00013640 · pool node constructor · Изучено",
+      "RVA 0x00013CA0 · pool stride/extent configuration · Изучено",
+      "RVA 0x00013C50 · pool registry vector append · Изучено",
+      "RVA 0x00013A20 · pool registry insertion, no-FWAIT variant · Изучено"
+    ],
+    "Сервер · vc7 strings": [
+      "RVA 0x000014B0 · VC7 narrow string erase · Изучено",
+      "RVA 0x00001E20 · VC7 narrow string copy/slice · Изучено",
+      "RVA 0x00002020 · VC7 narrow string assign bytes · Изучено",
+      "RVA 0x00001530 · VC7 narrow string grow with allocation retry · Изучено"
+    ],
+    "Сервер · exception lifetime": [
+      "RVA 0x00003CC0 · length-error copy constructor · Изучено",
+      "RVA 0x00003C40 · shared logic/length-error destruction path · Изучено",
+      "RVA 0x0023AA5E · base exception default · Изучено",
+      "RVA 0x0023AA6F · base exception from message-reference · Изучено",
+      "RVA 0x0023AAAC · base exception copy · Изучено",
+      "RVA 0x0023AAF6 · base exception destruction · Изучено",
+      "RVA 0x00003B60 · logic-error construction from VC7 string · Изучено",
+      "RVA 0x00003C80 · logic-error copy constructor · Изучено",
+      "RVA 0x0008E690 · vector fixed length-error construction and throw · Изучено",
+      "RVA 0x0023A54E · C++ frame-handler register adapter · Изучено",
+      "RVA 0x00240876 · C++ frame-handler internal dispatch · Изучено",
+      "RVA 0x002400C8 · C++ local state unwind · Изучено",
+      "RVA 0x0024017B · C++ local unwind depth cleanup · Изучено",
+      "RVA 0x002400AA · C++ local unwind exception filter · Изучено",
+      "RVA 0x00241140 · Cleanup action register/frame adapter · Изучено",
+      "RVA 0x0024005B · Exception handler/catchable type match · Изучено",
+      "RVA 0x0023A738 · Exception try-map range selection · Изучено",
+      "RVA 0x00240672 · Original exception handler search · Изучено",
+      "RVA 0x002403D1 · Catch object binding and copy · Изучено",
+      "RVA 0x0024054D · Original selected catch dispatch · Изучено",
+      "RVA 0x0023A4FC · Global unwind and SEH-chain repair · Изучено",
+      "RVA 0x0023A4C5 · Selected catch continuation transfer · Изучено"
+    ],
+    "Сервер · word containers": [
+      "RVA 0x000297C0 · dedicated word vector insertion body · Изучено"
     ]
   },
   "days": [
     {
       "date": "2026-10-26",
       "commit": "418371ccf55832c52ab7bfe183d5c55b4c0e54b4",
-      "values": {}
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2026-10-27",
       "commit": "450774ca989a549ece3d550bb0148a7b745a1cc6",
       "values": {
-        "client": [
-          10,
-          48
+        "done": [
+          15,
+          84
         ],
-        "server": [
-          5,
-          36
-        ],
-        "types": [
+        "partial": [
           0,
-          19
+          84
         ],
-        "server_types": [
-          0,
-          13
+        "studied": [
+          67,
+          84
+        ],
+        "unknown": [
+          2,
+          84
         ]
+      },
+      "groups": {
+        "done": {
+          "Клиент · word containers": [
+            5,
+            6
+          ],
+          "Клиент · memory runtime": [
+            1,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            1,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            3,
+            24
+          ],
+          "Сервер · memory runtime": [
+            1,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            1,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            3,
+            25
+          ]
+        },
+        "partial": {
+          "Клиент · word containers": [
+            0,
+            6
+          ],
+          "Клиент · memory runtime": [
+            0,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            0,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            0,
+            24
+          ],
+          "Сервер · memory runtime": [
+            0,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            0,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            0,
+            25
+          ]
+        },
+        "studied": {
+          "Клиент · word containers": [
+            1,
+            6
+          ],
+          "Клиент · memory runtime": [
+            10,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            4,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            21,
+            24
+          ],
+          "Сервер · memory runtime": [
+            5,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            4,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            22,
+            25
+          ]
+        },
+        "unknown": {
+          "Клиент · word containers": [
+            0,
+            6
+          ],
+          "Клиент · memory runtime": [
+            2,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            0,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            0,
+            24
+          ],
+          "Сервер · memory runtime": [
+            0,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            0,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            0,
+            25
+          ]
+        }
       }
     },
     {
       "date": "2026-10-29",
       "commit": "62edeaa638cbb669598a9a82d02c5e685a428d00",
       "values": {
-        "client": [
-          10,
-          48
+        "done": [
+          15,
+          85
         ],
-        "server": [
-          5,
-          37
-        ],
-        "types": [
+        "partial": [
           0,
-          19
+          85
         ],
-        "server_types": [
-          0,
-          13
+        "studied": [
+          68,
+          85
+        ],
+        "unknown": [
+          2,
+          85
         ]
+      },
+      "groups": {
+        "done": {
+          "Клиент · word containers": [
+            5,
+            6
+          ],
+          "Клиент · memory runtime": [
+            1,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            1,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            3,
+            24
+          ],
+          "Сервер · memory runtime": [
+            1,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            1,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            3,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        },
+        "partial": {
+          "Клиент · word containers": [
+            0,
+            6
+          ],
+          "Клиент · memory runtime": [
+            0,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            0,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            0,
+            24
+          ],
+          "Сервер · memory runtime": [
+            0,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            0,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            0,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        },
+        "studied": {
+          "Клиент · word containers": [
+            1,
+            6
+          ],
+          "Клиент · memory runtime": [
+            10,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            4,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            21,
+            24
+          ],
+          "Сервер · memory runtime": [
+            5,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            4,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            22,
+            25
+          ],
+          "Сервер · word containers": [
+            1,
+            1
+          ]
+        },
+        "unknown": {
+          "Клиент · word containers": [
+            0,
+            6
+          ],
+          "Клиент · memory runtime": [
+            2,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            0,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            0,
+            24
+          ],
+          "Сервер · memory runtime": [
+            0,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            0,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            0,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        }
       }
     },
     {
       "date": "2026-12-19",
       "commit": "51230a13f7ca284ee8ab9b0ba58faa4a8e36d76e",
       "values": {
-        "client": [
-          10,
-          48
+        "done": [
+          15,
+          85
         ],
-        "server": [
-          5,
-          37
-        ],
-        "types": [
+        "partial": [
           0,
-          19
+          85
         ],
-        "server_types": [
-          0,
-          13
+        "studied": [
+          68,
+          85
+        ],
+        "unknown": [
+          2,
+          85
         ]
+      },
+      "groups": {
+        "done": {
+          "Клиент · word containers": [
+            5,
+            6
+          ],
+          "Клиент · memory runtime": [
+            1,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            1,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            3,
+            24
+          ],
+          "Сервер · memory runtime": [
+            1,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            1,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            3,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        },
+        "partial": {
+          "Клиент · word containers": [
+            0,
+            6
+          ],
+          "Клиент · memory runtime": [
+            0,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            0,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            0,
+            24
+          ],
+          "Сервер · memory runtime": [
+            0,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            0,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            0,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        },
+        "studied": {
+          "Клиент · word containers": [
+            1,
+            6
+          ],
+          "Клиент · memory runtime": [
+            10,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            4,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            21,
+            24
+          ],
+          "Сервер · memory runtime": [
+            5,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            4,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            22,
+            25
+          ],
+          "Сервер · word containers": [
+            1,
+            1
+          ]
+        },
+        "unknown": {
+          "Клиент · word containers": [
+            0,
+            6
+          ],
+          "Клиент · memory runtime": [
+            2,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            0,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            0,
+            24
+          ],
+          "Сервер · memory runtime": [
+            0,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            0,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            0,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        }
       }
     },
     {
       "date": "2026-12-20",
       "commit": "8bc110d71c3f79e2127c158dc1f6dc4d451d2b5d",
       "values": {
-        "client": [
-          10,
-          48
+        "done": [
+          15,
+          85
         ],
-        "server": [
-          5,
-          37
-        ],
-        "types": [
+        "partial": [
           0,
-          19
+          85
         ],
-        "server_types": [
-          0,
-          13
+        "studied": [
+          68,
+          85
+        ],
+        "unknown": [
+          2,
+          85
         ]
+      },
+      "groups": {
+        "done": {
+          "Клиент · word containers": [
+            5,
+            6
+          ],
+          "Клиент · memory runtime": [
+            1,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            1,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            3,
+            24
+          ],
+          "Сервер · memory runtime": [
+            1,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            1,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            3,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        },
+        "partial": {
+          "Клиент · word containers": [
+            0,
+            6
+          ],
+          "Клиент · memory runtime": [
+            0,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            0,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            0,
+            24
+          ],
+          "Сервер · memory runtime": [
+            0,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            0,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            0,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        },
+        "studied": {
+          "Клиент · word containers": [
+            1,
+            6
+          ],
+          "Клиент · memory runtime": [
+            10,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            4,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            21,
+            24
+          ],
+          "Сервер · memory runtime": [
+            5,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            4,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            22,
+            25
+          ],
+          "Сервер · word containers": [
+            1,
+            1
+          ]
+        },
+        "unknown": {
+          "Клиент · word containers": [
+            0,
+            6
+          ],
+          "Клиент · memory runtime": [
+            2,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            0,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            0,
+            24
+          ],
+          "Сервер · memory runtime": [
+            0,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            0,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            0,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        }
       }
+    },
+    {
+      "date": "2026-12-22",
+      "commit": "bf7b2771266bcffe89e9e244d19927c73e4b84a3",
+      "values": {
+        "done": [
+          15,
+          85
+        ],
+        "partial": [
+          0,
+          85
+        ],
+        "studied": [
+          68,
+          85
+        ],
+        "unknown": [
+          2,
+          85
+        ]
+      },
+      "groups": {
+        "done": {
+          "Клиент · word containers": [
+            5,
+            6
+          ],
+          "Клиент · memory runtime": [
+            1,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            1,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            3,
+            24
+          ],
+          "Сервер · memory runtime": [
+            1,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            1,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            3,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        },
+        "partial": {
+          "Клиент · word containers": [
+            0,
+            6
+          ],
+          "Клиент · memory runtime": [
+            0,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            0,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            0,
+            24
+          ],
+          "Сервер · memory runtime": [
+            0,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            0,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            0,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        },
+        "studied": {
+          "Клиент · word containers": [
+            1,
+            6
+          ],
+          "Клиент · memory runtime": [
+            10,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            4,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            21,
+            24
+          ],
+          "Сервер · memory runtime": [
+            5,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            4,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            22,
+            25
+          ],
+          "Сервер · word containers": [
+            1,
+            1
+          ]
+        },
+        "unknown": {
+          "Клиент · word containers": [
+            0,
+            6
+          ],
+          "Клиент · memory runtime": [
+            2,
+            13
+          ],
+          "Клиент · vc7 strings": [
+            0,
+            5
+          ],
+          "Клиент · exception lifetime": [
+            0,
+            24
+          ],
+          "Сервер · memory runtime": [
+            0,
+            6
+          ],
+          "Сервер · vc7 strings": [
+            0,
+            5
+          ],
+          "Сервер · exception lifetime": [
+            0,
+            25
+          ],
+          "Сервер · word containers": [
+            0,
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "functions": [
+    {
+      "image": "Клиент",
+      "address": "RVA 0x0066AD10",
+      "group": "Клиент · word containers",
+      "module": "word ranges",
+      "name": "bfv_copy_words",
+      "status": "done",
+      "source": "src/word_ranges.cpp"
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x000EF090",
+      "group": "Клиент · word containers",
+      "module": "word ranges",
+      "name": "bfv_fill_words",
+      "status": "done",
+      "source": "src/word_ranges.cpp"
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00603770",
+      "group": "Клиент · word containers",
+      "module": "word ranges",
+      "name": "bfv_shift_words",
+      "status": "done",
+      "source": "src/word_ranges.cpp"
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x002F7000",
+      "group": "Клиент · word containers",
+      "module": "word ranges",
+      "name": "bfv_fill_word_range",
+      "status": "done",
+      "source": "src/word_ranges.cpp"
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x005BF7C0",
+      "group": "Клиент · word containers",
+      "module": "word ranges",
+      "name": "bfv_find_word_node",
+      "status": "done",
+      "source": "src/word_ranges.cpp"
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00028200",
+      "group": "Клиент · word containers",
+      "module": "library",
+      "name": "word vector insertion (research only)",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00003610",
+      "group": "Клиент · memory runtime",
+      "module": "game",
+      "name": "memory allocation router",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00003680",
+      "group": "Клиент · memory runtime",
+      "module": "game",
+      "name": "memory release router",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00012EA0",
+      "group": "Клиент · memory runtime",
+      "module": "memory router",
+      "name": "pool chain release_if_owned",
+      "status": "done",
+      "source": "src/memory_router.cpp"
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x006894E0",
+      "group": "Клиент · memory runtime",
+      "module": "library",
+      "name": "vector fixed length-error construction and throw",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x000036E0",
+      "group": "Клиент · memory runtime",
+      "module": "thunk",
+      "name": "ECX-to-CRT allocation adapter",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x000036F0",
+      "group": "Клиент · memory runtime",
+      "module": "thunk",
+      "name": "ECX-to-CRT release adapter",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C265B",
+      "group": "Клиент · memory runtime",
+      "module": "crt",
+      "name": "retained CRT allocation entry (unimplemented)",
+      "status": "unknown",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C266D",
+      "group": "Клиент · memory runtime",
+      "module": "crt",
+      "name": "retained CRT release entry (unimplemented)",
+      "status": "unknown",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00013070",
+      "group": "Клиент · memory runtime",
+      "module": "game",
+      "name": "fixed block pool allocation",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00013010",
+      "group": "Клиент · memory runtime",
+      "module": "game",
+      "name": "pool node constructor",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00013690",
+      "group": "Клиент · memory runtime",
+      "module": "game",
+      "name": "pool stride/extent configuration",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00013640",
+      "group": "Клиент · memory runtime",
+      "module": "library",
+      "name": "pool registry vector append",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00013410",
+      "group": "Клиент · memory runtime",
+      "module": "library",
+      "name": "pool registry insertion, no-FWAIT variant",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00001280",
+      "group": "Клиент · vc7 strings",
+      "module": "library",
+      "name": "VC7 narrow string erase",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x000019F0",
+      "group": "Клиент · vc7 strings",
+      "module": "library",
+      "name": "VC7 narrow string copy/slice",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00001AE0",
+      "group": "Клиент · vc7 strings",
+      "module": "library",
+      "name": "VC7 narrow string assign bytes",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00001300",
+      "group": "Клиент · vc7 strings",
+      "module": "library",
+      "name": "VC7 narrow string grow with allocation retry",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00003C10",
+      "group": "Клиент · vc7 strings",
+      "module": "vc7 string",
+      "name": "logic/length-error message accessor",
+      "status": "done",
+      "source": "src/vc7_string.cpp"
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00003E10",
+      "group": "Клиент · exception lifetime",
+      "module": "library",
+      "name": "length-error copy constructor",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00003BD0",
+      "group": "Клиент · exception lifetime",
+      "module": "library",
+      "name": "shared logic/length-error destruction path",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C2027",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "base exception default",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C2038",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "base exception from message-reference",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C2075",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "base exception copy",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C20BF",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "base exception destruction",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00003D10",
+      "group": "Клиент · exception lifetime",
+      "module": "library",
+      "name": "logic-error construction from VC7 string",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x00003DD0",
+      "group": "Клиент · exception lifetime",
+      "module": "library",
+      "name": "logic-error copy constructor",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C20D5",
+      "group": "Клиент · exception lifetime",
+      "module": "exception lifetime",
+      "name": "base exception message accessor",
+      "status": "done",
+      "source": "src/exception_lifetime.cpp"
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C1FAE",
+      "group": "Клиент · exception lifetime",
+      "module": "win32 throw transport",
+      "name": "C++ exception packet transport",
+      "status": "done",
+      "source": "src/platform/win32_throw_transport.cpp"
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C1B6E",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "C++ frame-handler register adapter",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C7FF6",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "C++ frame-handler internal dispatch",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C7848",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "C++ local state unwind",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C78FB",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "C++ local unwind depth cleanup",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C782A",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "C++ local unwind exception filter",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C8D40",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "Cleanup action register/frame adapter",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C77DB",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "Exception handler/catchable type match",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C1D58",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "Exception try-map range selection",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C7DF2",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "Original exception handler search",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C795B",
+      "group": "Клиент · exception lifetime",
+      "module": "catch binding",
+      "name": "Catchable PMD pointer adjustment",
+      "status": "done",
+      "source": "src/catch_binding.cpp"
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C7B51",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "Catch object binding and copy",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C7CCD",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "Original selected catch dispatch",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C1B1C",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "Global unwind and SEH-chain repair",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Клиент",
+      "address": "RVA 0x003C1AE5",
+      "group": "Клиент · exception lifetime",
+      "module": "crt",
+      "name": "Selected catch continuation transfer",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00013530",
+      "group": "Сервер · memory runtime",
+      "module": "memory router",
+      "name": "pool chain release_if_owned",
+      "status": "done",
+      "source": "src/memory_router.cpp"
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00013680",
+      "group": "Сервер · memory runtime",
+      "module": "game",
+      "name": "fixed block pool allocation",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00013640",
+      "group": "Сервер · memory runtime",
+      "module": "game",
+      "name": "pool node constructor",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00013CA0",
+      "group": "Сервер · memory runtime",
+      "module": "game",
+      "name": "pool stride/extent configuration",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00013C50",
+      "group": "Сервер · memory runtime",
+      "module": "library",
+      "name": "pool registry vector append",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00013A20",
+      "group": "Сервер · memory runtime",
+      "module": "library",
+      "name": "pool registry insertion, no-FWAIT variant",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x000014B0",
+      "group": "Сервер · vc7 strings",
+      "module": "library",
+      "name": "VC7 narrow string erase",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00001E20",
+      "group": "Сервер · vc7 strings",
+      "module": "library",
+      "name": "VC7 narrow string copy/slice",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00002020",
+      "group": "Сервер · vc7 strings",
+      "module": "library",
+      "name": "VC7 narrow string assign bytes",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00001530",
+      "group": "Сервер · vc7 strings",
+      "module": "library",
+      "name": "VC7 narrow string grow with allocation retry",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00003AA0",
+      "group": "Сервер · vc7 strings",
+      "module": "vc7 string",
+      "name": "logic/length-error message accessor",
+      "status": "done",
+      "source": "src/vc7_string.cpp"
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00003CC0",
+      "group": "Сервер · exception lifetime",
+      "module": "library",
+      "name": "length-error copy constructor",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00003C40",
+      "group": "Сервер · exception lifetime",
+      "module": "library",
+      "name": "shared logic/length-error destruction path",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0023AA5E",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "base exception default",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0023AA6F",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "base exception from message-reference",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0023AAAC",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "base exception copy",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0023AAF6",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "base exception destruction",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0023AB0C",
+      "group": "Сервер · exception lifetime",
+      "module": "exception lifetime",
+      "name": "base exception message accessor",
+      "status": "done",
+      "source": "src/exception_lifetime.cpp"
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00003B60",
+      "group": "Сервер · exception lifetime",
+      "module": "library",
+      "name": "logic-error construction from VC7 string",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00003C80",
+      "group": "Сервер · exception lifetime",
+      "module": "library",
+      "name": "logic-error copy constructor",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0008E690",
+      "group": "Сервер · exception lifetime",
+      "module": "library",
+      "name": "vector fixed length-error construction and throw",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0023A98E",
+      "group": "Сервер · exception lifetime",
+      "module": "win32 throw transport",
+      "name": "C++ exception packet transport",
+      "status": "done",
+      "source": "src/platform/win32_throw_transport.cpp"
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0023A54E",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "C++ frame-handler register adapter",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00240876",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "C++ frame-handler internal dispatch",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x002400C8",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "C++ local state unwind",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0024017B",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "C++ local unwind depth cleanup",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x002400AA",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "C++ local unwind exception filter",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00241140",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "Cleanup action register/frame adapter",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0024005B",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "Exception handler/catchable type match",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0023A738",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "Exception try-map range selection",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x00240672",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "Original exception handler search",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x002401DB",
+      "group": "Сервер · exception lifetime",
+      "module": "catch binding",
+      "name": "Catchable PMD pointer adjustment",
+      "status": "done",
+      "source": "src/catch_binding.cpp"
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x002403D1",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "Catch object binding and copy",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0024054D",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "Original selected catch dispatch",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0023A4FC",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "Global unwind and SEH-chain repair",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x0023A4C5",
+      "group": "Сервер · exception lifetime",
+      "module": "crt",
+      "name": "Selected catch continuation transfer",
+      "status": "studied",
+      "source": ""
+    },
+    {
+      "image": "Сервер",
+      "address": "RVA 0x000297C0",
+      "group": "Сервер · word containers",
+      "module": "library",
+      "name": "dedicated word vector insertion body",
+      "status": "studied",
+      "source": ""
     }
   ]
 }

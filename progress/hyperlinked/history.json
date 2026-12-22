@@ -5,1158 +5,4205 @@
   "repo": "hyperlinked",
   "metrics": [
     {
-      "id": "hooks",
-      "name": "Адреса с переходом",
-      "rule": "Считаем уникальные адреса из hook::jump и прямых call_function / call_method с литералом в src. Зелёный означает, что jump записан в методе группы, вызванном из patches::init. При совпадении адрес относится к файлу патча. Сканер пропускает комментарии, не вычисляет константы и условия препроцессора. Подключение в исходниках не гарантирует замену всей функции при запуске."
+      "id": "done",
+      "name": "Восстановлено",
+      "rule": "Доля функций с самостоятельной реализацией C++ по реестру. Одна запись на образ и адрес. Подключение патча и упоминание адреса не дают зачёта."
     },
     {
-      "id": "modules",
-      "name": "Группы патчей",
-      "rule": "Методы *_patches::init в src/hyperlinked/patches, вызванные из src/hyperlinked/patches.cpp, среди всех найденных определений таких методов."
+      "id": "partial",
+      "name": "Частично",
+      "rule": "Восстановлена часть логики, остаются известные пробелы или расхождения."
+    },
+    {
+      "id": "studied",
+      "name": "Изучено",
+      "rule": "Есть разбор контракта или поведения без самостоятельной реализации."
+    },
+    {
+      "id": "unknown",
+      "name": "Только адрес",
+      "rule": "Точка входа известна, степень восстановления не установлена."
     }
   ],
   "current": {
-    "hooks": [
-      183,
-      250
+    "done": [
+      59,
+      321
     ],
-    "modules": [
-      18,
-      20
+    "partial": [
+      38,
+      321
+    ],
+    "studied": [
+      16,
+      321
+    ],
+    "unknown": [
+      208,
+      321
     ]
   },
   "groups": {
-    "hooks": {
-      "loader": [
+    "done": {
+      "Память": [
+        12,
+        57
+      ],
+      "Игровые системы и UI": [
+        2,
+        6
+      ],
+      "Ресурсы": [
+        5,
+        29
+      ],
+      "Рендер": [
+        13,
+        82
+      ],
+      "Ядро": [
+        0,
+        9
+      ],
+      "Камера и свет": [
+        20,
+        61
+      ],
+      "Мир": [
+        3,
+        9
+      ],
+      "Стриминг": [
+        4,
+        68
+      ]
+    },
+    "partial": {
+      "Память": [
+        9,
+        57
+      ],
+      "Игровые системы и UI": [
         0,
         6
       ],
-      "props": [
+      "Ресурсы": [
         0,
-        1
+        29
       ],
-      "textures": [
-        1,
-        4
+      "Рендер": [
+        17,
+        82
       ],
-      "world anims": [
-        0,
-        4
-      ],
-      "g race": [
-        0,
-        2
-      ],
-      "gps": [
-        0,
-        1
-      ],
-      "photo": [
-        0,
-        1
-      ],
-      "frame pool": [
-        0,
-        5
-      ],
-      "anim scene": [
-        0,
-        1
-      ],
-      "face pixelation": [
-        0,
-        1
-      ],
-      "fog renderer": [
-        0,
-        2
-      ],
-      "model renderer": [
-        0,
-        1
-      ],
-      "particle renderer": [
-        0,
-        1
-      ],
-      "rain renderer": [
-        0,
-        2
-      ],
-      "renderer": [
-        1,
-        10
-      ],
-      "skid renderer": [
-        0,
-        1
-      ],
-      "streak renderer": [
-        0,
-        1
-      ],
-      "time of day": [
-        0,
-        1
-      ],
-      "vehicle render conn": [
-        0,
-        3
-      ],
-      "view": [
+      "Ядро": [
         3,
-        5
-      ],
-      "visual treatment": [
-        0,
-        5
-      ],
-      "track path": [
-        0,
-        2
-      ],
-      "feng hud": [
-        0,
-        1
-      ],
-      "file": [
-        0,
-        1
-      ],
-      "utils": [
-        0,
-        5
-      ],
-      "collision": [
-        2,
-        4
-      ],
-      "world": [
-        3,
-        5
-      ],
-      "scenery": [
-        11,
-        11
-      ],
-      "world anim": [
-        2,
-        2
-      ],
-      "memory": [
-        47,
-        47
-      ],
-      "camera": [
-        1,
-        1
-      ],
-      "culling": [
-        2,
-        2
-      ],
-      "directx": [
-        2,
-        2
-      ],
-      "effect": [
-        21,
-        21
-      ],
-      "flare renderer": [
-        9,
         9
       ],
-      "light renderer": [
-        7,
-        7
+      "Камера и свет": [
+        9,
+        61
       ],
-      "targets": [
+      "Мир": [
         0,
-        1
+        9
       ],
-      "world renderer": [
-        5,
-        5
-      ],
-      "sections": [
-        13,
-        13
-      ],
-      "streamer": [
-        53,
-        53
+      "Стриминг": [
+        0,
+        68
       ]
     },
-    "modules": {
-      "assets": [
+    "studied": {
+      "Память": [
+        0,
+        57
+      ],
+      "Игровые системы и UI": [
+        1,
+        6
+      ],
+      "Ресурсы": [
+        0,
+        29
+      ],
+      "Рендер": [
         3,
-        4
+        82
       ],
-      "patches": [
-        1,
-        1
+      "Ядро": [
+        0,
+        9
       ],
-      "memory": [
-        1,
-        1
+      "Камера и свет": [
+        12,
+        61
       ],
-      "renderer": [
-        9,
-        10
+      "Мир": [
+        0,
+        9
       ],
-      "streamer": [
-        2,
-        2
+      "Стриминг": [
+        0,
+        68
+      ]
+    },
+    "unknown": {
+      "Память": [
+        36,
+        57
       ],
-      "world": [
-        2,
-        2
+      "Игровые системы и UI": [
+        3,
+        6
+      ],
+      "Ресурсы": [
+        24,
+        29
+      ],
+      "Рендер": [
+        49,
+        82
+      ],
+      "Ядро": [
+        6,
+        9
+      ],
+      "Камера и свет": [
+        20,
+        61
+      ],
+      "Мир": [
+        6,
+        9
+      ],
+      "Стриминг": [
+        64,
+        68
       ]
     }
   },
   "pending": {
-    "frame pool": [
-      "0x00402850",
-      "0x00557F80",
-      "0x00557F90",
-      "0x00557FF0",
-      "0x00558040"
+    "Память": [
+      "0x00402850 · frame_pool::malloc_matrix · Только адрес",
+      "0x0046F470 · SlotPool::FlushSlotPool · Частично",
+      "0x00470D80 · bGetFreeMemoryPoolNum · Только адрес",
+      "0x00470DB0 · bReserveMemoryPool · Только адрес",
+      "0x00470DC0 · bSetMemoryPoolOverrideInfo · Только адрес",
+      "0x00470DE0 · bSetMemoryPoolDebugFill · Только адрес",
+      "0x00470E00 · bIsInMemoryPool · Только адрес",
+      "0x00470E60 · bSetMemoryPoolTopDirection · Только адрес",
+      "0x00470E80 · bSetMemoryPoolDefaultAlignment · Только адрес",
+      "0x00470EA0 · bSetMemoryPoolOverflowNumber · Только адрес",
+      "0x00470EF0 · bGetMallocSize · Только адрес",
+      "0x00470F90 · bGetMemoryPoolDebugName · Только адрес",
+      "0x00470FC0 · bMemoryGetAllocationNumber · Только адрес",
+      "0x004750C0 · bCountFreeMemory · Только адрес",
+      "0x004750F0 · bLargestMalloc · Только адрес",
+      "0x00475160 · bGetMemoryPoolNum · Только адрес",
+      "0x00475AC0 · bMemoryGetAllocations · Только адрес",
+      "0x00475EA0 · bMemoryPrintAllocationsByAddress · Только адрес",
+      "0x00476970 · bInitMemoryPool · Только адрес",
+      "0x004769C0 · bCloseMemoryPool · Только адрес",
+      "0x004769E0 · bMemoryInit · Только адрес",
+      "0x00476A30 · bMemoryClose · Только адрес",
+      "0x00476A60 · bVerifyPoolIntegrity · Только адрес",
+      "0x00476B20 · bWareMalloc · Только адрес",
+      "0x00476D70 · bFree · Только адрес",
+      "0x004770C0 · slot_pool::trim · Частично",
+      "0x00477860 · SlotPoolManager::CreateSlotPool · Только адрес",
+      "0x004778B0 · SlotPoolManager::RemoveSlotPool · Только адрес",
+      "0x00477900 · bSetMemoryPoolDebugTracing · Только адрес",
+      "0x00477AA0 · bMemoryCreatePersistentPool · Только адрес",
+      "0x00477B80 · bNewSlotPool · Только адрес",
+      "0x00477BD0 · bDeleteSlotPool · Только адрес",
+      "0x00477BE0 · bOMallocSlot · Только адрес",
+      "0x00557F80 · frame_pool::current_buffer_size · Только адрес",
+      "0x00557F90 · frame_pool::allocate_buffers · Только адрес",
+      "0x00557FF0 · frame_pool::free_buffers · Только адрес",
+      "0x00558040 · frame_pool::reset_buffers · Только адрес",
+      "0x00605240 · fast_mem::core_alloc · Частично",
+      "0x006052F0 · fast_mem::split_or_expand · Частично",
+      "0x00609D20 · fast_mem::core_setup · Частично",
+      "0x00609F50 · fast_mem::assign_to_free · Частично",
+      "0x0060A020 · fast_mem::create_block · Частично",
+      "0x0060BA70 · fast_mem::malloc · Частично",
+      "0x00698FB0 · fast_mem::emergency_initialization · Частично",
+      "0x007A42E0 · TrackStreamer::InitMemoryPool · Только адрес"
     ],
-    "gps": [
-      "0x0042ADF0"
+    "Игровые системы и UI": [
+      "0x0042ADF0 · gps::render · Только адрес",
+      "0x005E3D60 · feng_hud::should_rvm_be_visible · Только адрес",
+      "0x006136A0 · Получение типа гонки · Изучено",
+      "0x00743380 · photo::mode::take_photo · Только адрес"
     ],
-    "world anims": [
-      "0x00451040",
-      "0x00459BF0",
-      "0x0045C740",
-      "0x0045DC80"
+    "Ресурсы": [
+      "0x00451040 · world_anim::instance::add_anim_node · Только адрес",
+      "0x00459BF0 · world_anim::instance::init · Только адрес",
+      "0x0045C740 · world_anim::tree_pool::alloc_tree · Только адрес",
+      "0x0045DC80 · world_anim::tree_pool::dealloc_tree · Только адрес",
+      "0x0055A100 · texture::get_texture_page_range · Только адрес",
+      "0x0055CFD0 · texture::get_texture_info · Только адрес",
+      "0x0055DF50 · texture::set_e_texture_key · Только адрес",
+      "0x00699320 · CallChunkLoader · Только адрес",
+      "0x006997A0 · loader::set_delayed_resource_callback · Только адрес",
+      "0x006A83A0 · loader::unload_chunks · Только адрес",
+      "0x006AD870 · EndianSwapChunksIfNeeded · Только адрес",
+      "0x006ADBC0 · LoadTempPermChunks · Только адрес",
+      "0x006B68D0 · loader::service_resource_loading · Только адрес",
+      "0x0073B9E0 · RenderState::Init · Только адрес",
+      "0x0079F540 · LoaderSceneryGroup · Только адрес",
+      "0x0079F5A0 · UnloaderSceneryGroup · Только адрес",
+      "0x0079F610 · FindSceneryGroup · Только адрес",
+      "0x007A2D50 · SceneryGroup::EnableRendering · Только адрес",
+      "0x007A2DD0 · SceneryGroup::DisableRendering · Только адрес",
+      "0x007A2E30 · EnableSceneryGroup · Только адрес",
+      "0x007A2E90 · DisableSceneryGroup · Только адрес",
+      "0x007A6050 · UnloaderScenery · Только адрес",
+      "0x007A73F0 · LoaderScenery · Только адрес",
+      "0x0080D090 · props::sync_overrides · Только адрес"
     ],
-    "anim scene": [
-      "0x00456070"
+    "Рендер": [
+      "0x00456070 · anim_scene::render · Только адрес",
+      "0x0055C0F0 · next_position_marker · Частично",
+      "0x0070FCF0 · eInitFEEnvMapPlat · Только адрес",
+      "0x00710100 · CreateD3DPresentParameters · Только адрес",
+      "0x007103C0 · SetupWorldCulling · Только адрес",
+      "0x00710750 · renderer::make_screenshot · Только адрес",
+      "0x00713EE0 · eEffect::ResetFilterParams · Только адрес",
+      "0x00714CC0 · eEffect::SetBlendMatrices · Только адрес",
+      "0x0071BED0 · ResetAllRenderingStates · Только адрес",
+      "0x0071DEB0 · eEffect::SetTextureAnimation · Только адрес",
+      "0x0071DFA0 · eEffect::SetLightContext · Только адрес",
+      "0x0071E030 · eEffect::HandleMaterialData · Только адрес",
+      "0x0071E540 · eEffect::SetPCABlendData · Только адрес",
+      "0x0071E9B0 · eEffect::DrawFullScreenQuad · Только адрес",
+      "0x0071ECB0 · eEffect::CommitAndDrawIndexed · Только адрес",
+      "0x00722CB0 · rain_renderer::render · Только адрес",
+      "0x00722FC0 · face_pixelation::render · Только адрес",
+      "0x007234A0 · eEffect::SetTextureMaps · Только адрес",
+      "0x00726430 · visual_treatment::motion_blur · Только адрес",
+      "0x007268E0 · visual_treatment::uves_over_cliff · Только адрес",
+      "0x00726A00 · visual_treatment::uves_over_cliff_darken · Только адрес",
+      "0x00726AF0 · visual_treatment::final_render · Только адрес",
+      "0x00728A70 · insert_tail · Частично",
+      "0x007290E0 · Подъём в куче · Частично",
+      "0x00729A90 · Нативный этап настраиваемого сброса рендера · Только адрес",
+      "0x0072ABD0 · Перенос дочернего узла · Частично",
+      "0x0072AD80 · Извлечение вершины · Частично",
+      "0x0072B370 · Нативный сброс рендера · Только адрес",
+      "0x0072B5F0 · eEffect::ConnectParameters · Только адрес",
+      "0x0072B660 · eEffect::LoadEffectFromBuffer · Только адрес",
+      "0x0072BD30 · Построение кучи · Частично",
+      "0x0072BE50 · Разбор кучи · Частично",
+      "0x0072C220 · eEffect::~eEffect · Только адрес",
+      "0x0072C660 · Разбиение техник · Частично",
+      "0x0072DE90 · partition_techniques · Частично",
+      "0x0072E020 · FUN_0072E020 · Только адрес",
+      "0x0072EEA0 · FUN_0072EEA0 · Только адрес",
+      "0x0072EF40 · sort_techniques · Частично",
+      "0x0072F030 · eEffect::Initialize · Только адрес",
+      "0x00730250 · eEffect::RecomputeTechniquesByDetail · Частично",
+      "0x00730CB0 · renderer::render_fe · Только адрес",
+      "0x007316A0 · renderer::handle_cursor · Только адрес",
+      "0x0073A4E0 · reset_submission_counts · Изучено",
+      "0x0073E6A0 · ShaderLib::Close · Только адрес",
+      "0x0073E740 · ShaderLib::Reinit · Только адрес",
+      "0x0073E7E0 · ShaderLib::RecomputeTechniquesByDetail · Только адрес",
+      "0x00749790 · eEffect::Start · Только адрес",
+      "0x007498F0 · eRenderView::Update · Только адрес",
+      "0x0074E350 · renderer::pre_display · Только адрес",
+      "0x00756AA0 · ShaderLib::Init · Только адрес",
+      "0x0075AA10 · particle_renderer::render · Только адрес",
+      "0x0079A960 · commit_flares · Частично",
+      "0x0079AFA0 · GrandSceneryCullInfo::StuffScenery · Частично",
+      "0x0079D6A0 · skid_renderer::render · Только адрес",
+      "0x0079FA60 · draw_a_scenery · Частично",
+      "0x0079FDB0 · tree_cull · Частично",
+      "0x007A1330 · renderer::update_animations · Только адрес",
+      "0x007A4900 · what_sections_should_we_draw · Частично",
+      "0x007A4BA0 · do_culling · Частично",
+      "0x007C8130 · Интерполяция параметров тумана по расстоянию · Только адрес",
+      "0x007D1C40 · model_renderer::render · Только адрес",
+      "0x007D2470 · visual_treatment::update · Только адрес",
+      "0x007D5C60 · renderer::setup_car_env_map · Только адрес",
+      "0x007D8240 · rain::update_and_render · Только адрес",
+      "0x0083F110 · Запрос индекса альтернативного источника тумана · Только адрес",
+      "0x00869EC0 · FUN_00869EC0 · Только адрес",
+      "0x0087EC30 · FUN_0087EC30 · Только адрес",
+      "0x009C0050 · thunk_00750F50 · Изучено",
+      "0x009C00B0 · thunk_00754170 · Изучено"
     ],
-    "utils": [
-      "0x0046CE30",
-      "0x0046CEC0",
-      "0x0046CEF0",
-      "0x0046D0E0",
-      "0x00473170"
+    "Ядро": [
+      "0x0046CE30 · utils::init_ticker · Только адрес",
+      "0x0046CEC0 · utils::get_ticker · Только адрес",
+      "0x0046CEF0 · utils::get_ticker_difference · Только адрес",
+      "0x0046D0E0 · utils::thread_yield · Только адрес",
+      "0x0046F760 · Нормализация вектора для look-at · Частично",
+      "0x0046FA90 · Векторное произведение для look-at · Частично",
+      "0x00473170 · utils::get_ticker_difference · Только адрес",
+      "0x006B48B0 · file::add_queued_file · Только адрес",
+      "0x0071B430 · Построение матрицы look-at · Частично"
     ],
-    "g race": [
-      "0x0047AA00",
-      "0x0061AAF0"
+    "Камера и свет": [
+      "0x00678410 · Резервные данные атрибута освещения · Только адрес",
+      "0x00710B10 · visual_treatment_enabled · Изучено",
+      "0x00715F50 · Проверка направленной shadow sphere относительно frustum · Только адрес",
+      "0x00716060 · Проверка shadow bbox относительно frustum · Только адрес",
+      "0x00729320 · eViewPlatInterface::Render · Только адрес",
+      "0x007381A0 · Внутренний запрос источников света · Изучено",
+      "0x0073A120 · flare_renderer::get_next_flare · Частично",
+      "0x0073A170 · eInitLightFlarePool · Частично",
+      "0x0073A1F0 · flare_renderer::reset · Частично",
+      "0x0073FA00 · Преобразование младших тетрад цвета в float · Изучено",
+      "0x007461E0 · Добавление пакета в динамический список · Изучено",
+      "0x00746210 · Отвязка узла динамического списка · Изучено",
+      "0x0074A380 · Настройка камеры фары · Частично",
+      "0x0074A4E0 · Выбор кандидатов для камер фар · Частично",
+      "0x0074D330 · eRenderLightFlare · Частично",
+      "0x0074E540 · streak_renderer::render · Только адрес",
+      "0x007507D0 · flare_renderer::submit_pool_flares · Частично",
+      "0x007AA370 · fixed_time_flag · Изучено",
+      "0x007AE6F0 · Чтение значения выбора камеры фары · Изучено",
+      "0x007AE710 · Чтение флагов выбора камеры фары · Изучено",
+      "0x007AE740 · Чтение байтов цвета объекта · Изучено",
+      "0x007BEE10 · prepare_car_lights · Частично",
+      "0x007BF7C0 · FUN_007BF7C0 · Только адрес",
+      "0x007BF810 · update_car_lights · Частично",
+      "0x007C93F0 · FUN_007C93F0 · Только адрес",
+      "0x007CB6F0 · FUN_007CB6F0 · Только адрес",
+      "0x007CB9F0 · FUN_007CB9F0 · Только адрес",
+      "0x007CBC40 · FUN_007CBC40 · Только адрес",
+      "0x007CC670 · FUN_007CC670 · Только адрес",
+      "0x007CCA20 · vehicle_render_conn::render_world · Только адрес",
+      "0x007CCAD0 · vehicle_render_conn::render_flares · Изучено",
+      "0x007D5280 · Очистка объекта с пакетом Car Lights · Изучено",
+      "0x007D9A50 · FUN_007D9A50 · Только адрес",
+      "0x007D9A70 · FUN_007D9A70 · Только адрес",
+      "0x007DE460 · FUN_007DE460 · Только адрес",
+      "0x007E0F00 · vehicle_render_conn::render_fe · Только адрес",
+      "0x007E2FD0 · FUN_007E2FD0 · Только адрес",
+      "0x007E55E0 · Инициализация объекта с пакетом Car Lights · Изучено",
+      "0x007E6410 · FUN_007E6410 · Только адрес",
+      "0x007E6F20 · FUN_007E6F20 · Только адрес",
+      "0x007E7270 · FUN_007E7270 · Только адрес"
     ],
-    "textures": [
-      "0x0055A100",
-      "0x0055CFD0",
-      "0x0055DF50"
+    "Мир": [
+      "0x006A1590 · Освобождение памяти (free) · Только адрес",
+      "0x007AF8F0 · world::notify_sky_loader · Только адрес",
+      "0x007BBE70 · world::init · Только адрес",
+      "0x0080E460 · WCollisionAssets::WCollisionAssets · Только адрес",
+      "0x0080E5D0 · WCollisionAssets::~WCollisionAssets · Только адрес",
+      "0x00816DF0 · collision::manager::get_world_height_at_point_rigorous · Только адрес"
     ],
-    "feng hud": [
-      "0x005E3D60"
-    ],
-    "time of day": [
-      "0x00678410"
-    ],
-    "loader": [
-      "0x00699320",
-      "0x006997A0",
-      "0x006A83A0",
-      "0x006AD870",
-      "0x006ADBC0",
-      "0x006B68D0"
-    ],
-    "collision": [
-      "0x006A1590",
-      "0x00816DF0"
-    ],
-    "file": [
-      "0x006B48B0"
-    ],
-    "renderer": [
-      "0x0070FCF0",
-      "0x00710750",
-      "0x00729A90",
-      "0x0072B370",
-      "0x00730CB0",
-      "0x007316A0",
-      "0x0074E350",
-      "0x007A1330",
-      "0x007D5C60"
-    ],
-    "view": [
-      "0x00715F50",
-      "0x00716060"
-    ],
-    "rain renderer": [
-      "0x00722CB0",
-      "0x007D8240"
-    ],
-    "face pixelation": [
-      "0x00722FC0"
-    ],
-    "visual treatment": [
-      "0x00726430",
-      "0x007268E0",
-      "0x00726A00",
-      "0x00726AF0",
-      "0x007D2470"
-    ],
-    "photo": [
-      "0x00743380"
-    ],
-    "targets": [
-      "0x007498F0"
-    ],
-    "streak renderer": [
-      "0x0074E540"
-    ],
-    "particle renderer": [
-      "0x0075AA10"
-    ],
-    "skid renderer": [
-      "0x0079D6A0"
-    ],
-    "track path": [
-      "0x0079DC60",
-      "0x007A2390"
-    ],
-    "world": [
-      "0x007AF8F0",
-      "0x007BBE70"
-    ],
-    "fog renderer": [
-      "0x007C8130",
-      "0x0083F110"
-    ],
-    "vehicle render conn": [
-      "0x007CCA20",
-      "0x007CCAD0",
-      "0x007E0F00"
-    ],
-    "model renderer": [
-      "0x007D1C40"
-    ],
-    "props": [
-      "0x0080D090"
+    "Стриминг": [
+      "0x00799ED0 · TrackStreamer::FindSection · Только адрес",
+      "0x00799F60 · TrackStreamer::GetCombinedSectionNumber · Только адрес",
+      "0x0079A0B0 · TrackStreamer::SetStreamingPosition · Только адрес",
+      "0x0079A170 · TrackStreamer::PredictStreamingPosition · Только адрес",
+      "0x0079A200 · TrackStreamer::ClearStreamingPositions · Только адрес",
+      "0x0079A220 · TrackStreamer::RemoveCurrentStreamingSections · Только адрес",
+      "0x0079A290 · TrackStreamer::FreeSectionMemory · Только адрес",
+      "0x0079A2E0 · TrackStreamer::AllocateUserMemory · Только адрес",
+      "0x0079A330 · TrackStreamer::FreeUserMemory · Только адрес",
+      "0x0079A340 · TrackStreamer::IsUserMemory · Только адрес",
+      "0x0079A3C0 · TrackStreamer::DisableZoneSwitching · Только адрес",
+      "0x0079A3E0 · TrackStreamer::EnableZoneSwitching · Только адрес",
+      "0x0079A3F0 · TrackStreamer::CalculateLoadingBacklog · Только адрес",
+      "0x0079A490 · TrackStreamer::AddSectionActivateCallback · Только адрес",
+      "0x0079A4B0 · TrackStreamer::RemoveSectionActivateCallback · Только адрес",
+      "0x0079A520 · TrackStreamer::NotifySectionActivation · Только адрес",
+      "0x0079BFB0 · VisibleSectionManager::EnableGroup · Только адрес",
+      "0x0079BFE0 · VisibleSectionManager::DisableGroup · Только адрес",
+      "0x0079DC60 · track_path::manager::find_zone · Только адрес",
+      "0x0079E440 · TrackStreamer::Loader · Только адрес",
+      "0x0079E530 · TrackStreamer::ClearCurrentZones · Только адрес",
+      "0x0079E700 · TrackStreamer::UnloadSection · Только адрес",
+      "0x0079E780 · TrackStreamer::SectionLoadedCallback · Только адрес",
+      "0x0079E890 · TrackStreamer::UnJettisonSections · Только адрес",
+      "0x0079E8F0 · TrackStreamer::AddCurrentStreamingSections · Только адрес",
+      "0x0079EA00 · TrackStreamer::AllocateSectionMemory · Только адрес",
+      "0x0079ECE0 · TrackStreamer::GetLoadingPriority · Только адрес",
+      "0x0079EEE0 · TrackStreamer::AssignLoadingPriority · Только адрес",
+      "0x0079EF90 · TrackStreamer::FinishedLoading · Только адрес",
+      "0x0079F030 · TrackStreamer::UnloadEverything · Только адрес",
+      "0x007A0270 · VisibleSectionManager::AllocateUserInfo · Только адрес",
+      "0x007A02C0 · VisibleSectionManager::UnallocateUserInfo · Только адрес",
+      "0x007A0310 · VisibleSectionManager::Unloader · Только адрес",
+      "0x007A03E0 · VisibleSectionManager::FindClosestBoundary · Только адрес",
+      "0x007A0590 · VisibleSectionManager::FindDrivableSection · Только адрес",
+      "0x007A2390 · track_path::manager::enable_barriers · Только адрес",
+      "0x007A2680 · TrackStreamer::Unloader · Только адрес",
+      "0x007A27F0 · TrackStreamer::InitRegion · Только адрес",
+      "0x007A2930 · TrackStreamer::CloseRegion · Только адрес",
+      "0x007A29D0 · TrackStreamer::DiscBundleLoadedCallback · Только адрес",
+      "0x007A2A20 · TrackStreamer::UnactivateSection · Только адрес",
+      "0x007A2A90 · TrackStreamer::JettisonSection · Только адрес",
+      "0x007A2B30 · TrackStreamer::JettisonLeastImportantSection · Только адрес",
+      "0x007A2FC0 · VisibleSectionManager::GetSectionsToLoad · Только адрес",
+      "0x007A3290 · VisibleSectionManager::GetDrivableSection · Только адрес",
+      "0x007A43F0 · TrackStreamer::LoadSection · Только адрес",
+      "0x007A44B0 · TrackStreamer::GetPredictedZone · Только адрес",
+      "0x007A4680 · TrackStreamer::DetermineStreamingSections · Только адрес",
+      "0x007A4850 · TrackStreamer::DetermineCurrentZones · Только адрес",
+      "0x007A5530 · TrackStreamer::LoadDiscBundle · Только адрес",
+      "0x007A5590 · TrackStreamer::StartLoadingSections · Только адрес",
+      "0x007A7060 · TrackStreamer::HandleMemoryAllocation · Только адрес",
+      "0x007A7230 · TrackStreamer::HandleLoading · Только адрес",
+      "0x007A7E10 · TrackStreamer::ServiceNonGameState · Только адрес",
+      "0x007A7E30 · TrackStreamer::WaitForCurrentLoadingToComplete · Только адрес",
+      "0x007A7E80 · TrackStreamer::IsLoadingInProgress · Только адрес",
+      "0x007A7F10 · TrackStreamer::SwitchZones · Только адрес",
+      "0x007A81B0 · TrackStreamer::MakeSpaceInPool · Только адрес",
+      "0x007A82E0 · TrackStreamer::CheckLoadingBar · Только адрес",
+      "0x007A8570 · TrackStreamer::MakeSpaceInPool · Только адрес",
+      "0x007A85E0 · TrackStreamer::ServiceGameState · Только адрес",
+      "0x007A8690 · TrackStreamer::RefreshLoading · Только адрес",
+      "0x007A8730 · TrackStreamer::BlockUntilLoadingComplete · Только адрес",
+      "0x007A8880 · VisibleSectionManager::Loader · Только адрес"
     ]
   },
   "days": [
     {
       "date": "2023-07-03",
       "commit": "cf6476dd751adf90fb1a6b85cb7cc76da23aa790",
-      "values": {}
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-07-04",
       "commit": "a81104e7c7cb428ed23387551f29c9fa3930ca7d",
-      "values": {}
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-07-07",
       "commit": "41d90a0e58f92febdbafb31c1ab22810191b85cb",
-      "values": {}
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-07-08",
       "commit": "991aa3c1d7ee6a18cc0a7291c8199e0e844de84c",
-      "values": {}
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-07-09",
       "commit": "704910ab0883a518009a4f0bc032864d1ff085e4",
-      "values": {}
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-07-12",
       "commit": "3c355797ac6a9c7aa34bf81893b7b4761081264d",
-      "values": {
-        "hooks": [
-          0,
-          10
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-07-13",
       "commit": "6732a2bf324806f581c2df3411b0b8f40037c14b",
-      "values": {
-        "hooks": [
-          0,
-          12
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-02",
       "commit": "4d31c2a9ccb6a131d23f44201a8c97b662016db2",
-      "values": {
-        "hooks": [
-          0,
-          12
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-05",
       "commit": "71fa28b999f5f0ef61022652d029d7420ae00553",
-      "values": {
-        "hooks": [
-          0,
-          12
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-06",
       "commit": "7fd203c16ad35649c373602e5f894d78e3e3dfaf",
-      "values": {
-        "hooks": [
-          0,
-          12
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-11",
       "commit": "09ef1be614e2f4af285197b9245ea95b33ecd862",
-      "values": {
-        "hooks": [
-          28,
-          40
-        ],
-        "modules": [
-          3,
-          4
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-12",
       "commit": "364e3b072dc14a80319ca984153d9ef3315c7e5a",
-      "values": {
-        "hooks": [
-          33,
-          45
-        ],
-        "modules": [
-          3,
-          4
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-13",
       "commit": "c14bd6739b6fe4818d63ac6a26a42230e85124c0",
-      "values": {
-        "hooks": [
-          36,
-          48
-        ],
-        "modules": [
-          3,
-          4
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-14",
       "commit": "027d726cf2d45621c78ad8946e695a331cd5d4d0",
-      "values": {
-        "hooks": [
-          38,
-          50
-        ],
-        "modules": [
-          3,
-          4
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-15",
       "commit": "a7f0d3b2504a63ee6bb4384e8d8949750e2ec398",
-      "values": {
-        "hooks": [
-          46,
-          58
-        ],
-        "modules": [
-          3,
-          4
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-16",
       "commit": "0ecff1ad160b4a8cdd1a7e6c447405b621acb8e4",
-      "values": {
-        "hooks": [
-          61,
-          82
-        ],
-        "modules": [
-          5,
-          5
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-17",
       "commit": "1496dd5660251a3e1ccc5586947d02ec796fd1df",
-      "values": {
-        "hooks": [
-          61,
-          88
-        ],
-        "modules": [
-          5,
-          5
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-18",
       "commit": "555e9944272da7d8f9a00ac0950868c1b45681e0",
-      "values": {
-        "hooks": [
-          85,
-          112
-        ],
-        "modules": [
-          6,
-          6
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-19",
       "commit": "d5309b175cb468d69db7436a794b04fb3f8d681f",
-      "values": {
-        "hooks": [
-          85,
-          114
-        ],
-        "modules": [
-          6,
-          6
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-22",
       "commit": "4214c39ae4cbfa44b45935b9f5a5daadf6af40f6",
-      "values": {
-        "hooks": [
-          109,
-          138
-        ],
-        "modules": [
-          6,
-          6
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-23",
       "commit": "a2539acd3d77f851b6613d7e9e065f476d21bf56",
-      "values": {
-        "hooks": [
-          113,
-          140
-        ],
-        "modules": [
-          6,
-          6
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-24",
       "commit": "66b3039a54b3aa7701c59a42cb48c6653c8f8094",
-      "values": {
-        "hooks": [
-          121,
-          148
-        ],
-        "modules": [
-          6,
-          6
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-25",
       "commit": "66e820802db199075f79544104179ce2f03aa2a7",
-      "values": {
-        "hooks": [
-          121,
-          148
-        ],
-        "modules": [
-          6,
-          6
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-27",
       "commit": "ebdee4b4830312eb73b020876fdc6870ee5dc393",
-      "values": {
-        "hooks": [
-          121,
-          148
-        ],
-        "modules": [
-          6,
-          6
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-29",
       "commit": "cc3595b66c5f04ab5aaa4d20880191eda39b5c4c",
-      "values": {
-        "hooks": [
-          132,
-          159
-        ],
-        "modules": [
-          8,
-          8
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-08-31",
       "commit": "e46d142359611902bc246a28ba0fb755dac82aa4",
-      "values": {
-        "hooks": [
-          136,
-          167
-        ],
-        "modules": [
-          9,
-          9
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-09-01",
       "commit": "91cb4afc76310d4ea668533fbf4caaca7f8e4fa9",
-      "values": {
-        "hooks": [
-          138,
-          173
-        ],
-        "modules": [
-          10,
-          10
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-09-05",
       "commit": "701c95619ad4164d094a97eaa5857207ffc87d25",
-      "values": {
-        "hooks": [
-          138,
-          173
-        ],
-        "modules": [
-          10,
-          10
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-09-12",
       "commit": "d80b6c66cae12be344f1f2b247e073e884bd2bfc",
-      "values": {
-        "hooks": [
-          145,
-          180
-        ],
-        "modules": [
-          11,
-          11
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-09-14",
       "commit": "8b8c46929d28d97bfa0a5e23341d061e2c3703bb",
-      "values": {
-        "hooks": [
-          146,
-          181
-        ],
-        "modules": [
-          11,
-          11
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-09-22",
       "commit": "bf1a34c2584cc77e8dd423e4d9c058603e00ad58",
-      "values": {
-        "hooks": [
-          156,
-          193
-        ],
-        "modules": [
-          16,
-          17
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-09-24",
       "commit": "0e9aac0ae20a713c66bb67cf512e3099d302dc37",
-      "values": {
-        "hooks": [
-          157,
-          194
-        ],
-        "modules": [
-          16,
-          17
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-09-25",
       "commit": "3c09841941bc1ad9a224c701257ee14ed27d9d95",
-      "values": {
-        "hooks": [
-          162,
-          199
-        ],
-        "modules": [
-          16,
-          17
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-10-26",
       "commit": "5dde210b6b4b7e7c49c85e3948bb6302fbdd5c64",
-      "values": {
-        "hooks": [
-          164,
-          200
-        ],
-        "modules": [
-          16,
-          17
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-05",
       "commit": "6af47473abfc5dc092b1c685d94410b8c3b388c9",
-      "values": {
-        "hooks": [
-          164,
-          200
-        ],
-        "modules": [
-          16,
-          17
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-07",
       "commit": "0261c2e646e33abf132b072ba018e2478693d1d6",
-      "values": {
-        "hooks": [
-          164,
-          200
-        ],
-        "modules": [
-          16,
-          17
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-10",
       "commit": "3be21a945d3c8ac6d865c91075a5f6ec6eaae4c2",
-      "values": {
-        "hooks": [
-          165,
-          201
-        ],
-        "modules": [
-          17,
-          18
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-11",
       "commit": "f5cca4523f73d8100fbfcb3d8eeb1a4fb2b0caef",
-      "values": {
-        "hooks": [
-          168,
-          205
-        ],
-        "modules": [
-          18,
-          19
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-12",
       "commit": "efa80b254f965b374ec3f8a57d78a21127298229",
-      "values": {
-        "hooks": [
-          168,
-          204
-        ],
-        "modules": [
-          18,
-          19
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-15",
       "commit": "9e91d4117308fd853716c5f65bd08a2b4479e037",
-      "values": {
-        "hooks": [
-          172,
-          208
-        ],
-        "modules": [
-          18,
-          19
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-16",
       "commit": "1fff7d959b6a18ea013b187a1a728e40cd4fd0c3",
-      "values": {
-        "hooks": [
-          175,
-          211
-        ],
-        "modules": [
-          18,
-          19
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-17",
       "commit": "771ce629611aa745fc97995891cc4f30dbe162ea",
-      "values": {
-        "hooks": [
-          179,
-          215
-        ],
-        "modules": [
-          18,
-          19
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-18",
       "commit": "46e5a03e45fe1349908790db35cd715a9a6497de",
-      "values": {
-        "hooks": [
-          182,
-          217
-        ],
-        "modules": [
-          18,
-          19
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-22",
       "commit": "7979a899d0937177d9dfa6608edc30e4f9398923",
-      "values": {
-        "hooks": [
-          179,
-          217
-        ],
-        "modules": [
-          18,
-          19
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-11-30",
       "commit": "7738e04b47f1555504c3faa224d1467369a420f0",
-      "values": {
-        "hooks": [
-          178,
-          234
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-12-01",
       "commit": "6daf7d30e598d05920335bc6da90d7d3af1ec823",
-      "values": {
-        "hooks": [
-          178,
-          234
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-12-02",
       "commit": "81c9a6577df92cddb547eed5af6df554de71b0e7",
-      "values": {
-        "hooks": [
-          179,
-          246
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-12-03",
       "commit": "ce5e2284f44ff873a80d5f151c3eecc567b4182b",
-      "values": {
-        "hooks": [
-          179,
-          245
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-12-04",
       "commit": "83303098f9ef771f8b4747683810f1777b770c46",
-      "values": {
-        "hooks": [
-          180,
-          246
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-12-05",
       "commit": "e10efb27b8123b0bfbda1a4781cdc756eb7eb157",
-      "values": {
-        "hooks": [
-          181,
-          247
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-12-06",
       "commit": "2865922d40e3e8329c447376dd17f7fee7d8a965",
-      "values": {
-        "hooks": [
-          182,
-          248
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-12-21",
       "commit": "96278930937eb363851c7f95c66fa88805df000f",
-      "values": {
-        "hooks": [
-          183,
-          257
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2023-12-23",
       "commit": "1f20da8ad099979ce44e6cf81861a23ca94598ea",
-      "values": {
-        "hooks": [
-          183,
-          267
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2025-07-08",
       "commit": "45db227234e5be86cda5acf5b9ff1fbab3f72074",
-      "values": {
-        "hooks": [
-          183,
-          267
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2025-07-10",
       "commit": "94de023ee96bdadabf579a0bb1e6e7a57c4c6ee5",
-      "values": {
-        "hooks": [
-          183,
-          265
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2025-07-11",
       "commit": "f1f3fbfdfe6340a1636da02a396c4185046a54c5",
-      "values": {
-        "hooks": [
-          183,
-          262
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2026-12-05",
       "commit": "b45a8dfe2d391fdda6e20c509c5ebbc1f77eb9e2",
-      "values": {
-        "hooks": [
-          183,
-          251
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2026-12-06",
       "commit": "65bdea1f9f19aa21a42a93d4cbd4056b49d3fcdf",
-      "values": {
-        "hooks": [
-          183,
-          250
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2026-12-07",
       "commit": "ad5afc3a95451484878279a04af91a37ed81909f",
-      "values": {
-        "hooks": [
-          183,
-          252
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2026-12-10",
       "commit": "e218e057b82235f037fccd75b923c1bd3e76f4fb",
-      "values": {
-        "hooks": [
-          183,
-          252
-        ],
-        "modules": [
-          18,
-          20
-        ]
-      }
+      "values": {},
+      "groups": {}
     },
     {
       "date": "2026-12-12",
       "commit": "afc09edb798779176d22f109a3dd4d1b2ad53c21",
       "values": {
-        "hooks": [
-          183,
-          250
+        "done": [
+          25,
+          267
         ],
-        "modules": [
-          18,
-          20
+        "partial": [
+          1,
+          267
+        ],
+        "studied": [
+          0,
+          267
+        ],
+        "unknown": [
+          241,
+          267
         ]
+      },
+      "groups": {
+        "done": {
+          "Ядро": [
+            0,
+            9
+          ],
+          "Память": [
+            3,
+            50
+          ],
+          "Стриминг": [
+            4,
+            68
+          ],
+          "Ресурсы": [
+            3,
+            28
+          ],
+          "Мир": [
+            3,
+            9
+          ],
+          "Рендер": [
+            2,
+            55
+          ],
+          "Камера и свет": [
+            10,
+            43
+          ],
+          "Игровые системы и UI": [
+            0,
+            5
+          ]
+        },
+        "partial": {
+          "Ядро": [
+            0,
+            9
+          ],
+          "Память": [
+            0,
+            50
+          ],
+          "Стриминг": [
+            0,
+            68
+          ],
+          "Ресурсы": [
+            0,
+            28
+          ],
+          "Мир": [
+            0,
+            9
+          ],
+          "Рендер": [
+            0,
+            55
+          ],
+          "Камера и свет": [
+            1,
+            43
+          ],
+          "Игровые системы и UI": [
+            0,
+            5
+          ]
+        },
+        "studied": {
+          "Ядро": [
+            0,
+            9
+          ],
+          "Память": [
+            0,
+            50
+          ],
+          "Стриминг": [
+            0,
+            68
+          ],
+          "Ресурсы": [
+            0,
+            28
+          ],
+          "Мир": [
+            0,
+            9
+          ],
+          "Рендер": [
+            0,
+            55
+          ],
+          "Камера и свет": [
+            0,
+            43
+          ],
+          "Игровые системы и UI": [
+            0,
+            5
+          ]
+        },
+        "unknown": {
+          "Ядро": [
+            9,
+            9
+          ],
+          "Память": [
+            47,
+            50
+          ],
+          "Стриминг": [
+            64,
+            68
+          ],
+          "Ресурсы": [
+            25,
+            28
+          ],
+          "Мир": [
+            6,
+            9
+          ],
+          "Рендер": [
+            53,
+            55
+          ],
+          "Камера и свет": [
+            32,
+            43
+          ],
+          "Игровые системы и UI": [
+            5,
+            5
+          ]
+        }
       }
     },
     {
       "date": "2026-12-13",
       "commit": "cc505c1ce7f05d833067c7606bdf27ad0b4d3c8e",
       "values": {
-        "hooks": [
-          183,
-          250
+        "done": [
+          32,
+          273
         ],
-        "modules": [
-          18,
-          20
+        "partial": [
+          1,
+          273
+        ],
+        "studied": [
+          0,
+          273
+        ],
+        "unknown": [
+          240,
+          273
         ]
+      },
+      "groups": {
+        "done": {
+          "Ядро": [
+            0,
+            9
+          ],
+          "Память": [
+            9,
+            56
+          ],
+          "Стриминг": [
+            4,
+            68
+          ],
+          "Ресурсы": [
+            4,
+            28
+          ],
+          "Мир": [
+            3,
+            9
+          ],
+          "Рендер": [
+            2,
+            55
+          ],
+          "Камера и свет": [
+            10,
+            43
+          ],
+          "Игровые системы и UI": [
+            0,
+            5
+          ]
+        },
+        "partial": {
+          "Ядро": [
+            0,
+            9
+          ],
+          "Память": [
+            0,
+            56
+          ],
+          "Стриминг": [
+            0,
+            68
+          ],
+          "Ресурсы": [
+            0,
+            28
+          ],
+          "Мир": [
+            0,
+            9
+          ],
+          "Рендер": [
+            0,
+            55
+          ],
+          "Камера и свет": [
+            1,
+            43
+          ],
+          "Игровые системы и UI": [
+            0,
+            5
+          ]
+        },
+        "studied": {
+          "Ядро": [
+            0,
+            9
+          ],
+          "Память": [
+            0,
+            56
+          ],
+          "Стриминг": [
+            0,
+            68
+          ],
+          "Ресурсы": [
+            0,
+            28
+          ],
+          "Мир": [
+            0,
+            9
+          ],
+          "Рендер": [
+            0,
+            55
+          ],
+          "Камера и свет": [
+            0,
+            43
+          ],
+          "Игровые системы и UI": [
+            0,
+            5
+          ]
+        },
+        "unknown": {
+          "Ядро": [
+            9,
+            9
+          ],
+          "Память": [
+            47,
+            56
+          ],
+          "Стриминг": [
+            64,
+            68
+          ],
+          "Ресурсы": [
+            24,
+            28
+          ],
+          "Мир": [
+            6,
+            9
+          ],
+          "Рендер": [
+            53,
+            55
+          ],
+          "Камера и свет": [
+            32,
+            43
+          ],
+          "Игровые системы и UI": [
+            5,
+            5
+          ]
+        }
       }
     },
     {
       "date": "2026-12-20",
       "commit": "4f7b7f7c18ff6a674b1dc6a8c52a7c963f3ef964",
+      "values": {},
+      "groups": {}
+    },
+    {
+      "date": "2026-12-21",
+      "commit": "935685856b180924257740faa5c297e78a5e39b8",
+      "values": {},
+      "groups": {}
+    },
+    {
+      "date": "2026-12-22",
+      "commit": "bbd6aefcdbbc19fc71e6e4b8a61380eb9705be6d",
       "values": {
-        "hooks": [
-          183,
-          250
+        "done": [
+          59,
+          321
         ],
-        "modules": [
-          18,
-          20
+        "partial": [
+          38,
+          321
+        ],
+        "studied": [
+          16,
+          321
+        ],
+        "unknown": [
+          208,
+          321
         ]
+      },
+      "groups": {
+        "done": {
+          "Память": [
+            12,
+            57
+          ],
+          "Игровые системы и UI": [
+            2,
+            6
+          ],
+          "Ресурсы": [
+            5,
+            29
+          ],
+          "Рендер": [
+            13,
+            82
+          ],
+          "Ядро": [
+            0,
+            9
+          ],
+          "Камера и свет": [
+            20,
+            61
+          ],
+          "Мир": [
+            3,
+            9
+          ],
+          "Стриминг": [
+            4,
+            68
+          ]
+        },
+        "partial": {
+          "Память": [
+            9,
+            57
+          ],
+          "Игровые системы и UI": [
+            0,
+            6
+          ],
+          "Ресурсы": [
+            0,
+            29
+          ],
+          "Рендер": [
+            17,
+            82
+          ],
+          "Ядро": [
+            3,
+            9
+          ],
+          "Камера и свет": [
+            9,
+            61
+          ],
+          "Мир": [
+            0,
+            9
+          ],
+          "Стриминг": [
+            0,
+            68
+          ]
+        },
+        "studied": {
+          "Память": [
+            0,
+            57
+          ],
+          "Игровые системы и UI": [
+            1,
+            6
+          ],
+          "Ресурсы": [
+            0,
+            29
+          ],
+          "Рендер": [
+            3,
+            82
+          ],
+          "Ядро": [
+            0,
+            9
+          ],
+          "Камера и свет": [
+            12,
+            61
+          ],
+          "Мир": [
+            0,
+            9
+          ],
+          "Стриминг": [
+            0,
+            68
+          ]
+        },
+        "unknown": {
+          "Память": [
+            36,
+            57
+          ],
+          "Игровые системы и UI": [
+            3,
+            6
+          ],
+          "Ресурсы": [
+            24,
+            29
+          ],
+          "Рендер": [
+            49,
+            82
+          ],
+          "Ядро": [
+            6,
+            9
+          ],
+          "Камера и свет": [
+            20,
+            61
+          ],
+          "Мир": [
+            6,
+            9
+          ],
+          "Стриминг": [
+            64,
+            68
+          ]
+        }
       }
+    }
+  ],
+  "functions": [
+    {
+      "image": "NFSC",
+      "address": "0x00402850",
+      "group": "Память",
+      "module": "frame pool",
+      "name": "frame_pool::malloc_matrix",
+      "status": "unknown",
+      "source": "src/hyperlib/memory/frame_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0042ADF0",
+      "group": "Игровые системы и UI",
+      "module": "gps",
+      "name": "gps::render",
+      "status": "unknown",
+      "source": "src/hyperlib/gameplay/gps.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00451040",
+      "group": "Ресурсы",
+      "module": "world anims",
+      "name": "world_anim::instance::add_anim_node",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/world_anims.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00456070",
+      "group": "Рендер",
+      "module": "anim scene",
+      "name": "anim_scene::render",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/anim_scene.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00459BF0",
+      "group": "Ресурсы",
+      "module": "world anims",
+      "name": "world_anim::instance::init",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/world_anims.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0045C740",
+      "group": "Ресурсы",
+      "module": "world anims",
+      "name": "world_anim::tree_pool::alloc_tree",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/world_anims.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0045C7F0",
+      "group": "Ресурсы",
+      "module": "world anims",
+      "name": "WorldAnimLoader",
+      "status": "done",
+      "source": "src/hyperlib/assets/world_anims.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0045DC80",
+      "group": "Ресурсы",
+      "module": "world anims",
+      "name": "world_anim::tree_pool::dealloc_tree",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/world_anims.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0045DD00",
+      "group": "Ресурсы",
+      "module": "world anims",
+      "name": "WorldAnimUnloader",
+      "status": "done",
+      "source": "src/hyperlib/assets/world_anims.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046CE30",
+      "group": "Ядро",
+      "module": "utils",
+      "name": "utils::init_ticker",
+      "status": "unknown",
+      "source": "src/hyperlib/utils/utils.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046CEC0",
+      "group": "Ядро",
+      "module": "utils",
+      "name": "utils::get_ticker",
+      "status": "unknown",
+      "source": "src/hyperlib/utils/utils.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046CEF0",
+      "group": "Ядро",
+      "module": "utils",
+      "name": "utils::get_ticker_difference",
+      "status": "unknown",
+      "source": "src/hyperlib/utils/utils.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046D0E0",
+      "group": "Ядро",
+      "module": "utils",
+      "name": "utils::thread_yield",
+      "status": "unknown",
+      "source": "src/hyperlib/utils/utils.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046F400",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "bMallocSlot",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046F420",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "bFreeSlot",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046F440",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "bIsSlotPoolFull",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.hpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046F450",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "bCountFreeSlots",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.hpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046F460",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "bCountTotalSlots",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.hpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046F470",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "SlotPool::FlushSlotPool",
+      "status": "partial",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046F4C0",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "SlotPool::GetSlotNumber",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046F760",
+      "group": "Ядро",
+      "module": "math",
+      "name": "Нормализация вектора для look-at",
+      "status": "partial",
+      "source": "src/hyperlib/math.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0046FA90",
+      "group": "Ядро",
+      "module": "math",
+      "name": "Векторное произведение для look-at",
+      "status": "partial",
+      "source": "src/hyperlib/math.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470D80",
+      "group": "Память",
+      "module": "memory",
+      "name": "bGetFreeMemoryPoolNum",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470DB0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bReserveMemoryPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470DC0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bSetMemoryPoolOverrideInfo",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470DE0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bSetMemoryPoolDebugFill",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470E00",
+      "group": "Память",
+      "module": "memory",
+      "name": "bIsInMemoryPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470E60",
+      "group": "Память",
+      "module": "memory",
+      "name": "bSetMemoryPoolTopDirection",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470E80",
+      "group": "Память",
+      "module": "memory",
+      "name": "bSetMemoryPoolDefaultAlignment",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470EA0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bSetMemoryPoolOverflowNumber",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470EF0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bGetMallocSize",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470F90",
+      "group": "Память",
+      "module": "memory",
+      "name": "bGetMemoryPoolDebugName",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00470FC0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bMemoryGetAllocationNumber",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00473170",
+      "group": "Ядро",
+      "module": "utils",
+      "name": "utils::get_ticker_difference",
+      "status": "unknown",
+      "source": "src/hyperlib/utils/utils.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x004750C0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bCountFreeMemory",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x004750F0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bLargestMalloc",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00475160",
+      "group": "Память",
+      "module": "memory",
+      "name": "bGetMemoryPoolNum",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00475AC0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bMemoryGetAllocations",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00475EA0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bMemoryPrintAllocationsByAddress",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00476970",
+      "group": "Память",
+      "module": "memory",
+      "name": "bInitMemoryPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x004769C0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bCloseMemoryPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x004769E0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bMemoryInit",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00476A30",
+      "group": "Память",
+      "module": "memory",
+      "name": "bMemoryClose",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00476A60",
+      "group": "Память",
+      "module": "memory",
+      "name": "bVerifyPoolIntegrity",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00476B20",
+      "group": "Память",
+      "module": "memory",
+      "name": "bWareMalloc",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00476D70",
+      "group": "Память",
+      "module": "memory",
+      "name": "bFree",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x004770C0",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "slot_pool::trim",
+      "status": "partial",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00477230",
+      "group": "Память",
+      "module": "memory",
+      "name": "bMalloc",
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00477540",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "SlotPoolManager::NewSlotPool",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x004775B0",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "SlotPool::ExpandSlotPool",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00477630",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "SlotPool::GetAllocatedSlot",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00477740",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "SlotPool::Malloc",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x004777A0",
+      "group": "Память",
+      "module": "slot pool",
+      "name": "slot_pool::malloc_array",
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00477860",
+      "group": "Память",
+      "module": "memory",
+      "name": "SlotPoolManager::CreateSlotPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x004778B0",
+      "group": "Память",
+      "module": "memory",
+      "name": "SlotPoolManager::RemoveSlotPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00477900",
+      "group": "Память",
+      "module": "memory",
+      "name": "bSetMemoryPoolDebugTracing",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00477AA0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bMemoryCreatePersistentPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00477B80",
+      "group": "Память",
+      "module": "memory",
+      "name": "bNewSlotPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00477BD0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bDeleteSlotPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00477BE0",
+      "group": "Память",
+      "module": "memory",
+      "name": "bOMallocSlot",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0047AA00",
+      "group": "Игровые системы и UI",
+      "module": "g race",
+      "name": "g_race::status::is_drift",
+      "status": "done",
+      "source": "src/hyperlib/gameplay/g_race.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x004822F0",
+      "group": "Камера и свет",
+      "module": "camera",
+      "name": "Camera::SetCameraMatrix",
+      "status": "done",
+      "source": "src/hyperlib/renderer/camera.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00557F80",
+      "group": "Память",
+      "module": "frame pool",
+      "name": "frame_pool::current_buffer_size",
+      "status": "unknown",
+      "source": "src/hyperlib/memory/frame_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00557F90",
+      "group": "Память",
+      "module": "frame pool",
+      "name": "frame_pool::allocate_buffers",
+      "status": "unknown",
+      "source": "src/hyperlib/memory/frame_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00557FF0",
+      "group": "Память",
+      "module": "frame pool",
+      "name": "frame_pool::free_buffers",
+      "status": "unknown",
+      "source": "src/hyperlib/memory/frame_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00558040",
+      "group": "Память",
+      "module": "frame pool",
+      "name": "frame_pool::reset_buffers",
+      "status": "unknown",
+      "source": "src/hyperlib/memory/frame_pool.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x005587D0",
+      "group": "Ресурсы",
+      "module": "geometry",
+      "name": "release_replacement_textures",
+      "status": "done",
+      "source": "src/hyperlib/assets/geometry.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00559DE0",
+      "group": "Камера и свет",
+      "module": "view",
+      "name": "eView::SetupWorldLightContext",
+      "status": "done",
+      "source": "src/hyperlib/renderer/view.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0055A100",
+      "group": "Ресурсы",
+      "module": "textures",
+      "name": "texture::get_texture_page_range",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/textures.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0055C0F0",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "next_position_marker",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0055CFD0",
+      "group": "Ресурсы",
+      "module": "textures",
+      "name": "texture::get_texture_info",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/textures.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0055DF50",
+      "group": "Ресурсы",
+      "module": "textures",
+      "name": "texture::set_e_texture_key",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/textures.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x005E3D60",
+      "group": "Игровые системы и UI",
+      "module": "feng hud",
+      "name": "feng_hud::should_rvm_be_visible",
+      "status": "unknown",
+      "source": "src/hyperlib/ui/feng_hud.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00605240",
+      "group": "Память",
+      "module": "fast mem",
+      "name": "fast_mem::core_alloc",
+      "status": "partial",
+      "source": "src/hyperlib/memory/fast_mem.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006052F0",
+      "group": "Память",
+      "module": "fast mem",
+      "name": "fast_mem::split_or_expand",
+      "status": "partial",
+      "source": "src/hyperlib/memory/fast_mem.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00609D20",
+      "group": "Память",
+      "module": "fast mem",
+      "name": "fast_mem::core_setup",
+      "status": "partial",
+      "source": "src/hyperlib/memory/fast_mem.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00609F50",
+      "group": "Память",
+      "module": "fast mem",
+      "name": "fast_mem::assign_to_free",
+      "status": "partial",
+      "source": "src/hyperlib/memory/fast_mem.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0060A020",
+      "group": "Память",
+      "module": "fast mem",
+      "name": "fast_mem::create_block",
+      "status": "partial",
+      "source": "src/hyperlib/memory/fast_mem.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0060BA70",
+      "group": "Память",
+      "module": "fast mem",
+      "name": "fast_mem::malloc",
+      "status": "partial",
+      "source": "src/hyperlib/memory/fast_mem.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006136A0",
+      "group": "Игровые системы и UI",
+      "module": "g race",
+      "name": "Получение типа гонки",
+      "status": "studied",
+      "source": "src/hyperlib/gameplay/g_race.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0061AAF0",
+      "group": "Игровые системы и UI",
+      "module": "g race",
+      "name": "g_race::status::is_checkpoint",
+      "status": "done",
+      "source": "src/hyperlib/gameplay/g_race.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00678410",
+      "group": "Камера и свет",
+      "module": "time of day",
+      "name": "Резервные данные атрибута освещения",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/time_of_day.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00698FB0",
+      "group": "Память",
+      "module": "fast mem",
+      "name": "fast_mem::emergency_initialization",
+      "status": "partial",
+      "source": "src/hyperlib/memory/fast_mem.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00699320",
+      "group": "Ресурсы",
+      "module": "loader",
+      "name": "CallChunkLoader",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/loader.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006997A0",
+      "group": "Ресурсы",
+      "module": "loader",
+      "name": "loader::set_delayed_resource_callback",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/loader.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006A1590",
+      "group": "Мир",
+      "module": "collision",
+      "name": "Освобождение памяти (free)",
+      "status": "unknown",
+      "source": "src/hyperlib/world/collision.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006A83A0",
+      "group": "Ресурсы",
+      "module": "loader",
+      "name": "loader::unload_chunks",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/loader.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006A8A80",
+      "group": "Мир",
+      "module": "world",
+      "name": "InitTopologyAndSceneryGroups",
+      "status": "done",
+      "source": "src/hyperlib/world/world.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006A8AD0",
+      "group": "Мир",
+      "module": "world",
+      "name": "RedoTopologyAndSceneryGroups",
+      "status": "done",
+      "source": "src/hyperlib/world/world.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006AD870",
+      "group": "Ресурсы",
+      "module": "loader",
+      "name": "EndianSwapChunksIfNeeded",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/loader.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006ADBC0",
+      "group": "Ресурсы",
+      "module": "loader",
+      "name": "LoadTempPermChunks",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/loader.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006B48B0",
+      "group": "Ядро",
+      "module": "file",
+      "name": "file::add_queued_file",
+      "status": "unknown",
+      "source": "src/hyperlib/utils/file.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x006B68D0",
+      "group": "Ресурсы",
+      "module": "loader",
+      "name": "loader::service_resource_loading",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/loader.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0070FCF0",
+      "group": "Рендер",
+      "module": "renderer",
+      "name": "eInitFEEnvMapPlat",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00710100",
+      "group": "Рендер",
+      "module": "directx",
+      "name": "CreateD3DPresentParameters",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/directx.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007103C0",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "SetupWorldCulling",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00710750",
+      "group": "Рендер",
+      "module": "renderer",
+      "name": "renderer::make_screenshot",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00710B10",
+      "group": "Камера и свет",
+      "module": "time of day",
+      "name": "visual_treatment_enabled",
+      "status": "studied",
+      "source": "src/hyperlib/renderer/time_of_day.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00713EE0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::ResetFilterParams",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00714CC0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::SetBlendMatrices",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00715F50",
+      "group": "Камера и свет",
+      "module": "view",
+      "name": "Проверка направленной shadow sphere относительно frustum",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/view.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00716060",
+      "group": "Камера и свет",
+      "module": "view",
+      "name": "Проверка shadow bbox относительно frustum",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/view.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0071B430",
+      "group": "Ядро",
+      "module": "math",
+      "name": "Построение матрицы look-at",
+      "status": "partial",
+      "source": "src/hyperlib/math.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0071B780",
+      "group": "Камера и свет",
+      "module": "view",
+      "name": "eViewPlatInfo::CalculateViewMatrices",
+      "status": "done",
+      "source": "src/hyperlib/renderer/view.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0071BED0",
+      "group": "Рендер",
+      "module": "directx",
+      "name": "ResetAllRenderingStates",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/directx.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0071DEB0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::SetTextureAnimation",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0071DFA0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::SetLightContext",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0071E030",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::HandleMaterialData",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0071E540",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::SetPCABlendData",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0071E660",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::SetTransforms",
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0071E9B0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::DrawFullScreenQuad",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0071ECB0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::CommitAndDrawIndexed",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00722CB0",
+      "group": "Рендер",
+      "module": "rain renderer",
+      "name": "rain_renderer::render",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/rain_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00722FC0",
+      "group": "Рендер",
+      "module": "face pixelation",
+      "name": "face_pixelation::render",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/face_pixelation.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007234A0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::SetTextureMaps",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00723600",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::SetCurrentPass",
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00726430",
+      "group": "Рендер",
+      "module": "visual treatment",
+      "name": "visual_treatment::motion_blur",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/visual_treatment.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007268E0",
+      "group": "Рендер",
+      "module": "visual treatment",
+      "name": "visual_treatment::uves_over_cliff",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/visual_treatment.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00726A00",
+      "group": "Рендер",
+      "module": "visual treatment",
+      "name": "visual_treatment::uves_over_cliff_darken",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/visual_treatment.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00726AF0",
+      "group": "Рендер",
+      "module": "visual treatment",
+      "name": "visual_treatment::final_render",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/visual_treatment.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00727230",
+      "group": "Рендер",
+      "module": "world renderer",
+      "name": "RenderWorldInGame",
+      "status": "done",
+      "source": "src/hyperlib/renderer/world_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007275A0",
+      "group": "Рендер",
+      "module": "world renderer",
+      "name": "DepthShaderPrepass",
+      "status": "done",
+      "source": "src/hyperlib/renderer/world_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00727780",
+      "group": "Рендер",
+      "module": "world renderer",
+      "name": "CreateRenderingStrip",
+      "status": "done",
+      "source": "src/hyperlib/renderer/world_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00727930",
+      "group": "Рендер",
+      "module": "world renderer",
+      "name": "CreateRenderingModel",
+      "status": "done",
+      "source": "src/hyperlib/renderer/world_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007288F0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "sort_first_28",
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00728A70",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "insert_tail",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007290E0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "Подъём в куче",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00729320",
+      "group": "Камера и свет",
+      "module": "view",
+      "name": "eViewPlatInterface::Render",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/view.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00729A90",
+      "group": "Рендер",
+      "module": "renderer",
+      "name": "Нативный этап настраиваемого сброса рендера",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072ABD0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "Перенос дочернего узла",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072AD80",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "Извлечение вершины",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072B370",
+      "group": "Рендер",
+      "module": "renderer",
+      "name": "Нативный сброс рендера",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072B5F0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::ConnectParameters",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072B660",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::LoadEffectFromBuffer",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072BD30",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "Построение кучи",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072BE50",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "Разбор кучи",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072C220",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::~eEffect",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072C660",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "Разбиение техник",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072C700",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "heap_sort_techniques",
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072C9B0",
+      "group": "Рендер",
+      "module": "world renderer",
+      "name": "SortModelsAndDrawWorld",
+      "status": "done",
+      "source": "src/hyperlib/renderer/world_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072DE90",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "partition_techniques",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072E020",
+      "group": "Рендер",
+      "module": "смежные",
+      "name": "FUN_0072E020",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072EEA0",
+      "group": "Рендер",
+      "module": "смежные",
+      "name": "FUN_0072EEA0",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072EF40",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "sort_techniques",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0072F030",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::Initialize",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00730250",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::RecomputeTechniquesByDetail",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00730CB0",
+      "group": "Рендер",
+      "module": "renderer",
+      "name": "renderer::render_fe",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007311B0",
+      "group": "Рендер",
+      "module": "renderer",
+      "name": "RenderPlat::Frame::Render",
+      "status": "done",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007316A0",
+      "group": "Рендер",
+      "module": "renderer",
+      "name": "renderer::handle_cursor",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007381A0",
+      "group": "Камера и свет",
+      "module": "анализ",
+      "name": "Внутренний запрос источников света",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007397B0",
+      "group": "Камера и свет",
+      "module": "light renderer",
+      "name": "elSetupEnvMap",
+      "status": "done",
+      "source": "src/hyperlib/renderer/light_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00739920",
+      "group": "Камера и свет",
+      "module": "light renderer",
+      "name": "elResetLightContext",
+      "status": "done",
+      "source": "src/hyperlib/renderer/light_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073A120",
+      "group": "Камера и свет",
+      "module": "flare renderer",
+      "name": "flare_renderer::get_next_flare",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/flare_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073A170",
+      "group": "Камера и свет",
+      "module": "flare renderer",
+      "name": "eInitLightFlarePool",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/flare_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073A1F0",
+      "group": "Камера и свет",
+      "module": "flare renderer",
+      "name": "flare_renderer::reset",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/flare_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073A2F0",
+      "group": "Камера и свет",
+      "module": "flare renderer",
+      "name": "flare_renderer::is_friend_flare_view_already_committed",
+      "status": "done",
+      "source": "src/hyperlib/renderer/flare_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073A4B0",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "count_scenery_submission",
+      "status": "done",
+      "source": "src/hyperlib/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073A4E0",
+      "group": "Рендер",
+      "module": "анализ",
+      "name": "reset_submission_counts",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073B9E0",
+      "group": "Ресурсы",
+      "module": "textures",
+      "name": "RenderState::Init",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/textures.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073E6A0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "ShaderLib::Close",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073E740",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "ShaderLib::Reinit",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073E7E0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "ShaderLib::RecomputeTechniquesByDetail",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0073FA00",
+      "group": "Камера и свет",
+      "module": "анализ",
+      "name": "Преобразование младших тетрад цвета в float",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00743380",
+      "group": "Игровые системы и UI",
+      "module": "photo",
+      "name": "photo::mode::take_photo",
+      "status": "unknown",
+      "source": "src/hyperlib/gameplay/photo.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007461E0",
+      "group": "Камера и свет",
+      "module": "lights",
+      "name": "Добавление пакета в динамический список",
+      "status": "studied",
+      "source": "src/hyperlib/assets/lights.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00746210",
+      "group": "Камера и свет",
+      "module": "lights",
+      "name": "Отвязка узла динамического списка",
+      "status": "studied",
+      "source": "src/hyperlib/assets/lights.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00746230",
+      "group": "Камера и свет",
+      "module": "light renderer",
+      "name": "elQueryLightDatabase",
+      "status": "done",
+      "source": "src/hyperlib/renderer/light_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00746520",
+      "group": "Камера и свет",
+      "module": "light renderer",
+      "name": "elRotateLightContext",
+      "status": "done",
+      "source": "src/hyperlib/renderer/light_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00746A00",
+      "group": "Камера и свет",
+      "module": "light renderer",
+      "name": "elSetupLights",
+      "status": "done",
+      "source": "src/hyperlib/renderer/light_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007472D0",
+      "group": "Камера и свет",
+      "module": "light renderer",
+      "name": "elSetupLightContext",
+      "status": "done",
+      "source": "src/hyperlib/renderer/light_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00747340",
+      "group": "Камера и свет",
+      "module": "light renderer",
+      "name": "elCloneLightContext",
+      "status": "done",
+      "source": "src/hyperlib/renderer/light_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00749790",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "eEffect::Start",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007498F0",
+      "group": "Рендер",
+      "module": "targets",
+      "name": "eRenderView::Update",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/targets.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00749C10",
+      "group": "Камера и свет",
+      "module": "flare renderer",
+      "name": "FlarePool::FlarePool",
+      "status": "done",
+      "source": "src/hyperlib/renderer/flare_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00749C80",
+      "group": "Камера и свет",
+      "module": "flare renderer",
+      "name": "FlarePool::~FlarePool",
+      "status": "done",
+      "source": "src/hyperlib/renderer/flare_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00749CB0",
+      "group": "Камера и свет",
+      "module": "poly manager",
+      "name": "FlarePool::Lock",
+      "status": "done",
+      "source": "src/hyperlib/renderer/poly_manager.hpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00749E50",
+      "group": "Камера и свет",
+      "module": "poly manager",
+      "name": "FlarePool::Unlock",
+      "status": "done",
+      "source": "src/hyperlib/renderer/poly_manager.hpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00749E80",
+      "group": "Камера и свет",
+      "module": "flare renderer",
+      "name": "FlarePool::Render",
+      "status": "done",
+      "source": "src/hyperlib/renderer/flare_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0074A380",
+      "group": "Камера и свет",
+      "module": "renderer",
+      "name": "Настройка камеры фары",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0074A4E0",
+      "group": "Камера и свет",
+      "module": "renderer",
+      "name": "Выбор кандидатов для камер фар",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0074D330",
+      "group": "Камера и свет",
+      "module": "flare renderer",
+      "name": "eRenderLightFlare",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/flare_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0074E350",
+      "group": "Рендер",
+      "module": "renderer",
+      "name": "renderer::pre_display",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0074E540",
+      "group": "Камера и свет",
+      "module": "streak renderer",
+      "name": "streak_renderer::render",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/streak_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007507D0",
+      "group": "Камера и свет",
+      "module": "flare renderer",
+      "name": "flare_renderer::submit_pool_flares",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/flare_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00756AA0",
+      "group": "Рендер",
+      "module": "effect",
+      "name": "ShaderLib::Init",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0075AA10",
+      "group": "Рендер",
+      "module": "particle renderer",
+      "name": "particle_renderer::render",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/particle_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007990A0",
+      "group": "Мир",
+      "module": "world",
+      "name": "SetupTopologyAndScenery",
+      "status": "done",
+      "source": "src/hyperlib/world/world.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00799ED0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::FindSection",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00799F60",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::GetCombinedSectionNumber",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A0B0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::SetStreamingPosition",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A170",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::PredictStreamingPosition",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A200",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::ClearStreamingPositions",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A220",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::RemoveCurrentStreamingSections",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A290",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::FreeSectionMemory",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A2E0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::AllocateUserMemory",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A330",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::FreeUserMemory",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A340",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::IsUserMemory",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A3C0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::DisableZoneSwitching",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A3E0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::EnableZoneSwitching",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A3F0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::CalculateLoadingBacklog",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A490",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::AddSectionActivateCallback",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A4B0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::RemoveSectionActivateCallback",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A520",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::NotifySectionActivation",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A910",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "info_has_markers",
+      "status": "done",
+      "source": "src/hyperlib/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079A960",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "commit_flares",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079AFA0",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "GrandSceneryCullInfo::StuffScenery",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079B970",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionBoundary::GetDistanceOutside",
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079BFB0",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::EnableGroup",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079BFE0",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::DisableGroup",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079D6A0",
+      "group": "Рендер",
+      "module": "skid renderer",
+      "name": "skid_renderer::render",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/skid_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079DC60",
+      "group": "Стриминг",
+      "module": "track path",
+      "name": "track_path::manager::find_zone",
+      "status": "unknown",
+      "source": "src/hyperlib/streamer/track_path.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079E440",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::Loader",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079E530",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::ClearCurrentZones",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079E670",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::ActivateSection",
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079E700",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::UnloadSection",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079E780",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::SectionLoadedCallback",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079E890",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::UnJettisonSections",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079E8F0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::AddCurrentStreamingSections",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079EA00",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::AllocateSectionMemory",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079ECE0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::GetLoadingPriority",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079EEE0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::AssignLoadingPriority",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079EF90",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::FinishedLoading",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079F030",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::UnloadEverything",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079F150",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "SceneryOverrideInfo::AssignOverrides",
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079F250",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "SceneryOverrideInfo::SetExcludeFlags",
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079F540",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "LoaderSceneryGroup",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079F5A0",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "UnloaderSceneryGroup",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079F610",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "FindSceneryGroup",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079FA60",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "draw_a_scenery",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0079FDB0",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "tree_cull",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A00F0",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::GetDepthName",
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A0270",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::AllocateUserInfo",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A02C0",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::UnallocateUserInfo",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A0310",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::Unloader",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A0370",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::FindBoundary",
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A03E0",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::FindClosestBoundary",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A0590",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::FindDrivableSection",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A1330",
+      "group": "Рендер",
+      "module": "renderer",
+      "name": "renderer::update_animations",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2390",
+      "group": "Стриминг",
+      "module": "track path",
+      "name": "track_path::manager::enable_barriers",
+      "status": "unknown",
+      "source": "src/hyperlib/streamer/track_path.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2680",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::Unloader",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A27F0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::InitRegion",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2930",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::CloseRegion",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A29D0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::DiscBundleLoadedCallback",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2A20",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::UnactivateSection",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2A90",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::JettisonSection",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2B30",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::JettisonLeastImportantSection",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2D50",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "SceneryGroup::EnableRendering",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2DD0",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "SceneryGroup::DisableRendering",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2E30",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "EnableSceneryGroup",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2E90",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "DisableSceneryGroup",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A2FC0",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::GetSectionsToLoad",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A3290",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::GetDrivableSection",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A42E0",
+      "group": "Память",
+      "module": "memory",
+      "name": "TrackStreamer::InitMemoryPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/memory/memory.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A43F0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::LoadSection",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A44B0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::GetPredictedZone",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A4680",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::DetermineStreamingSections",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A4850",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::DetermineCurrentZones",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A4900",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "what_sections_should_we_draw",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A4B30",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "cull_view",
+      "status": "done",
+      "source": "src/hyperlib/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A4BA0",
+      "group": "Рендер",
+      "module": "culling",
+      "name": "do_culling",
+      "status": "partial",
+      "source": "src/hyperlib/renderer/culling.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A5530",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::LoadDiscBundle",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A5590",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::StartLoadingSections",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A6050",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "UnloaderScenery",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A7060",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::HandleMemoryAllocation",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A7230",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::HandleLoading",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A73F0",
+      "group": "Ресурсы",
+      "module": "scenery",
+      "name": "LoaderScenery",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A7E10",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::ServiceNonGameState",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A7E30",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::WaitForCurrentLoadingToComplete",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A7E80",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::IsLoadingInProgress",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A7F10",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::SwitchZones",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A81B0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::MakeSpaceInPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A82E0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::CheckLoadingBar",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A8570",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::MakeSpaceInPool",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A85E0",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::ServiceGameState",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A8690",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::RefreshLoading",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A8730",
+      "group": "Стриминг",
+      "module": "streamer",
+      "name": "TrackStreamer::BlockUntilLoadingComplete",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007A8880",
+      "group": "Стриминг",
+      "module": "sections",
+      "name": "VisibleSectionManager::Loader",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007AA370",
+      "group": "Камера и свет",
+      "module": "time of day",
+      "name": "fixed_time_flag",
+      "status": "studied",
+      "source": "src/hyperlib/renderer/time_of_day.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007AE6F0",
+      "group": "Камера и свет",
+      "module": "анализ",
+      "name": "Чтение значения выбора камеры фары",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007AE710",
+      "group": "Камера и свет",
+      "module": "анализ",
+      "name": "Чтение флагов выбора камеры фары",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007AE740",
+      "group": "Камера и свет",
+      "module": "анализ",
+      "name": "Чтение байтов цвета объекта",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007AF8F0",
+      "group": "Мир",
+      "module": "world",
+      "name": "world::notify_sky_loader",
+      "status": "unknown",
+      "source": "src/hyperlib/world/world.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007BBE70",
+      "group": "Мир",
+      "module": "world",
+      "name": "world::init",
+      "status": "unknown",
+      "source": "src/hyperlib/world/world.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007BEE10",
+      "group": "Камера и свет",
+      "module": "lights",
+      "name": "prepare_car_lights",
+      "status": "partial",
+      "source": "src/hyperlib/assets/lights.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007BF7C0",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007BF7C0",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007BF810",
+      "group": "Камера и свет",
+      "module": "lights",
+      "name": "update_car_lights",
+      "status": "partial",
+      "source": "src/hyperlib/assets/lights.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007C8130",
+      "group": "Рендер",
+      "module": "fog renderer",
+      "name": "Интерполяция параметров тумана по расстоянию",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/fog_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007C93F0",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007C93F0",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007CB6F0",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007CB6F0",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007CB9F0",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007CB9F0",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007CBC40",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007CBC40",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007CC670",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007CC670",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007CCA20",
+      "group": "Камера и свет",
+      "module": "vehicle render conn",
+      "name": "vehicle_render_conn::render_world",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/vehicle_render_conn.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007CCAD0",
+      "group": "Камера и свет",
+      "module": "анализ",
+      "name": "vehicle_render_conn::render_flares",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007D1C40",
+      "group": "Рендер",
+      "module": "model renderer",
+      "name": "model_renderer::render",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/model_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007D2470",
+      "group": "Рендер",
+      "module": "visual treatment",
+      "name": "visual_treatment::update",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/visual_treatment.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007D5280",
+      "group": "Камера и свет",
+      "module": "анализ",
+      "name": "Очистка объекта с пакетом Car Lights",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007D5C60",
+      "group": "Рендер",
+      "module": "renderer",
+      "name": "renderer::setup_car_env_map",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007D8240",
+      "group": "Рендер",
+      "module": "rain renderer",
+      "name": "rain::update_and_render",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/rain_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007D9A50",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007D9A50",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007D9A70",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007D9A70",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007DE460",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007DE460",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007E0F00",
+      "group": "Камера и свет",
+      "module": "vehicle render conn",
+      "name": "vehicle_render_conn::render_fe",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/vehicle_render_conn.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007E2FD0",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007E2FD0",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007E55E0",
+      "group": "Камера и свет",
+      "module": "анализ",
+      "name": "Инициализация объекта с пакетом Car Lights",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007E6410",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007E6410",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007E6F20",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007E6F20",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007E7270",
+      "group": "Камера и свет",
+      "module": "смежные",
+      "name": "FUN_007E7270",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007F0C00",
+      "group": "Камера и свет",
+      "module": "time of day",
+      "name": "sample_lighting",
+      "status": "done",
+      "source": "src/hyperlib/renderer/time_of_day.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007F0EB0",
+      "group": "Камера и свет",
+      "module": "time of day",
+      "name": "apply_lighting",
+      "status": "done",
+      "source": "src/hyperlib/renderer/time_of_day.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007F1080",
+      "group": "Камера и свет",
+      "module": "time of day",
+      "name": "time_of_day::update_time",
+      "status": "done",
+      "source": "src/hyperlib/renderer/time_of_day.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x007F12A0",
+      "group": "Камера и свет",
+      "module": "time of day",
+      "name": "time_of_day::update",
+      "status": "done",
+      "source": "src/hyperlib/renderer/time_of_day.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0080D090",
+      "group": "Ресурсы",
+      "module": "props",
+      "name": "props::sync_overrides",
+      "status": "unknown",
+      "source": "src/hyperlib/assets/props.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0080E460",
+      "group": "Мир",
+      "module": "collision",
+      "name": "WCollisionAssets::WCollisionAssets",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/world/collision.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0080E5D0",
+      "group": "Мир",
+      "module": "collision",
+      "name": "WCollisionAssets::~WCollisionAssets",
+      "status": "unknown",
+      "source": "src/hyperlinked/patches/world/collision.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00816DF0",
+      "group": "Мир",
+      "module": "collision",
+      "name": "collision::manager::get_world_height_at_point_rigorous",
+      "status": "unknown",
+      "source": "src/hyperlib/world/collision.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0083F110",
+      "group": "Рендер",
+      "module": "fog renderer",
+      "name": "Запрос индекса альтернативного источника тумана",
+      "status": "unknown",
+      "source": "src/hyperlib/renderer/fog_renderer.cpp"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x00869EC0",
+      "group": "Рендер",
+      "module": "смежные",
+      "name": "FUN_00869EC0",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x0087EC30",
+      "group": "Рендер",
+      "module": "смежные",
+      "name": "FUN_0087EC30",
+      "status": "unknown",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x009C0050",
+      "group": "Рендер",
+      "module": "анализ",
+      "name": "thunk_00750F50",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
+    },
+    {
+      "image": "NFSC",
+      "address": "0x009C00B0",
+      "group": "Рендер",
+      "module": "анализ",
+      "name": "thunk_00754170",
+      "status": "studied",
+      "source": "docs/RECONSTRUCTION_QUEUE.md"
     }
   ]
 }

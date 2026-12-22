@@ -13,26 +13,26 @@
 <nav><a href="../#projects">Проекты</a><a href="https://github.com/hopelessnes5">GitHub ↗</a></nav></header>
 <main id="main">
 <h1>Прогресс реконструкции</h1>
-<p>На карте каждая ячейка соответствует одной записи. Зелёным выделены записи, которые отвечают критерию проекта. Доли у проектов рассчитаны по разным критериям.</p>
+<p>Во всех трёх проектах одна ячейка соответствует одной функции в конкретном образе. Зелёный цвет означает реализацию C++, жёлтый — частичную реализацию, синий — изученное поведение, серый — известный адрес. Процент показывает долю зелёных ячеек в реестре проекта.</p>
 <nav><a href="#openprototype">OpenPrototype</a><a href="#hyperlinked">Hyperlinked</a><a href="#bfv">Battlefield Vietnam</a></nav>
 <section class="coverage" id="openprototype">
 <div class="heading"><h2><a href="openprototype/history.html">OpenPrototype</a></h2>
-<strong>72/81 · 88.89%</strong></div>
-<p>Уникальные точки входа DLL из заголовков Function с полем entry в research/renderer/evidence/*.txt. Зелёная ячейка означает, что адрес встречается в файле модели .cpp с одноимённым тестом. Учитываются комментарии и упоминания вызываемых функций. Это связь с кодом, без гарантии отдельной реализации. Группа определяется первым по алфавиту файлом с этим адресом.</p>
+<strong>46/96 · 47.92%</strong></div>
+<p>Доля функций с самостоятельной реализацией C++ по реестру. Одна запись на образ и адрес. Подключение патча и упоминание адреса не дают зачёта.</p>
 <nav><a href="openprototype/history.html">История по дням →</a><a href="openprototype/history.html#map">Оставшиеся записи</a><a href="openprototype/map.svg">Карта SVG</a>
 <a href="openprototype/history.json">Данные JSON</a><a href="https://github.com/hopelessnes5/OpenPrototype">GitHub ↗</a></nav>
-<a href="openprototype/map.svg"><img src="openprototype/map.svg" alt="OpenPrototype · Адреса в моделях" loading="lazy"></a></section><section class="coverage" id="hyperlinked">
+<a href="openprototype/map.svg"><img src="openprototype/map.svg" alt="OpenPrototype · Восстановлено" loading="lazy"></a></section><section class="coverage" id="hyperlinked">
 <div class="heading"><h2><a href="hyperlinked/history.html">Hyperlinked</a></h2>
-<strong>183/250 · 73.20%</strong></div>
-<p>Считаем уникальные адреса из hook::jump и прямых call_function / call_method с литералом в src. Зелёный означает, что jump записан в методе группы, вызванном из patches::init. При совпадении адрес относится к файлу патча. Сканер пропускает комментарии, не вычисляет константы и условия препроцессора. Подключение в исходниках не гарантирует замену всей функции при запуске.</p>
+<strong>59/321 · 18.38%</strong></div>
+<p>Доля функций с самостоятельной реализацией C++ по реестру. Одна запись на образ и адрес. Подключение патча и упоминание адреса не дают зачёта.</p>
 <nav><a href="hyperlinked/history.html">История по дням →</a><a href="hyperlinked/history.html#map">Оставшиеся записи</a><a href="hyperlinked/map.svg">Карта SVG</a>
 <a href="hyperlinked/history.json">Данные JSON</a><a href="https://github.com/hopelessnes5/hyperlinked">GitHub ↗</a></nav>
-<a href="hyperlinked/map.svg"><img src="hyperlinked/map.svg" alt="Hyperlinked · Адреса с переходом" loading="lazy"></a></section><section class="coverage" id="bfv">
+<a href="hyperlinked/map.svg"><img src="hyperlinked/map.svg" alt="Hyperlinked · Восстановлено" loading="lazy"></a></section><section class="coverage" id="bfv">
 <div class="heading"><h2><a href="bfv/history.html">Battlefield Vietnam</a></h2>
-<strong>10/48 · 20.83%</strong></div>
-<p>Функции со статусом implemented или behavior_verified среди всех функций metadata/registry.json. Частичные реализации пропускаются. На карте показаны статусы реестра, результаты проверок хранятся отдельно.</p>
+<strong>15/85 · 17.65%</strong></div>
+<p>Доля функций с самостоятельной реализацией C++ по реестру. Одна запись на образ и адрес. Подключение патча и упоминание адреса не дают зачёта.</p>
 <nav><a href="bfv/history.html">История по дням →</a><a href="bfv/history.html#map">Оставшиеся записи</a><a href="bfv/map.svg">Карта SVG</a>
 <a href="bfv/history.json">Данные JSON</a><a href="https://github.com/hopelessnes5/BfVietnam-reversed">GitHub ↗</a></nav>
-<a href="bfv/map.svg"><img src="bfv/map.svg" alt="Battlefield Vietnam · Функции клиента" loading="lazy"></a></section></main>
+<a href="bfv/map.svg"><img src="bfv/map.svg" alt="Battlefield Vietnam · Восстановлено" loading="lazy"></a></section></main>
 <footer><span>© hopelessnes5</span><a href="#main">Наверх ↑</a></footer>
 </body></html>
