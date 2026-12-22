@@ -27,26 +27,26 @@
   ],
   "current": {
     "done": [
-      59,
+      184,
       321
     ],
     "partial": [
-      38,
+      43,
       321
     ],
     "studied": [
-      16,
+      19,
       321
     ],
     "unknown": [
-      208,
+      75,
       321
     ]
   },
   "groups": {
     "done": {
       "Память": [
-        12,
+        41,
         57
       ],
       "Игровые системы и UI": [
@@ -54,11 +54,11 @@
         6
       ],
       "Ресурсы": [
-        5,
+        16,
         29
       ],
       "Рендер": [
-        13,
+        35,
         82
       ],
       "Ядро": [
@@ -66,21 +66,21 @@
         9
       ],
       "Камера и свет": [
-        20,
+        21,
         61
       ],
       "Мир": [
-        3,
+        5,
         9
       ],
       "Стриминг": [
-        4,
+        64,
         68
       ]
     },
     "partial": {
       "Память": [
-        9,
+        11,
         57
       ],
       "Игровые системы и UI": [
@@ -88,7 +88,7 @@
         6
       ],
       "Ресурсы": [
-        0,
+        1,
         29
       ],
       "Рендер": [
@@ -108,7 +108,7 @@
         9
       ],
       "Стриминг": [
-        0,
+        2,
         68
       ]
     },
@@ -126,7 +126,7 @@
         29
       ],
       "Рендер": [
-        3,
+        4,
         82
       ],
       "Ядро": [
@@ -134,7 +134,7 @@
         9
       ],
       "Камера и свет": [
-        12,
+        14,
         61
       ],
       "Мир": [
@@ -148,7 +148,7 @@
     },
     "unknown": {
       "Память": [
-        36,
+        5,
         57
       ],
       "Игровые системы и UI": [
@@ -156,11 +156,11 @@
         6
       ],
       "Ресурсы": [
-        24,
+        12,
         29
       ],
       "Рендер": [
-        49,
+        26,
         82
       ],
       "Ядро": [
@@ -168,15 +168,15 @@
         9
       ],
       "Камера и свет": [
-        20,
+        17,
         61
       ],
       "Мир": [
-        6,
+        4,
         9
       ],
       "Стриминг": [
-        64,
+        2,
         68
       ]
     }
@@ -185,37 +185,9 @@
     "Память": [
       "0x00402850 · frame_pool::malloc_matrix · Только адрес",
       "0x0046F470 · SlotPool::FlushSlotPool · Частично",
-      "0x00470D80 · bGetFreeMemoryPoolNum · Только адрес",
-      "0x00470DB0 · bReserveMemoryPool · Только адрес",
-      "0x00470DC0 · bSetMemoryPoolOverrideInfo · Только адрес",
-      "0x00470DE0 · bSetMemoryPoolDebugFill · Только адрес",
-      "0x00470E00 · bIsInMemoryPool · Только адрес",
-      "0x00470E60 · bSetMemoryPoolTopDirection · Только адрес",
-      "0x00470E80 · bSetMemoryPoolDefaultAlignment · Только адрес",
-      "0x00470EA0 · bSetMemoryPoolOverflowNumber · Только адрес",
-      "0x00470EF0 · bGetMallocSize · Только адрес",
-      "0x00470F90 · bGetMemoryPoolDebugName · Только адрес",
-      "0x00470FC0 · bMemoryGetAllocationNumber · Только адрес",
-      "0x004750C0 · bCountFreeMemory · Только адрес",
-      "0x004750F0 · bLargestMalloc · Только адрес",
-      "0x00475160 · bGetMemoryPoolNum · Только адрес",
-      "0x00475AC0 · bMemoryGetAllocations · Только адрес",
-      "0x00475EA0 · bMemoryPrintAllocationsByAddress · Только адрес",
-      "0x00476970 · bInitMemoryPool · Только адрес",
-      "0x004769C0 · bCloseMemoryPool · Только адрес",
-      "0x004769E0 · bMemoryInit · Только адрес",
-      "0x00476A30 · bMemoryClose · Только адрес",
-      "0x00476A60 · bVerifyPoolIntegrity · Только адрес",
-      "0x00476B20 · bWareMalloc · Только адрес",
-      "0x00476D70 · bFree · Только адрес",
+      "0x00476B20 · bWareMalloc · Частично",
       "0x004770C0 · slot_pool::trim · Частично",
-      "0x00477860 · SlotPoolManager::CreateSlotPool · Только адрес",
-      "0x004778B0 · SlotPoolManager::RemoveSlotPool · Только адрес",
-      "0x00477900 · bSetMemoryPoolDebugTracing · Только адрес",
-      "0x00477AA0 · bMemoryCreatePersistentPool · Только адрес",
-      "0x00477B80 · bNewSlotPool · Только адрес",
-      "0x00477BD0 · bDeleteSlotPool · Только адрес",
-      "0x00477BE0 · bOMallocSlot · Только адрес",
+      "0x00477900 · bSetMemoryPoolDebugTracing · Частично",
       "0x00557F80 · frame_pool::current_buffer_size · Только адрес",
       "0x00557F90 · frame_pool::allocate_buffers · Только адрес",
       "0x00557FF0 · frame_pool::free_buffers · Только адрес",
@@ -226,8 +198,7 @@
       "0x00609F50 · fast_mem::assign_to_free · Частично",
       "0x0060A020 · fast_mem::create_block · Частично",
       "0x0060BA70 · fast_mem::malloc · Частично",
-      "0x00698FB0 · fast_mem::emergency_initialization · Частично",
-      "0x007A42E0 · TrackStreamer::InitMemoryPool · Только адрес"
+      "0x00698FB0 · fast_mem::emergency_initialization · Частично"
     ],
     "Игровые системы и UI": [
       "0x0042ADF0 · gps::render · Только адрес",
@@ -246,40 +217,17 @@
       "0x00699320 · CallChunkLoader · Только адрес",
       "0x006997A0 · loader::set_delayed_resource_callback · Только адрес",
       "0x006A83A0 · loader::unload_chunks · Только адрес",
-      "0x006AD870 · EndianSwapChunksIfNeeded · Только адрес",
-      "0x006ADBC0 · LoadTempPermChunks · Только адрес",
+      "0x006AD870 · EndianSwapChunksIfNeeded · Частично",
       "0x006B68D0 · loader::service_resource_loading · Только адрес",
-      "0x0073B9E0 · RenderState::Init · Только адрес",
-      "0x0079F540 · LoaderSceneryGroup · Только адрес",
-      "0x0079F5A0 · UnloaderSceneryGroup · Только адрес",
-      "0x0079F610 · FindSceneryGroup · Только адрес",
-      "0x007A2D50 · SceneryGroup::EnableRendering · Только адрес",
-      "0x007A2DD0 · SceneryGroup::DisableRendering · Только адрес",
-      "0x007A2E30 · EnableSceneryGroup · Только адрес",
-      "0x007A2E90 · DisableSceneryGroup · Только адрес",
-      "0x007A6050 · UnloaderScenery · Только адрес",
-      "0x007A73F0 · LoaderScenery · Только адрес",
       "0x0080D090 · props::sync_overrides · Только адрес"
     ],
     "Рендер": [
       "0x00456070 · anim_scene::render · Только адрес",
       "0x0055C0F0 · next_position_marker · Частично",
       "0x0070FCF0 · eInitFEEnvMapPlat · Только адрес",
-      "0x00710100 · CreateD3DPresentParameters · Только адрес",
-      "0x007103C0 · SetupWorldCulling · Только адрес",
       "0x00710750 · renderer::make_screenshot · Только адрес",
-      "0x00713EE0 · eEffect::ResetFilterParams · Только адрес",
-      "0x00714CC0 · eEffect::SetBlendMatrices · Только адрес",
-      "0x0071BED0 · ResetAllRenderingStates · Только адрес",
-      "0x0071DEB0 · eEffect::SetTextureAnimation · Только адрес",
-      "0x0071DFA0 · eEffect::SetLightContext · Только адрес",
-      "0x0071E030 · eEffect::HandleMaterialData · Только адрес",
-      "0x0071E540 · eEffect::SetPCABlendData · Только адрес",
-      "0x0071E9B0 · eEffect::DrawFullScreenQuad · Только адрес",
-      "0x0071ECB0 · eEffect::CommitAndDrawIndexed · Только адрес",
       "0x00722CB0 · rain_renderer::render · Только адрес",
       "0x00722FC0 · face_pixelation::render · Только адрес",
-      "0x007234A0 · eEffect::SetTextureMaps · Только адрес",
       "0x00726430 · visual_treatment::motion_blur · Только адрес",
       "0x007268E0 · visual_treatment::uves_over_cliff · Только адрес",
       "0x00726A00 · visual_treatment::uves_over_cliff_darken · Только адрес",
@@ -290,28 +238,18 @@
       "0x0072ABD0 · Перенос дочернего узла · Частично",
       "0x0072AD80 · Извлечение вершины · Частично",
       "0x0072B370 · Нативный сброс рендера · Только адрес",
-      "0x0072B5F0 · eEffect::ConnectParameters · Только адрес",
-      "0x0072B660 · eEffect::LoadEffectFromBuffer · Только адрес",
       "0x0072BD30 · Построение кучи · Частично",
       "0x0072BE50 · Разбор кучи · Частично",
-      "0x0072C220 · eEffect::~eEffect · Только адрес",
       "0x0072C660 · Разбиение техник · Частично",
       "0x0072DE90 · partition_techniques · Частично",
       "0x0072E020 · FUN_0072E020 · Только адрес",
       "0x0072EEA0 · FUN_0072EEA0 · Только адрес",
       "0x0072EF40 · sort_techniques · Частично",
-      "0x0072F030 · eEffect::Initialize · Только адрес",
       "0x00730250 · eEffect::RecomputeTechniquesByDetail · Частично",
       "0x00730CB0 · renderer::render_fe · Только адрес",
       "0x007316A0 · renderer::handle_cursor · Только адрес",
       "0x0073A4E0 · reset_submission_counts · Изучено",
-      "0x0073E6A0 · ShaderLib::Close · Только адрес",
-      "0x0073E740 · ShaderLib::Reinit · Только адрес",
-      "0x0073E7E0 · ShaderLib::RecomputeTechniquesByDetail · Только адрес",
-      "0x00749790 · eEffect::Start · Только адрес",
-      "0x007498F0 · eRenderView::Update · Только адрес",
       "0x0074E350 · renderer::pre_display · Только адрес",
-      "0x00756AA0 · ShaderLib::Init · Только адрес",
       "0x0075AA10 · particle_renderer::render · Только адрес",
       "0x0079A960 · commit_flares · Частично",
       "0x0079AFA0 · GrandSceneryCullInfo::StuffScenery · Частично",
@@ -328,7 +266,7 @@
       "0x007D8240 · rain::update_and_render · Только адрес",
       "0x0083F110 · Запрос индекса альтернативного источника тумана · Только адрес",
       "0x00869EC0 · FUN_00869EC0 · Только адрес",
-      "0x0087EC30 · FUN_0087EC30 · Только адрес",
+      "0x0087EC30 · FUN_0087EC30 · Изучено",
       "0x009C0050 · thunk_00750F50 · Изучено",
       "0x009C00B0 · thunk_00754170 · Изучено"
     ],
@@ -348,7 +286,6 @@
       "0x00710B10 · visual_treatment_enabled · Изучено",
       "0x00715F50 · Проверка направленной shadow sphere относительно frustum · Только адрес",
       "0x00716060 · Проверка shadow bbox относительно frustum · Только адрес",
-      "0x00729320 · eViewPlatInterface::Render · Только адрес",
       "0x007381A0 · Внутренний запрос источников света · Изучено",
       "0x0073A120 · flare_renderer::get_next_flare · Частично",
       "0x0073A170 · eInitLightFlarePool · Частично",
@@ -382,83 +319,21 @@
       "0x007E0F00 · vehicle_render_conn::render_fe · Только адрес",
       "0x007E2FD0 · FUN_007E2FD0 · Только адрес",
       "0x007E55E0 · Инициализация объекта с пакетом Car Lights · Изучено",
-      "0x007E6410 · FUN_007E6410 · Только адрес",
-      "0x007E6F20 · FUN_007E6F20 · Только адрес",
+      "0x007E6410 · FUN_007E6410 · Изучено",
+      "0x007E6F20 · FUN_007E6F20 · Изучено",
       "0x007E7270 · FUN_007E7270 · Только адрес"
     ],
     "Мир": [
       "0x006A1590 · Освобождение памяти (free) · Только адрес",
       "0x007AF8F0 · world::notify_sky_loader · Только адрес",
       "0x007BBE70 · world::init · Только адрес",
-      "0x0080E460 · WCollisionAssets::WCollisionAssets · Только адрес",
-      "0x0080E5D0 · WCollisionAssets::~WCollisionAssets · Только адрес",
       "0x00816DF0 · collision::manager::get_world_height_at_point_rigorous · Только адрес"
     ],
     "Стриминг": [
-      "0x00799ED0 · TrackStreamer::FindSection · Только адрес",
-      "0x00799F60 · TrackStreamer::GetCombinedSectionNumber · Только адрес",
-      "0x0079A0B0 · TrackStreamer::SetStreamingPosition · Только адрес",
-      "0x0079A170 · TrackStreamer::PredictStreamingPosition · Только адрес",
-      "0x0079A200 · TrackStreamer::ClearStreamingPositions · Только адрес",
-      "0x0079A220 · TrackStreamer::RemoveCurrentStreamingSections · Только адрес",
-      "0x0079A290 · TrackStreamer::FreeSectionMemory · Только адрес",
-      "0x0079A2E0 · TrackStreamer::AllocateUserMemory · Только адрес",
-      "0x0079A330 · TrackStreamer::FreeUserMemory · Только адрес",
-      "0x0079A340 · TrackStreamer::IsUserMemory · Только адрес",
-      "0x0079A3C0 · TrackStreamer::DisableZoneSwitching · Только адрес",
-      "0x0079A3E0 · TrackStreamer::EnableZoneSwitching · Только адрес",
-      "0x0079A3F0 · TrackStreamer::CalculateLoadingBacklog · Только адрес",
-      "0x0079A490 · TrackStreamer::AddSectionActivateCallback · Только адрес",
-      "0x0079A4B0 · TrackStreamer::RemoveSectionActivateCallback · Только адрес",
-      "0x0079A520 · TrackStreamer::NotifySectionActivation · Только адрес",
-      "0x0079BFB0 · VisibleSectionManager::EnableGroup · Только адрес",
-      "0x0079BFE0 · VisibleSectionManager::DisableGroup · Только адрес",
       "0x0079DC60 · track_path::manager::find_zone · Только адрес",
-      "0x0079E440 · TrackStreamer::Loader · Только адрес",
-      "0x0079E530 · TrackStreamer::ClearCurrentZones · Только адрес",
-      "0x0079E700 · TrackStreamer::UnloadSection · Только адрес",
-      "0x0079E780 · TrackStreamer::SectionLoadedCallback · Только адрес",
-      "0x0079E890 · TrackStreamer::UnJettisonSections · Только адрес",
-      "0x0079E8F0 · TrackStreamer::AddCurrentStreamingSections · Только адрес",
-      "0x0079EA00 · TrackStreamer::AllocateSectionMemory · Только адрес",
-      "0x0079ECE0 · TrackStreamer::GetLoadingPriority · Только адрес",
-      "0x0079EEE0 · TrackStreamer::AssignLoadingPriority · Только адрес",
-      "0x0079EF90 · TrackStreamer::FinishedLoading · Только адрес",
-      "0x0079F030 · TrackStreamer::UnloadEverything · Только адрес",
-      "0x007A0270 · VisibleSectionManager::AllocateUserInfo · Только адрес",
-      "0x007A02C0 · VisibleSectionManager::UnallocateUserInfo · Только адрес",
-      "0x007A0310 · VisibleSectionManager::Unloader · Только адрес",
-      "0x007A03E0 · VisibleSectionManager::FindClosestBoundary · Только адрес",
-      "0x007A0590 · VisibleSectionManager::FindDrivableSection · Только адрес",
       "0x007A2390 · track_path::manager::enable_barriers · Только адрес",
-      "0x007A2680 · TrackStreamer::Unloader · Только адрес",
-      "0x007A27F0 · TrackStreamer::InitRegion · Только адрес",
-      "0x007A2930 · TrackStreamer::CloseRegion · Только адрес",
-      "0x007A29D0 · TrackStreamer::DiscBundleLoadedCallback · Только адрес",
-      "0x007A2A20 · TrackStreamer::UnactivateSection · Только адрес",
-      "0x007A2A90 · TrackStreamer::JettisonSection · Только адрес",
-      "0x007A2B30 · TrackStreamer::JettisonLeastImportantSection · Только адрес",
-      "0x007A2FC0 · VisibleSectionManager::GetSectionsToLoad · Только адрес",
-      "0x007A3290 · VisibleSectionManager::GetDrivableSection · Только адрес",
-      "0x007A43F0 · TrackStreamer::LoadSection · Только адрес",
-      "0x007A44B0 · TrackStreamer::GetPredictedZone · Только адрес",
-      "0x007A4680 · TrackStreamer::DetermineStreamingSections · Только адрес",
-      "0x007A4850 · TrackStreamer::DetermineCurrentZones · Только адрес",
-      "0x007A5530 · TrackStreamer::LoadDiscBundle · Только адрес",
-      "0x007A5590 · TrackStreamer::StartLoadingSections · Только адрес",
-      "0x007A7060 · TrackStreamer::HandleMemoryAllocation · Только адрес",
-      "0x007A7230 · TrackStreamer::HandleLoading · Только адрес",
-      "0x007A7E10 · TrackStreamer::ServiceNonGameState · Только адрес",
-      "0x007A7E30 · TrackStreamer::WaitForCurrentLoadingToComplete · Только адрес",
-      "0x007A7E80 · TrackStreamer::IsLoadingInProgress · Только адрес",
-      "0x007A7F10 · TrackStreamer::SwitchZones · Только адрес",
-      "0x007A81B0 · TrackStreamer::MakeSpaceInPool · Только адрес",
-      "0x007A82E0 · TrackStreamer::CheckLoadingBar · Только адрес",
-      "0x007A8570 · TrackStreamer::MakeSpaceInPool · Только адрес",
-      "0x007A85E0 · TrackStreamer::ServiceGameState · Только адрес",
-      "0x007A8690 · TrackStreamer::RefreshLoading · Только адрес",
-      "0x007A8730 · TrackStreamer::BlockUntilLoadingComplete · Только адрес",
-      "0x007A8880 · VisibleSectionManager::Loader · Только адрес"
+      "0x007A7060 · TrackStreamer::HandleMemoryAllocation · Частично",
+      "0x007A8880 · VisibleSectionManager::Loader · Частично"
     ]
   },
   "days": [
@@ -1156,29 +1031,29 @@
     },
     {
       "date": "2026-12-22",
-      "commit": "bbd6aefcdbbc19fc71e6e4b8a61380eb9705be6d",
+      "commit": "d643442fd773cbcc67ea43c30f4de7166f4a30cc",
       "values": {
         "done": [
-          59,
+          184,
           321
         ],
         "partial": [
-          38,
+          43,
           321
         ],
         "studied": [
-          16,
+          19,
           321
         ],
         "unknown": [
-          208,
+          75,
           321
         ]
       },
       "groups": {
         "done": {
           "Память": [
-            12,
+            41,
             57
           ],
           "Игровые системы и UI": [
@@ -1186,11 +1061,11 @@
             6
           ],
           "Ресурсы": [
-            5,
+            16,
             29
           ],
           "Рендер": [
-            13,
+            35,
             82
           ],
           "Ядро": [
@@ -1198,21 +1073,21 @@
             9
           ],
           "Камера и свет": [
-            20,
+            21,
             61
           ],
           "Мир": [
-            3,
+            5,
             9
           ],
           "Стриминг": [
-            4,
+            64,
             68
           ]
         },
         "partial": {
           "Память": [
-            9,
+            11,
             57
           ],
           "Игровые системы и UI": [
@@ -1220,7 +1095,7 @@
             6
           ],
           "Ресурсы": [
-            0,
+            1,
             29
           ],
           "Рендер": [
@@ -1240,7 +1115,7 @@
             9
           ],
           "Стриминг": [
-            0,
+            2,
             68
           ]
         },
@@ -1258,7 +1133,7 @@
             29
           ],
           "Рендер": [
-            3,
+            4,
             82
           ],
           "Ядро": [
@@ -1266,7 +1141,7 @@
             9
           ],
           "Камера и свет": [
-            12,
+            14,
             61
           ],
           "Мир": [
@@ -1280,7 +1155,7 @@
         },
         "unknown": {
           "Память": [
-            36,
+            5,
             57
           ],
           "Игровые системы и UI": [
@@ -1288,11 +1163,11 @@
             6
           ],
           "Ресурсы": [
-            24,
+            12,
             29
           ],
           "Рендер": [
-            49,
+            26,
             82
           ],
           "Ядро": [
@@ -1300,15 +1175,15 @@
             9
           ],
           "Камера и свет": [
-            20,
+            17,
             61
           ],
           "Мир": [
-            6,
+            4,
             9
           ],
           "Стриминг": [
-            64,
+            2,
             68
           ]
         }
@@ -1520,8 +1395,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bGetFreeMemoryPoolNum",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1529,8 +1404,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bReserveMemoryPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1538,8 +1413,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bSetMemoryPoolOverrideInfo",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1547,8 +1422,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bSetMemoryPoolDebugFill",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1556,8 +1431,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bIsInMemoryPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1565,8 +1440,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bSetMemoryPoolTopDirection",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1574,8 +1449,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bSetMemoryPoolDefaultAlignment",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1583,8 +1458,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bSetMemoryPoolOverflowNumber",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1592,8 +1467,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bGetMallocSize",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1601,8 +1476,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bGetMemoryPoolDebugName",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1610,8 +1485,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bMemoryGetAllocationNumber",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1628,8 +1503,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bCountFreeMemory",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1637,8 +1512,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bLargestMalloc",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1646,8 +1521,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bGetMemoryPoolNum",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1655,8 +1530,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bMemoryGetAllocations",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1664,8 +1539,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bMemoryPrintAllocationsByAddress",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1673,8 +1548,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bInitMemoryPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1682,8 +1557,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bCloseMemoryPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1691,8 +1566,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bMemoryInit",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1700,8 +1575,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bMemoryClose",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1709,8 +1584,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bVerifyPoolIntegrity",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1718,8 +1593,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bWareMalloc",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "partial",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1727,8 +1602,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bFree",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1797,19 +1672,19 @@
       "image": "NFSC",
       "address": "0x00477860",
       "group": "Память",
-      "module": "memory",
+      "module": "slot pool",
       "name": "SlotPoolManager::CreateSlotPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.hpp"
     },
     {
       "image": "NFSC",
       "address": "0x004778B0",
       "group": "Память",
-      "module": "memory",
+      "module": "slot pool",
       "name": "SlotPoolManager::RemoveSlotPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.hpp"
     },
     {
       "image": "NFSC",
@@ -1817,8 +1692,8 @@
       "group": "Память",
       "module": "memory",
       "name": "bSetMemoryPoolDebugTracing",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "partial",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
@@ -1826,35 +1701,35 @@
       "group": "Память",
       "module": "memory",
       "name": "bMemoryCreatePersistentPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/memory.cpp"
     },
     {
       "image": "NFSC",
       "address": "0x00477B80",
       "group": "Память",
-      "module": "memory",
+      "module": "slot pool",
       "name": "bNewSlotPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.hpp"
     },
     {
       "image": "NFSC",
       "address": "0x00477BD0",
       "group": "Память",
-      "module": "memory",
+      "module": "slot pool",
       "name": "bDeleteSlotPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.hpp"
     },
     {
       "image": "NFSC",
       "address": "0x00477BE0",
       "group": "Память",
-      "module": "memory",
+      "module": "slot pool",
       "name": "bOMallocSlot",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/memory/slot_pool.cpp"
     },
     {
       "image": "NFSC",
@@ -2123,8 +1998,8 @@
       "group": "Ресурсы",
       "module": "loader",
       "name": "EndianSwapChunksIfNeeded",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/loader.cpp"
+      "status": "partial",
+      "source": "src/hyperlib/assets/loader.cpp"
     },
     {
       "image": "NFSC",
@@ -2132,8 +2007,8 @@
       "group": "Ресурсы",
       "module": "loader",
       "name": "LoadTempPermChunks",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/loader.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/loader.cpp"
     },
     {
       "image": "NFSC",
@@ -2168,8 +2043,8 @@
       "group": "Рендер",
       "module": "directx",
       "name": "CreateD3DPresentParameters",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/directx.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/directx.cpp"
     },
     {
       "image": "NFSC",
@@ -2177,8 +2052,8 @@
       "group": "Рендер",
       "module": "culling",
       "name": "SetupWorldCulling",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/culling.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/culling.cpp"
     },
     {
       "image": "NFSC",
@@ -2204,8 +2079,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::ResetFilterParams",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2213,8 +2088,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::SetBlendMatrices",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2258,8 +2133,8 @@
       "group": "Рендер",
       "module": "directx",
       "name": "ResetAllRenderingStates",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/directx.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/directx.cpp"
     },
     {
       "image": "NFSC",
@@ -2267,8 +2142,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::SetTextureAnimation",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2276,8 +2151,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::SetLightContext",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2285,8 +2160,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::HandleMaterialData",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2294,8 +2169,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::SetPCABlendData",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2312,8 +2187,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::DrawFullScreenQuad",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2321,8 +2196,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::CommitAndDrawIndexed",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2348,8 +2223,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::SetTextureMaps",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2465,8 +2340,8 @@
       "group": "Камера и свет",
       "module": "view",
       "name": "eViewPlatInterface::Render",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/view.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/view.cpp"
     },
     {
       "image": "NFSC",
@@ -2510,8 +2385,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::ConnectParameters",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2519,8 +2394,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::LoadEffectFromBuffer",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2546,8 +2421,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::~eEffect",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2618,8 +2493,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::Initialize",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2744,8 +2619,8 @@
       "group": "Ресурсы",
       "module": "textures",
       "name": "RenderState::Init",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/textures.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/textures.cpp"
     },
     {
       "image": "NFSC",
@@ -2753,8 +2628,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "ShaderLib::Close",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2762,8 +2637,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "ShaderLib::Reinit",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2771,8 +2646,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "ShaderLib::RecomputeTechniquesByDetail",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2861,8 +2736,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "eEffect::Start",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -2870,8 +2745,8 @@
       "group": "Рендер",
       "module": "targets",
       "name": "eRenderView::Update",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/targets.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/targets.cpp"
     },
     {
       "image": "NFSC",
@@ -2978,8 +2853,8 @@
       "group": "Рендер",
       "module": "effect",
       "name": "ShaderLib::Init",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/renderer/effect.cpp"
+      "status": "done",
+      "source": "src/hyperlib/renderer/effect.cpp"
     },
     {
       "image": "NFSC",
@@ -3005,8 +2880,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::FindSection",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3014,8 +2889,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::GetCombinedSectionNumber",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3023,8 +2898,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::SetStreamingPosition",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3032,8 +2907,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::PredictStreamingPosition",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3041,8 +2916,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::ClearStreamingPositions",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3050,8 +2925,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::RemoveCurrentStreamingSections",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3059,8 +2934,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::FreeSectionMemory",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3068,8 +2943,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::AllocateUserMemory",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3077,8 +2952,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::FreeUserMemory",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3086,8 +2961,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::IsUserMemory",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3095,8 +2970,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::DisableZoneSwitching",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3104,8 +2979,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::EnableZoneSwitching",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3113,8 +2988,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::CalculateLoadingBacklog",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3122,8 +2997,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::AddSectionActivateCallback",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3131,8 +3006,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::RemoveSectionActivateCallback",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3140,8 +3015,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::NotifySectionActivation",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3185,8 +3060,8 @@
       "group": "Стриминг",
       "module": "sections",
       "name": "VisibleSectionManager::EnableGroup",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
     },
     {
       "image": "NFSC",
@@ -3194,8 +3069,8 @@
       "group": "Стриминг",
       "module": "sections",
       "name": "VisibleSectionManager::DisableGroup",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
     },
     {
       "image": "NFSC",
@@ -3221,8 +3096,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::Loader",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3230,8 +3105,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::ClearCurrentZones",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3248,8 +3123,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::UnloadSection",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3257,8 +3132,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::SectionLoadedCallback",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3266,8 +3141,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::UnJettisonSections",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3275,8 +3150,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::AddCurrentStreamingSections",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3284,8 +3159,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::AllocateSectionMemory",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3293,8 +3168,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::GetLoadingPriority",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3302,8 +3177,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::AssignLoadingPriority",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3311,8 +3186,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::FinishedLoading",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3320,8 +3195,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::UnloadEverything",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3347,8 +3222,8 @@
       "group": "Ресурсы",
       "module": "scenery",
       "name": "LoaderSceneryGroup",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
     },
     {
       "image": "NFSC",
@@ -3356,8 +3231,8 @@
       "group": "Ресурсы",
       "module": "scenery",
       "name": "UnloaderSceneryGroup",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
     },
     {
       "image": "NFSC",
@@ -3365,8 +3240,8 @@
       "group": "Ресурсы",
       "module": "scenery",
       "name": "FindSceneryGroup",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
     },
     {
       "image": "NFSC",
@@ -3401,8 +3276,8 @@
       "group": "Стриминг",
       "module": "sections",
       "name": "VisibleSectionManager::AllocateUserInfo",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
     },
     {
       "image": "NFSC",
@@ -3410,8 +3285,8 @@
       "group": "Стриминг",
       "module": "sections",
       "name": "VisibleSectionManager::UnallocateUserInfo",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
     },
     {
       "image": "NFSC",
@@ -3419,8 +3294,8 @@
       "group": "Стриминг",
       "module": "sections",
       "name": "VisibleSectionManager::Unloader",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
     },
     {
       "image": "NFSC",
@@ -3437,8 +3312,8 @@
       "group": "Стриминг",
       "module": "sections",
       "name": "VisibleSectionManager::FindClosestBoundary",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
     },
     {
       "image": "NFSC",
@@ -3446,8 +3321,8 @@
       "group": "Стриминг",
       "module": "sections",
       "name": "VisibleSectionManager::FindDrivableSection",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
     },
     {
       "image": "NFSC",
@@ -3473,8 +3348,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::Unloader",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3482,8 +3357,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::InitRegion",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3491,8 +3366,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::CloseRegion",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3500,8 +3375,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::DiscBundleLoadedCallback",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3509,8 +3384,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::UnactivateSection",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3518,8 +3393,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::JettisonSection",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3527,8 +3402,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::JettisonLeastImportantSection",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3536,8 +3411,8 @@
       "group": "Ресурсы",
       "module": "scenery",
       "name": "SceneryGroup::EnableRendering",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
     },
     {
       "image": "NFSC",
@@ -3545,8 +3420,8 @@
       "group": "Ресурсы",
       "module": "scenery",
       "name": "SceneryGroup::DisableRendering",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
     },
     {
       "image": "NFSC",
@@ -3554,8 +3429,8 @@
       "group": "Ресурсы",
       "module": "scenery",
       "name": "EnableSceneryGroup",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
     },
     {
       "image": "NFSC",
@@ -3563,8 +3438,8 @@
       "group": "Ресурсы",
       "module": "scenery",
       "name": "DisableSceneryGroup",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
     },
     {
       "image": "NFSC",
@@ -3572,8 +3447,8 @@
       "group": "Стриминг",
       "module": "sections",
       "name": "VisibleSectionManager::GetSectionsToLoad",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
     },
     {
       "image": "NFSC",
@@ -3581,17 +3456,17 @@
       "group": "Стриминг",
       "module": "sections",
       "name": "VisibleSectionManager::GetDrivableSection",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/sections.cpp"
     },
     {
       "image": "NFSC",
       "address": "0x007A42E0",
       "group": "Память",
-      "module": "memory",
+      "module": "streamer",
       "name": "TrackStreamer::InitMemoryPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/memory/memory.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3599,8 +3474,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::LoadSection",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3608,8 +3483,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::GetPredictedZone",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3617,8 +3492,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::DetermineStreamingSections",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3626,8 +3501,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::DetermineCurrentZones",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3662,8 +3537,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::LoadDiscBundle",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3671,8 +3546,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::StartLoadingSections",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3680,8 +3555,8 @@
       "group": "Ресурсы",
       "module": "scenery",
       "name": "UnloaderScenery",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
     },
     {
       "image": "NFSC",
@@ -3689,8 +3564,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::HandleMemoryAllocation",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "partial",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3698,8 +3573,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::HandleLoading",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3707,8 +3582,8 @@
       "group": "Ресурсы",
       "module": "scenery",
       "name": "LoaderScenery",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/assets/scenery.cpp"
+      "status": "done",
+      "source": "src/hyperlib/assets/scenery.cpp"
     },
     {
       "image": "NFSC",
@@ -3716,8 +3591,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::ServiceNonGameState",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3725,8 +3600,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::WaitForCurrentLoadingToComplete",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3734,8 +3609,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::IsLoadingInProgress",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3743,8 +3618,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::SwitchZones",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3752,8 +3627,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::MakeSpaceInPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3761,8 +3636,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::CheckLoadingBar",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3770,8 +3645,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::MakeSpaceInPool",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3779,8 +3654,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::ServiceGameState",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3788,8 +3663,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::RefreshLoading",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3797,8 +3672,8 @@
       "group": "Стриминг",
       "module": "streamer",
       "name": "TrackStreamer::BlockUntilLoadingComplete",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/streamer.cpp"
+      "status": "done",
+      "source": "src/hyperlib/streamer/streamer.cpp"
     },
     {
       "image": "NFSC",
@@ -3806,8 +3681,8 @@
       "group": "Стриминг",
       "module": "sections",
       "name": "VisibleSectionManager::Loader",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/streamer/sections.cpp"
+      "status": "partial",
+      "source": "src/hyperlib/streamer/sections.cpp"
     },
     {
       "image": "NFSC",
@@ -4065,19 +3940,19 @@
       "image": "NFSC",
       "address": "0x007E6410",
       "group": "Камера и свет",
-      "module": "смежные",
+      "module": "анализ",
       "name": "FUN_007E6410",
-      "status": "unknown",
-      "source": "docs/RECONSTRUCTION_QUEUE.md"
+      "status": "studied",
+      "source": "docs/RENDER_CAMERA_LIGHTS.md"
     },
     {
       "image": "NFSC",
       "address": "0x007E6F20",
       "group": "Камера и свет",
-      "module": "смежные",
+      "module": "анализ",
       "name": "FUN_007E6F20",
-      "status": "unknown",
-      "source": "docs/RECONSTRUCTION_QUEUE.md"
+      "status": "studied",
+      "source": "docs/RENDER_CAMERA_LIGHTS.md"
     },
     {
       "image": "NFSC",
@@ -4139,8 +4014,8 @@
       "group": "Мир",
       "module": "collision",
       "name": "WCollisionAssets::WCollisionAssets",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/world/collision.cpp"
+      "status": "done",
+      "source": "src/hyperlib/world/collision.cpp"
     },
     {
       "image": "NFSC",
@@ -4148,8 +4023,8 @@
       "group": "Мир",
       "module": "collision",
       "name": "WCollisionAssets::~WCollisionAssets",
-      "status": "unknown",
-      "source": "src/hyperlinked/patches/world/collision.cpp"
+      "status": "done",
+      "source": "src/hyperlib/world/collision.cpp"
     },
     {
       "image": "NFSC",
@@ -4182,10 +4057,10 @@
       "image": "NFSC",
       "address": "0x0087EC30",
       "group": "Рендер",
-      "module": "смежные",
+      "module": "анализ",
       "name": "FUN_0087EC30",
-      "status": "unknown",
-      "source": "docs/RECONSTRUCTION_QUEUE.md"
+      "status": "studied",
+      "source": "docs/RENDER_CAMERA_LIGHTS.md"
     },
     {
       "image": "NFSC",
